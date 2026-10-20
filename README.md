@@ -42,7 +42,8 @@ app.js                  map, filters, list and detail panel
 data/projects.csv       one row per project (edit this)
 data/budget_lines.csv   one row per budget year or funding source (edit this)
 data/projects.json      generated data file
-data/projects.js        the same data as a script, so the page works from file://
+data/projects.js        the same data as a script, so the page works from file:// (without history and sources)
+data/details.js         budget history and source links per project; the page loads it after the map (generated)
 data/history.csv        what each budget or plan document said about each project, over time (optional)
 data/routes.geojson     road lines for road projects, from OpenStreetMap (optional)
 data/wards.geojson      boundaries of all 45 Polokwane wards (Municipal Demarcation Board, 2020/21 wards)
@@ -87,7 +88,7 @@ The script stops with a line number if a row has a problem, such as an unknown s
 | `level` | Level of government: `municipal`, `district`, `provincial` or `national` |
 | `ward`, `village` | Location description |
 | `lat`, `lon` | Decimal degrees. Leave both empty if unknown; the project still shows in the list |
-| `pin` | How exact the pin is: `site` (the project site), `village` (village centre, site unknown; shows a halo) or `route` (the project has a line in `routes.geojson`). Empty means `site` |
+| `pin` | How exact the pin is: `site` (the project site), `village` (village centre, site unknown; shows a halo) or `route` (the project has a line in `routes.geojson`). Empty means `site`. A project with no `lat`/`lon` and exactly one ward gets a `ward` pin from the build script: a point inside that ward, shown with a dashed ring |
 | `note` | Free text |
 | `sources` | `Label \| URL`, with several separated by `;` |
 
@@ -162,7 +163,7 @@ On mobile phones, a bottom navigation bar allows instantaneous switching between
 
 ## Where the money goes
 
-The table above the map gives each cluster's 2025/26 budget, the money added and cut at the mid-year adjustment, and the 2026/27 plan, for the projects that match the current filters. The 2025/26 budget is the adjusted amount where the adjustments budget gives one, otherwise the original. A project in several wards is split equally between them, so cluster totals add up to the municipal total. **Shade wards by budget** colours the map the same way.
+The table above the map gives each cluster's 2026/27 budget, its 2025/26 budget, and the money added and cut at the 2025/26 mid-year adjustment, for the projects that match the current filters. A year's budget is the adjusted amount where the adjustments budget gives one, otherwise the original. The two years are `FY` and `CHANGE_FY` at the top of `app.js`; move `CHANGE_FY` on when the next adjustments budget is in the data. A project in several wards is split equally between them, so cluster totals add up to the municipal total. **Shade wards by budget** colours the map the same way.
 
 ## Link preview
 
@@ -181,5 +182,6 @@ Put a `config.js` with your key next to `index.html` on the host, and add the ho
 ## Data notes
 
 - Amounts come from Polokwane Municipality budget documents and are in rands, excluding VAT.
+- Some pins mark only the ward (dashed ring), because the budget gives a ward but no site.
 - Some pins mark the village rather than the exact site. The project's `note` says when this applies.
 - Google Maps usage is billed per map load above the free allowance. Restrict the API key to your site's address so other sites cannot use it.

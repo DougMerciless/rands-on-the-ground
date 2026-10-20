@@ -11,11 +11,15 @@ data/routes.geojson    optional: road lines, one feature per project (properties
 data/wards.geojson     ward boundaries (Municipal Demarcation Board, 2020/21 wards)
 data/clusters.csv      optional: Polokwane's clusters and their wards (cluster,wards,source)
 
+A project with no lat/lon and no route, in exactly one ward, gets a "ward" pin:
+a point inside that ward. Pins in the same ward are spread out so they don't stack.
+
 Amounts are rands excluding VAT. Leave `adjusted` empty for planned years.
 """
 import csv
 import hashlib
 import json
+import math
 import re
 import sys
 from pathlib import Path
@@ -24,7 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 STATUSES = {"complete", "in_progress", "funded", "deferred", "planned"}
 LEVELS = {"municipal", "district", "provincial", "national"}
-PINS = {"site", "village", "route"}
+PINS = {"site", "village", "route"}  # "ward" is set by this script, not the CSV
 
 
 def num(value, field, where):
@@ -83,17 +87,58 @@ def ward_at(wards, lat, lon):
     return None
 
 
+def ward_anchor(feature):
+    """A point well inside the ward: the grid point farthest from the boundary.
+    The centroid can fall outside a ward with a concave shape."""
+    g = feature["geometry"]
+    polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+    outer = max((p[0] for p in polys), key=len)
+    xs, ys = [x for x, _ in outer], [y for _, y in outer]
+    best, best_d = None, -1.0
+    steps = 40
+    for i in range(1, steps):
+        for j in range(1, steps):
+            x = min(xs) + (max(xs) - min(xs)) * i / steps
+            y = min(ys) + (max(ys) - min(ys)) * j / steps
+            if not point_in_ring(x, y, outer):
+                continue
+            d = min((x - vx) ** 2 + (y - vy) ** 2 for vx, vy in outer)
+            if d > best_d:
+                best, best_d = (y, x), d
+    return best
+
+
+def place_ward_pins(projects, wards):
+    """Pin each unplaced single-ward project inside its ward, on a spiral round
+    the ward's anchor point so that pins in the same ward don't stack."""
+    by_ward = {}
+    for p in projects.values():
+        ws = [w for w in parse_wards(p["ward"]) if 1 <= w <= len(wards["features"])]
+        if p["lat"] is None and len(ws) == 1:
+            by_ward.setdefault(ws[0], []).append(p)
+    features = {f["properties"]["ward"]: f for f in wards["features"]}
+    for w, group in by_ward.items():
+        lat0, lon0 = ward_anchor(features[w])
+        k = 0
+        for p in sorted(group, key=lambda p: p["id"]):
+            while True:
+                r, a = 0.0025 * k ** 0.5, k * 2.39996  # about 280 m apart, golden angle
+                lat, lon = round(lat0 + r * math.sin(a), 5), round(lon0 + r * math.cos(a), 5)
+                k += 1
+                if ward_at(wards, lat, lon) == w or k > 200:
+                    break
+            p["lat"], p["lon"], p["pin"], p["mapWard"] = lat, lon, "ward", w
+
+
 def stamp_versions():
     """Add ?v=<hash> to the files index.html loads, so browsers fetch a new copy
     after each change instead of mixing a cached app.js with new data."""
     index = ROOT / "index.html"
     html = index.read_text(encoding="utf-8")
-    files = ["style.css", "app.js", "data/projects.js", "data/wards.js"] + sorted(
-        str(t.relative_to(ROOT)) for t in (ROOT / "themes").glob("*.css"))
+    files = ["style.css", "app.js", "data/projects.js", "data/wards.js"]
     digest = hashlib.sha1(b"".join((ROOT / f).read_bytes() for f in files)).hexdigest()[:8]
     for f in ["style.css", "app.js", "data/projects.js", "data/wards.js"]:
         html = re.sub(r'(["\'])' + re.escape(f) + r'(\?v=[0-9a-f]*)?(["\'])', rf"\g<1>{f}?v={digest}\g<3>", html)
-    html = re.sub(r"(themes/' \+ t \+ '\.css)(\?v=[0-9a-f]*)?", rf"\g<1>?v={digest}", html)
     index.write_text(html, encoding="utf-8")
 
 
@@ -188,6 +233,8 @@ def main():
                 p["lat"], p["lon"], p["mapWard"] = y, x, ward_at(wards, y, x)
             p["pin"] = "route"
 
+    place_ward_pins(projects, wards)
+
     hist = DATA / "history.csv"
     if hist.exists():
         with open(hist, newline="", encoding="utf-8") as f:
@@ -229,11 +276,23 @@ def main():
     out = DATA / "projects.json"
     text = json.dumps(list(projects.values()), indent=2, ensure_ascii=False)
     out.write_text(text, encoding="utf-8")
-    # Same data as a script, so index.html also works when opened from file://.
-    compact = json.dumps(list(projects.values()), separators=(",", ":"), ensure_ascii=False)
-    (DATA / "projects.js").write_text(f"window.PROJECTS = {compact};\nwindow.CLUSTERS = {json.dumps(clusters, ensure_ascii=False)};\n", encoding="utf-8")
+    # The page loads data/projects.js first, without the budget history and
+    # source links. These are most of the data and only the detail panel uses
+    # them, so they go in data/details.js, which app.js loads after the map.
+    # Both are scripts, so index.html also works when opened from file://.
+    DETAIL_KEYS = ("history", "sources")
+    slim = [{k: v for k, v in p.items() if k not in DETAIL_KEYS}
+            | {"lastSeen": max((h["date"] for h in p["history"]), default="")} for p in projects.values()]
+    details = {p["id"]: {k: p[k] for k in DETAIL_KEYS} for p in projects.values()}
+    details_js = "window.DETAILS = " + json.dumps(details, separators=(",", ":"), ensure_ascii=False) + ";\n"
+    (DATA / "details.js").write_text(details_js, encoding="utf-8")
+    details_url = "data/details.js?v=" + hashlib.sha1(details_js.encode("utf-8")).hexdigest()[:8]
+    compact = json.dumps(slim, separators=(",", ":"), ensure_ascii=False)
+    (DATA / "projects.js").write_text(
+        f"window.PROJECTS = {compact};\nwindow.CLUSTERS = {json.dumps(clusters, ensure_ascii=False)};\n"
+        f"window.DETAILS_URL = {json.dumps(details_url)};\n", encoding="utf-8")
     stamp_versions()
-    print(f"Wrote {len(projects)} projects to {out.relative_to(ROOT)} and data/projects.js")
+    print(f"Wrote {len(projects)} projects to {out.relative_to(ROOT)}, data/projects.js and data/details.js")
 
 
 if __name__ == "__main__":

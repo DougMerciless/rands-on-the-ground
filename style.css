@@ -113,14 +113,6 @@ button, select, input { font: inherit; color: inherit; }
 .tab-icon { font-size: 13px; }
 
 .strip-actions { display: flex; align-items: center; gap: 8px; }
-.theme-picker-wrap { position: relative; }
-.theme-select {
-  border: 1px solid var(--line); background: var(--panel); color: var(--ink);
-  border-radius: var(--radius-md); padding: 6px 10px; font: 600 12px var(--serif); cursor: pointer;
-  box-shadow: var(--shadow-xs); transition: all 0.15s var(--ease);
-}
-.theme-select:hover { border-color: var(--muted); }
-.theme-select option { background: var(--panel); color: var(--ink); }
 .mode-btn {
   border: 1px solid var(--line); background: var(--panel); color: var(--ink);
   border-radius: var(--radius-md); padding: 5px 9px; font-size: 14px; cursor: pointer;
@@ -238,6 +230,11 @@ h1 { font-family: var(--head); font-weight: 800; font-size: clamp(28px, 4vw, 44p
   background: color-mix(in srgb, var(--fund) 25%, transparent); border: 1px solid var(--fund);
 }
 .swapprox::after { content: ""; position: absolute; inset: 3px; border-radius: 50%; background: var(--fund); }
+.swinward {
+  width: 14px; height: 14px; border-radius: 50%; display: inline-block; position: relative;
+  border: 1.5px dashed var(--fund);
+}
+.swinward::after { content: ""; position: absolute; inset: 3px; border-radius: 50%; background: var(--fund); opacity: .75; }
 
 /* Ward shading legend */
 .shadebar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 8px 12px; border-top: 1px solid var(--line); }
@@ -269,6 +266,11 @@ h1 { font-family: var(--head); font-weight: 800; font-size: clamp(28px, 4vw, 44p
 }
 .pin.approx .dot { inset: 2px; border-width: 2px; }
 .pin.onroute .dot { inset: 2px; border-width: 2px; }
+.pin.inward .dot { inset: 3px; border: 1.5px solid #FFFFFF; opacity: .75; }
+.pin.inward::before {
+  content: ""; position: absolute; inset: -4px; border-radius: 50%;
+  border: 1.5px dashed color-mix(in srgb, var(--c) 80%, transparent);
+}
 .pin.sel .dot { transform: scale(1.4); }
 .pin.sel .lbl { background: var(--more); border-color: var(--more); color: #fff; }
 .pin.dim { opacity: .22; }

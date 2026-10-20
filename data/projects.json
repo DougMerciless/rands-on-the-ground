@@ -2253,9 +2253,9 @@
     "level": "municipal",
     "ward": "32",
     "village": "Sebayeng (Diepriver)",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.75029,
+    "lon": 29.71402,
+    "pin": "ward",
     "route": null,
     "note": "Bulk water supply to Polokwane from boreholes at Diepriver near Sebayeng. The draft IDP 2025/26 (p.41) describes equipping boreholes and building bulk pumping mains, with a rising main from Sebayeng to Mankweng; the Final IDP 2026/31 (p.293) says land acquisition and the water use licence were still pending. The budget gives the city office coordinates, and no document or OpenStreetMap feature shows where the wellfield is, so it has no pin.",
     "sources": [
@@ -2409,7 +2409,7 @@
         "note": "CRR; p.1491"
       }
     ],
-    "mapWard": null,
+    "mapWard": 32,
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -2974,9 +2974,9 @@
     "level": "municipal",
     "ward": "32",
     "village": "Dikgale",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.75198,
+    "lon": 29.71586,
+    "pin": "ward",
     "route": null,
     "note": "Listed in the draft IDP projects phase. Site not published. 'Dikgale' covers villages in wards 29, 32 and 33, so there is no single village to pin.",
     "sources": [
@@ -3050,7 +3050,7 @@
         "note": "CRR; p.280"
       }
     ],
-    "mapWard": null,
+    "mapWard": 32,
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4995,9 +4995,9 @@
     "level": "municipal",
     "ward": "31",
     "village": "Sencherere",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.84243,
+    "lon": 29.6756,
+    "pin": "ward",
     "route": null,
     "note": "The budget names it 'Mankweng Sencherere'. Sencherere is listed as a ward 31 village in the ward needs tables (Final IDP 2026/31 p.1348). No coordinates are published and no school-register or other point for Sencherere was found, so it has no pin and its position inside ward 31 could not be checked.",
     "sources": [
@@ -5051,7 +5051,7 @@
         "note": "'Construction of low-level bridge in Mankweng Sencherere': target achieved; p.48 (scanned page)"
       }
     ],
-    "mapWard": null,
+    "mapWard": 31,
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5122,9 +5122,9 @@
     "level": "municipal",
     "ward": "31",
     "village": "Mamotintane",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.84543,
+    "lon": 29.68032,
+    "pin": "ward",
     "route": null,
     "note": "Ward 31 in the budget and SDBIP; Mamotintane is listed as a ward 31 village (Final IDP 2026/31 p.1348). The IDP gives R1m (2026/27) and R9m (2027/28) for 0.8 km. The 2026/27 budget also has a separate CRR line 'Completion of Mamotintane road' of R14 000 000 excl in 2027/28 (p.155), probably the same road, which is not counted here. The earlier 'Completion of Hospital Road in Mankweng' (ward 31) had R31.06m appointed and was 91% done in 2023 (Final IDP 2024/25 p.456). No coordinates are published (the A-schedule gives the city default), so it has no pin.",
     "sources": [
@@ -5201,7 +5201,7 @@
         "note": "IUDG; R916 666 incl; p.165. Separate CRR line Completion of Mamotintane road R14 000 000 excl in 2027/28, p.155"
       }
     ],
-    "mapWard": null,
+    "mapWard": 31,
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5223,9 +5223,9 @@
     "level": "municipal",
     "ward": "31",
     "village": "Thabang (near Ngaleng)",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.84074,
+    "lon": 29.67376,
+    "pin": "ward",
     "route": null,
     "note": "Ward 31 in the budget A-schedule and SDBIP; Thabang is listed as a ward 31 village and Ngaleng as a ward 30 village (Final IDP 2026/31 pp.1346-1348). No coordinates are published, so it has no pin.",
     "sources": [
@@ -5274,7 +5274,7 @@
         "note": "CRR CWP_191; ward 31; 100% by target date; p.29"
       }
     ],
-    "mapWard": null,
+    "mapWard": 31,
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5296,9 +5296,9 @@
     "level": "municipal",
     "ward": "33",
     "village": "Ga-Dikgale",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.71375,
+    "lon": 29.77396,
+    "pin": "ward",
     "route": null,
     "note": "The Dikgale rural transfer station is listed as 'Ga-Dikgale ward 33, operational' (Final IDP 2026/31 p.462); the 2024/25 SDBIP tags the ramp project to ward 32. The SDBIP scope also mentions repairing a damaged electrical connection. No coordinates are published, so it has no pin.",
     "sources": [
@@ -5369,7 +5369,7 @@
         "note": "CRR; spent R269 618 incl against R826 572 incl; p.496"
       }
     ],
-    "mapWard": null,
+    "mapWard": 33,
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5473,9 +5473,9 @@
     "level": "municipal",
     "ward": "33",
     "village": "Ga-Mokgopo / Ga-Makalanyane",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.71544,
+    "lon": 29.7758,
+    "pin": "ward",
     "route": null,
     "note": "Ward 33 in the IDP and the National Treasury project register. R1 179 152 was spent in 2020/21 (Municipal Money, project PC001001002006002_00069). The Final IDP 2024/25 planned R825 652 (2024/25), R1 376 675 (2025/26) and R2 608 696 (2026/27) on its RAL roads list, VAT not stated. No later budget lists it. Mokgopo and Makalanyane are not located, so it has no pin.",
     "sources": [
@@ -5531,7 +5531,7 @@
         "note": "2024/25 project status table: R949 500, project still at planning stage (ward 33); p.549"
       }
     ],
-    "mapWard": null,
+    "mapWard": 33,
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5615,9 +5615,9 @@
     "level": "municipal",
     "ward": "3",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -24.08731,
+    "lon": 29.67715,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 2004. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -5658,7 +5658,7 @@
         "note": "Project no. 2004; R12 000 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 3,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -5680,9 +5680,9 @@
     "level": "municipal",
     "ward": "8",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.8946,
+    "lon": 29.40478,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1848.",
     "sources": [
@@ -5736,7 +5736,7 @@
         "note": "CWP_120(F) 'Construction of Low-level bridge in Ext 44': scope extended with additional Disaster Grant funding; consultant appointed for scoping and designs for rehabilitation; remaining bridge works filtered into planning and design for rehabilitation works; contractor already appointed for rehabilitation; p.47-48 (scanned pages)"
       }
     ],
-    "mapWard": null,
+    "mapWard": 8,
     "clusters": [
       "City"
     ]
@@ -5758,9 +5758,9 @@
     "level": "municipal",
     "ward": "3",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -24.08562,
+    "lon": 29.6753,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1982. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -5801,7 +5801,7 @@
         "note": "Project no. 1982; R3 761 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 3,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -5823,9 +5823,9 @@
     "level": "municipal",
     "ward": "45",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.60925,
+    "lon": 29.12652,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1978. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -5866,7 +5866,7 @@
         "note": "Project no. 1978; R365 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 45,
     "clusters": [
       "Aganang"
     ]
@@ -5888,9 +5888,9 @@
     "level": "municipal",
     "ward": "2",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -24.08436,
+    "lon": 29.55106,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1970. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -5931,7 +5931,7 @@
         "note": "Project no. 1970; R1 409 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 2,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -5953,9 +5953,9 @@
     "level": "municipal",
     "ward": "19",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.91054,
+    "lon": 29.43157,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1983. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -5996,7 +5996,7 @@
         "note": "Project no. 1983; R1 739 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 19,
     "clusters": [
       "City"
     ]
@@ -6018,9 +6018,9 @@
     "level": "municipal",
     "ward": "2",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -24.08267,
+    "lon": 29.54921,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1850.",
     "sources": [
@@ -6061,7 +6061,7 @@
         "note": "CRR; p.22"
       }
     ],
-    "mapWard": null,
+    "mapWard": 2,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -6083,9 +6083,9 @@
     "level": "municipal",
     "ward": "44",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.66236,
+    "lon": 29.00096,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1846.",
     "sources": [
@@ -6126,7 +6126,7 @@
         "note": "CRR; p.21"
       }
     ],
-    "mapWard": null,
+    "mapWard": 44,
     "clusters": [
       "Aganang"
     ]
@@ -6148,9 +6148,9 @@
     "level": "municipal",
     "ward": "28",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89226,
+    "lon": 29.83399,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1851.",
     "sources": [
@@ -6191,7 +6191,7 @@
         "note": "CRR; p.22"
       }
     ],
-    "mapWard": null,
+    "mapWard": 28,
     "clusters": [
       "Mankweng"
     ]
@@ -6213,9 +6213,9 @@
     "level": "municipal",
     "ward": "2",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -24.08788,
+    "lon": 29.55137,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1971. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -6256,7 +6256,7 @@
         "note": "Project no. 1971; R365 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 2,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -6278,9 +6278,9 @@
     "level": "municipal",
     "ward": "27",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89351,
+    "lon": 29.71574,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1854.",
     "sources": [
@@ -6321,7 +6321,7 @@
         "note": "CRR; p.22"
       }
     ],
-    "mapWard": null,
+    "mapWard": 27,
     "clusters": [
       "Mankweng"
     ]
@@ -6343,9 +6343,9 @@
     "level": "municipal",
     "ward": "27",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89703,
+    "lon": 29.71605,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1847.",
     "sources": [
@@ -6386,7 +6386,7 @@
         "note": "CRR; p.21"
       }
     ],
-    "mapWard": null,
+    "mapWard": 27,
     "clusters": [
       "Mankweng"
     ]
@@ -6408,9 +6408,9 @@
     "level": "municipal",
     "ward": "4",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -24.00354,
+    "lon": 29.81645,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1844.",
     "sources": [
@@ -6451,7 +6451,7 @@
         "note": "CRR; p.21"
       }
     ],
-    "mapWard": null,
+    "mapWard": 4,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -6473,9 +6473,9 @@
     "level": "municipal",
     "ward": "1",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -24.15787,
+    "lon": 29.35807,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1977. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -6516,7 +6516,7 @@
         "note": "Project no. 1977; R609 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 1,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -6538,9 +6538,9 @@
     "level": "municipal",
     "ward": "28",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89057,
+    "lon": 29.83214,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1974. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -6629,7 +6629,7 @@
         "note": "Project no. 1974; R3 478 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 28,
     "clusters": [
       "Mankweng"
     ]
@@ -6651,9 +6651,9 @@
     "level": "municipal",
     "ward": "3",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -24.09083,
+    "lon": 29.67746,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1972. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -6694,7 +6694,7 @@
         "note": "Project no. 1972; R504 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 3,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -6716,9 +6716,9 @@
     "level": "municipal",
     "ward": "7",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.94336,
+    "lon": 29.74125,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1857.",
     "sources": [
@@ -6759,7 +6759,7 @@
         "note": "CRR; p.22"
       }
     ],
-    "mapWard": null,
+    "mapWard": 7,
     "clusters": [
       "Mankweng"
     ]
@@ -6781,9 +6781,9 @@
     "level": "municipal",
     "ward": "18",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.72517,
+    "lon": 29.29708,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1976. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -6824,7 +6824,7 @@
         "note": "Project no. 1976; R609 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 18,
     "clusters": [
       "Moletjie"
     ]
@@ -6846,9 +6846,9 @@
     "level": "municipal",
     "ward": "10",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.8181,
+    "lon": 29.36811,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1856.",
     "sources": [
@@ -6889,7 +6889,7 @@
         "note": "CRR; p.22"
       }
     ],
-    "mapWard": null,
+    "mapWard": 10,
     "clusters": [
       "Moletjie"
     ]
@@ -6911,9 +6911,9 @@
     "level": "municipal",
     "ward": "8",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89291,
+    "lon": 29.40293,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1981. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -6954,7 +6954,7 @@
         "note": "Project no. 1981; R4 696 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 8,
     "clusters": [
       "City"
     ]
@@ -6976,9 +6976,9 @@
     "level": "municipal",
     "ward": "44",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.66067,
+    "lon": 28.99912,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1979. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -7019,7 +7019,7 @@
         "note": "Project no. 1979; R504 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 44,
     "clusters": [
       "Aganang"
     ]
@@ -7041,9 +7041,9 @@
     "level": "municipal",
     "ward": "5",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.95065,
+    "lon": 29.64659,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1973. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -7084,7 +7084,7 @@
         "note": "Project no. 1973; R504 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 5,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -7106,9 +7106,9 @@
     "level": "municipal",
     "ward": "34",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.88479,
+    "lon": 29.82224,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1845.",
     "sources": [
@@ -7149,7 +7149,7 @@
         "note": "CRR; p.21"
       }
     ],
-    "mapWard": null,
+    "mapWard": 34,
     "clusters": [
       "Mankweng"
     ]
@@ -8237,9 +8237,9 @@
     "level": "municipal",
     "ward": "25",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.8886,
+    "lon": 29.70688,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1914. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -8280,7 +8280,7 @@
         "note": "Project no. 1914; R3 478 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 25,
     "clusters": [
       "Mankweng"
     ]
@@ -8302,9 +8302,9 @@
     "level": "municipal",
     "ward": "26",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.8987,
+    "lon": 29.73625,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1912. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -8345,7 +8345,7 @@
         "note": "Project no. 1912; R2 609 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 26,
     "clusters": [
       "Mankweng"
     ]
@@ -8367,9 +8367,9 @@
     "level": "municipal",
     "ward": "31",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.84595,
+    "lon": 29.67591,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1580. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -8434,7 +8434,7 @@
         "note": "Project no. 1580; R2 739 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 31,
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -9272,9 +9272,9 @@
     "level": "municipal",
     "ward": "21",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.86177,
+    "lon": 29.54164,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 892. No pin: the budget's coordinates (-23.96289, 29.50503) fall in ward 6, not ward 21 as the budget states.",
     "sources": [
@@ -9371,7 +9371,7 @@
         "note": "Project no. 892; R870 thousand in source; p.112"
       }
     ],
-    "mapWard": null,
+    "mapWard": 21,
     "clusters": [
       "City"
     ]
@@ -9568,9 +9568,9 @@
     "level": "municipal",
     "ward": "13",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.87251,
+    "lon": 29.39556,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1725. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -9664,7 +9664,7 @@
         "note": "CRR; outer year; p.24"
       }
     ],
-    "mapWard": null,
+    "mapWard": 13,
     "clusters": [
       "Seshego"
     ]
@@ -9686,9 +9686,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.83046,
+    "lon": 29.48146,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1744. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -9792,7 +9792,7 @@
         "note": "Project no. 1744; R870 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -10326,9 +10326,9 @@
     "level": "municipal",
     "ward": "13",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.87082,
+    "lon": 29.39371,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1723. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -10467,7 +10467,7 @@
         "note": "CWP_68 'Electrification of Urban Households (INEP top up)'; payment and completion certificates; p.44 (scanned page)"
       }
     ],
-    "mapWard": null,
+    "mapWard": 13,
     "clusters": [
       "Seshego"
     ]
@@ -10489,9 +10489,9 @@
     "level": "municipal",
     "ward": "13",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.87338,
+    "lon": 29.39063,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1724. No pin: the budget's coordinates (-23.87781, 29.42239) fall in ward 23, not ward 13 as the budget states.",
     "sources": [
@@ -10571,7 +10571,7 @@
         "note": "CRR; incl R8 625 000; p.24"
       }
     ],
-    "mapWard": null,
+    "mapWard": 13,
     "clusters": [
       "Seshego"
     ]
@@ -10817,9 +10817,9 @@
     "level": "municipal",
     "ward": "8",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89812,
+    "lon": 29.40508,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1757. No pin: the budget's coordinates (-23.87669, 29.36014) fall in ward 13, not ward 8 as the budget states.",
     "sources": [
@@ -10987,7 +10987,7 @@
         "note": "Project no. 1757; R34 783 thousand in source; p.112"
       }
     ],
-    "mapWard": null,
+    "mapWard": 8,
     "clusters": [
       "City"
     ]
@@ -11009,9 +11009,9 @@
     "level": "municipal",
     "ward": "13",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.86659,
+    "lon": 29.39397,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1739. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -11264,7 +11264,7 @@
         "note": "CWP_53; completion and capitalisation certificates; p.43 (scanned page)"
       }
     ],
-    "mapWard": null,
+    "mapWard": 13,
     "clusters": [
       "Seshego"
     ]
@@ -11397,9 +11397,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.83567,
+    "lon": 29.48361,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1793. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects. 2025/26 original and adjusted figures are from SB19 (R thousand) because no matching Annexure A line was found.",
     "sources": [
@@ -11449,7 +11449,7 @@
         "note": "Project no. 1793; R thousand in source; p.103"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -11471,9 +11471,9 @@
     "level": "municipal",
     "ward": "13",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.87838,
+    "lon": 29.39251,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1794. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -11553,7 +11553,7 @@
         "note": "CRR; incl R1 725 000; p.24"
       }
     ],
-    "mapWard": null,
+    "mapWard": 13,
     "clusters": [
       "Seshego"
     ]
@@ -11575,9 +11575,9 @@
     "level": "municipal",
     "ward": "13",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.86965,
+    "lon": 29.38862,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1951. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -11666,7 +11666,7 @@
         "note": "Project no. 1951; R870 thousand in source; p.112"
       }
     ],
-    "mapWard": null,
+    "mapWard": 13,
     "clusters": [
       "Seshego"
     ]
@@ -11792,9 +11792,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.82871,
+    "lon": 29.48594,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1740. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -11996,7 +11996,7 @@
         "note": "CWP_67: project evaluated (BEC) and busy with BAC processes; to be appointed multi-year (3 years); p.44 (scanned page)"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -12306,9 +12306,9 @@
     "level": "municipal",
     "ward": "13",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.87685,
+    "lon": 29.38806,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1741. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -12449,7 +12449,7 @@
         "note": "Project no. 1741; R870 thousand in source; p.112"
       }
     ],
-    "mapWard": null,
+    "mapWard": 13,
     "clusters": [
       "Seshego"
     ]
@@ -13080,9 +13080,9 @@
     "level": "municipal",
     "ward": "39",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89505,
+    "lon": 29.4566,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1727. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -13335,7 +13335,7 @@
         "note": "CWP_62 'Retrofit streetlights to Solar streetlights in the CBD streets'; completion certificate and close-out report; p.44 (scanned page)"
       }
     ],
-    "mapWard": null,
+    "mapWard": 39,
     "clusters": [
       "City"
     ]
@@ -13357,9 +13357,9 @@
     "level": "municipal",
     "ward": "20",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.94105,
+    "lon": 29.4677,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1950. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -13437,7 +13437,7 @@
         "note": "Project no. 1950; R1 304 thousand in source; p.112"
       }
     ],
-    "mapWard": null,
+    "mapWard": 20,
     "clusters": [
       "City"
     ]
@@ -13799,9 +13799,9 @@
     "level": "municipal",
     "ward": "13",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.86486,
+    "lon": 29.39018,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1567. No pin: the budget's coordinates (-23.87781, 29.42239) fall in ward 23, not ward 13 as the budget states.",
     "sources": [
@@ -13921,7 +13921,7 @@
         "note": "CRR; outer year; p.24"
       }
     ],
-    "mapWard": null,
+    "mapWard": 13,
     "clusters": [
       "Seshego"
     ]
@@ -14316,9 +14316,9 @@
     "level": "municipal",
     "ward": "12",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.83661,
+    "lon": 29.35815,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1961. No pin: the budget's coordinates (-23.82928, 29.37972) fall outside Polokwane Municipality.",
     "sources": [
@@ -14359,7 +14359,7 @@
         "note": "Project no. 1961; R870 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 12,
     "clusters": [
       "Seshego"
     ]
@@ -14662,9 +14662,9 @@
     "level": "municipal",
     "ward": "14",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.84295,
+    "lon": 29.41934,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1792, 2023. No pin: the budget's coordinates (-23.87158, 29.40717) fall in ward 8, not ward 14 as the budget states.",
     "sources": [
@@ -14792,7 +14792,7 @@
         "note": "Project no. 2023; R8 885 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 14,
     "clusters": [
       "Seshego"
     ]
@@ -15546,9 +15546,9 @@
     "level": "municipal",
     "ward": "8",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89116,
+    "lon": 29.40741,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 2012. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -15650,7 +15650,7 @@
         "note": "Project no. 2012; R2 500 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 8,
     "clusters": [
       "City"
     ]
@@ -16576,9 +16576,9 @@
     "level": "municipal",
     "ward": "22",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.95353,
+    "lon": 29.4382,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1555. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -16719,7 +16719,7 @@
         "note": "Project no. 1555; R609 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 22,
     "clusters": [
       "City"
     ]
@@ -17092,9 +17092,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.83215,
+    "lon": 29.48331,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1862. Ward differs between documents: SA36 2026/27 gives 23, SB19 (adjustments) gives All; the SA36 ward is used. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -17228,7 +17228,7 @@
         "note": "Project no. 1862; R435 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -17536,9 +17536,9 @@
     "level": "municipal",
     "ward": "22",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.95184,
+    "lon": 29.43636,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 2013. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -17592,7 +17592,7 @@
         "note": "CRR CWP_115; fencing of a municipal park with outdoor gym equipment 'at Seshego Zone 8' by 30 June 2027 (the budget gives ward 22); same as budget R3 000 000 excl; p.25"
       }
     ],
-    "mapWard": null,
+    "mapWard": 22,
     "clusters": [
       "City"
     ]
@@ -18337,9 +18337,9 @@
     "level": "municipal",
     "ward": "8",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89547,
+    "lon": 29.39985,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1996. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -18417,7 +18417,7 @@
         "note": "Project no. 1996; R1 859 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 8,
     "clusters": [
       "City"
     ]
@@ -19303,9 +19303,9 @@
     "level": "municipal",
     "ward": "35",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.68277,
+    "lon": 29.22919,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1907. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -19394,7 +19394,7 @@
         "note": "Project no. 1907; R4 348 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 35,
     "clusters": [
       "Moletjie"
     ]
@@ -19481,9 +19481,9 @@
     "level": "municipal",
     "ward": "20",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.93761,
+    "lon": 29.47034,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 871. No pin: the budget's coordinates (-23.90615, 29.44889) fall in ward 39, not ward 20 as the budget states.",
     "sources": [
@@ -19633,7 +19633,7 @@
         "note": "CWP_134: access denied at Seshego by the taxi industry for two months; financial constraints; inclement weather; p.52 (scanned page)"
       }
     ],
-    "mapWard": null,
+    "mapWard": 20,
     "clusters": [
       "City"
     ]
@@ -19817,9 +19817,9 @@
     "level": "municipal",
     "ward": "22",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.95111,
+    "lon": 29.44485,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 493. No pin: the budget's coordinates (-23.90489, 29.44901) fall in ward 39, not ward 22 as the budget states.",
     "sources": [
@@ -20010,7 +20010,7 @@
         "note": "CWP_133: inclement weather; delays obtaining Jorissen Street road re-test results, which confirmed rework of the top layers; p.51-52 (scanned pages)"
       }
     ],
-    "mapWard": null,
+    "mapWard": 22,
     "clusters": [
       "City"
     ]
@@ -20318,9 +20318,9 @@
     "level": "municipal",
     "ward": "17",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.86166,
+    "lon": 29.40125,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 559. Ward differs between documents: SA36 2026/27 gives 17, SB19 (adjustments) gives 14; the SA36 ward is used. No pin: the budget's coordinates (-24.46318, 29.69256) fall outside Polokwane Municipality.",
     "sources": [
@@ -20456,7 +20456,7 @@
         "note": "IUDG CWP_153; paving of 0.7 km by 30 June 2027 (review of designs first), ward 17; same as budget R4 347 826 excl; p.28"
       }
     ],
-    "mapWard": null,
+    "mapWard": 17,
     "clusters": [
       "Seshego"
     ]
@@ -20478,9 +20478,9 @@
     "level": "municipal",
     "ward": "41",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.86109,
+    "lon": 29.04968,
+    "pin": "ward",
     "route": null,
     "note": "Ward taken from the project description; the budget tables give no ward.",
     "sources": [
@@ -20579,7 +20579,7 @@
         "note": "IUDG; incl R1 000 000; p.165"
       }
     ],
-    "mapWard": null,
+    "mapWard": 41,
     "clusters": [
       "Aganang"
     ]
@@ -20601,9 +20601,9 @@
     "level": "municipal",
     "ward": "43",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.74285,
+    "lon": 28.92923,
+    "pin": "ward",
     "route": null,
     "note": "Ward taken from the project description; the budget tables give no ward.",
     "sources": [
@@ -20672,7 +20672,7 @@
         "note": "IUDG; incl R1 000 000; p.165"
       }
     ],
-    "mapWard": null,
+    "mapWard": 43,
     "clusters": [
       "Aganang"
     ]
@@ -20896,9 +20896,9 @@
     "level": "municipal",
     "ward": "44",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.66588,
+    "lon": 29.00127,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 739. No pin: the budget's coordinates (-24.17219, 29.53997) fall in ward 2, not ward 44 as the budget states.",
     "sources": [
@@ -20998,7 +20998,7 @@
         "note": "IUDG; incl R1 340 668; RAL roads list; p.28"
       }
     ],
-    "mapWard": null,
+    "mapWard": 44,
     "clusters": [
       "Aganang"
     ]
@@ -21750,9 +21750,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.83302,
+    "lon": 29.47838,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1722, 1960. Ward differs between documents: SA36 2026/27 gives 23, SB19 (adjustments) gives 39; the SA36 ward is used. No pin: the budget's coordinates (-23.86978, 29.48250) fall in ward 21, not ward 23 as the budget states.",
     "sources": [
@@ -21955,7 +21955,7 @@
         "note": "Project no. 1960; R1 739 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -21977,9 +21977,9 @@
     "level": "municipal",
     "ward": "39",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89336,
+    "lon": 29.45476,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 427. Ward differs between documents: SA36 2026/27 gives 39, SB19 (adjustments) gives 23; the SA36 ward is used. No pin: the budget's coordinates (-23.86984, 29.48249) fall in ward 23, not ward 39 as the budget states. 2025/26 original and adjusted figures are from SB19 (R thousand) because no matching Annexure A line was found.",
     "sources": [
@@ -22094,7 +22094,7 @@
         "note": "Project no. 427; R8 524 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 39,
     "clusters": [
       "City"
     ]
@@ -22116,9 +22116,9 @@
     "level": "municipal",
     "ward": "10",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.81642,
+    "lon": 29.36627,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 547, 1003. No pin: the budget's coordinates (-23.80550, 29.36581) fall in ward 16, not ward 10 as the budget states.",
     "sources": [
@@ -22185,7 +22185,7 @@
         "note": "Project no. 547; R1 000 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 10,
     "clusters": [
       "Moletjie"
     ]
@@ -23118,9 +23118,9 @@
     "level": "municipal",
     "ward": "22",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.95009,
+    "lon": 29.44084,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1719. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -23240,7 +23240,7 @@
         "note": "CRR; outer year; p.21"
       }
     ],
-    "mapWard": null,
+    "mapWard": 22,
     "clusters": [
       "City"
     ]
@@ -23327,9 +23327,9 @@
     "level": "municipal",
     "ward": "26",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89701,
+    "lon": 29.73441,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 317. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -23450,7 +23450,7 @@
         "note": "CRR; outer year; p.25"
       }
     ],
-    "mapWard": null,
+    "mapWard": 26,
     "clusters": [
       "Mankweng"
     ]
@@ -23737,9 +23737,9 @@
     "level": "municipal",
     "ward": "31",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.83899,
+    "lon": 29.67824,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1956. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -23780,7 +23780,7 @@
         "note": "Project no. 1956; R870 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 31,
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -23802,9 +23802,9 @@
     "level": "municipal",
     "ward": "31",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.8433,
+    "lon": 29.67068,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 2001. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -23845,7 +23845,7 @@
         "note": "Project no. 2001; R14 000 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 31,
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -24317,9 +24317,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.83515,
+    "lon": 29.48802,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1908, 1943. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -24469,7 +24469,7 @@
         "note": "Project no. 1908; R2 174 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -24653,9 +24653,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.82623,
+    "lon": 29.48172,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 725. No pin: the budget's coordinates (-23.87261, 29.42519) fall in ward 14, not ward 23 as the budget states.",
     "sources": [
@@ -24746,7 +24746,7 @@
         "note": "Project no. 725; R1 000 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -25439,9 +25439,9 @@
     "level": "municipal",
     "ward": "14",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.84126,
+    "lon": 29.4175,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1957. No pin: the budget's coordinates (-23.872, 29.455) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -25482,7 +25482,7 @@
         "note": "Project no. 1957; R870 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 14,
     "clusters": [
       "Seshego"
     ]
@@ -25504,9 +25504,9 @@
     "level": "municipal",
     "ward": "14",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.84647,
+    "lon": 29.41965,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 817. No pin: the budget's coordinates (-23.872, 29.455) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -25547,7 +25547,7 @@
         "note": "Project no. 817; R870 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 14,
     "clusters": [
       "Seshego"
     ]
@@ -25569,9 +25569,9 @@
     "level": "municipal",
     "ward": "34",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.88832,
+    "lon": 29.82255,
+    "pin": "ward",
     "route": null,
     "note": "Ward taken from the project description; the budget tables give no ward.",
     "sources": [
@@ -25649,7 +25649,7 @@
         "note": "IUDG; incl R1 000 000; p.165"
       }
     ],
-    "mapWard": null,
+    "mapWard": 34,
     "clusters": [
       "Mankweng"
     ]
@@ -25671,9 +25671,9 @@
     "level": "municipal",
     "ward": "35",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.68446,
+    "lon": 29.23103,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 816. No pin: the budget's coordinates (-23.86310, 29.36633) fall in ward 11, not ward 35 as the budget states.",
     "sources": [
@@ -25718,7 +25718,7 @@
         "note": "Project no. 816; R870 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 35,
     "clusters": [
       "Moletjie"
     ]
@@ -25740,9 +25740,9 @@
     "level": "municipal",
     "ward": "27",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89438,
+    "lon": 29.71081,
+    "pin": "ward",
     "route": null,
     "note": "Ward taken from the project description; the budget tables give no ward.",
     "sources": [
@@ -25820,7 +25820,7 @@
         "note": "IUDG; incl R1 000 000; p.165"
       }
     ],
-    "mapWard": null,
+    "mapWard": 27,
     "clusters": [
       "Mankweng"
     ]
@@ -26908,9 +26908,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.83802,
+    "lon": 29.48026,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1942. No pin: the budget's coordinates (-23.872, 29.455) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -26975,7 +26975,7 @@
         "note": "Project no. 1942; R8 696 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -26997,9 +26997,9 @@
     "level": "municipal",
     "ward": "22",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.94762,
+    "lon": 29.43661,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 364. Ward differs between documents: SA36 2026/27 gives 22, SB19 (adjustments) gives 22, 39; the SA36 ward is used. No pin: the budget's coordinates (-23.90456, 29.46417) fall in ward 39, not ward 22 as the budget states.",
     "sources": [
@@ -27188,7 +27188,7 @@
         "note": "Project no. 364; R870 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 22,
     "clusters": [
       "City"
     ]
@@ -27353,9 +27353,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.82972,
+    "lon": 29.48995,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 2000. No pin: the budget's coordinates (-23.872, 29.455) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -27409,7 +27409,7 @@
         "note": "CRR CWP_206; 3 km of roads in Ladanna rehabilitated by 30 June 2027, ward 23; same as budget R7 500 000 excl; p.29"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -28049,9 +28049,9 @@
     "level": "municipal",
     "ward": "26",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89526,
+    "lon": 29.73888,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1046. No pin: the budget's coordinates (-23.877, 29.442) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -28252,7 +28252,7 @@
         "note": "Project no. 1046; R7 826 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 26,
     "clusters": [
       "Mankweng"
     ]
@@ -28869,9 +28869,9 @@
     "level": "municipal",
     "ward": "4",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -24.00185,
+    "lon": 29.81461,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 2003. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -28936,7 +28936,7 @@
         "note": "Project no. 2003; R8 000 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 4,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -29832,9 +29832,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.82929,
+    "lon": 29.47637,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1841. No pin: the budget's coordinates (-23.88711, 29.42928) fall in ward 19, not ward 23 as the budget states.",
     "sources": [
@@ -29899,7 +29899,7 @@
         "note": "PTNG; p.22"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -29921,9 +29921,9 @@
     "level": "municipal",
     "ward": "20",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.93936,
+    "lon": 29.46586,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1997. No pin: the budget's coordinates (-23.91439, 29.75542) fall in ward 28, not ward 20 as the budget states.",
     "sources": [
@@ -29977,7 +29977,7 @@
         "note": "IUDG CWP_164; planning: detailed designs (SDBIP ward column: '6 Dalmada'; the budget gives ward 20); same as budget R1 000 000 excl; p.28"
       }
     ],
-    "mapWard": null,
+    "mapWard": 20,
     "clusters": [
       "City"
     ]
@@ -30528,9 +30528,9 @@
     "level": "municipal",
     "ward": "25",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.88691,
+    "lon": 29.70503,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 561. No pin: the budget's coordinates (-23.89206, 29.41729) fall in ward 8, not ward 25 as the budget states.",
     "sources": [
@@ -30614,7 +30614,7 @@
         "note": "Project no. 561; R870 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 25,
     "clusters": [
       "Mankweng"
     ]
@@ -30636,9 +30636,9 @@
     "level": "municipal",
     "ward": "18",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.72348,
+    "lon": 29.29524,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 2021. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -30679,7 +30679,7 @@
         "note": "Project no. 2021; R15 000 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 18,
     "clusters": [
       "Moletjie"
     ]
@@ -30701,9 +30701,9 @@
     "level": "municipal",
     "ward": "16",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.77727,
+    "lon": 29.35005,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 574. No pin: the budget's coordinates (-23.82294, 29.28756) fall in ward 9, not ward 16 as the budget states.",
     "sources": [
@@ -30789,7 +30789,7 @@
         "note": "IUDG; incl R1 000 000; p.165"
       }
     ],
-    "mapWard": null,
+    "mapWard": 16,
     "clusters": [
       "Moletjie"
     ]
@@ -30989,9 +30989,9 @@
     "level": "municipal",
     "ward": "13",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.87208,
+    "lon": 29.38526,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 907. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -31121,7 +31121,7 @@
         "note": "Project no. 907; R8 696 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 13,
     "clusters": [
       "Seshego"
     ]
@@ -31363,9 +31363,9 @@
     "level": "municipal",
     "ward": "37",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.81703,
+    "lon": 29.3942,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 767. No pin: the budget's coordinates (-23.85194, 29.40000) fall in ward 17, not ward 37 as the budget states.",
     "sources": [
@@ -31542,7 +31542,7 @@
         "note": "Project no. 767; R870 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 37,
     "clusters": [
       "Seshego"
     ]
@@ -31810,9 +31810,9 @@
     "level": "municipal",
     "ward": "37",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.81534,
+    "lon": 29.39236,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 769. No pin: the budget's coordinates (-23.84958, 29.35322) fall in ward 11, not ward 37 as the budget states.",
     "sources": [
@@ -31989,7 +31989,7 @@
         "note": "Project no. 769; R870 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 37,
     "clusters": [
       "Seshego"
     ]
@@ -32015,9 +32015,9 @@
     "level": "municipal",
     "ward": "11",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.83909,
+    "lon": 29.35179,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 770. No pin: the budget's coordinates (-23.83469, 29.39248) fall in ward 37, not ward 11 as the budget states.",
     "sources": [
@@ -32194,7 +32194,7 @@
         "note": "CWP_76: completion of 0.204 km storm water system; practical and completion certificates; p.45 (scanned page)"
       }
     ],
-    "mapWard": null,
+    "mapWard": 11,
     "clusters": [
       "Seshego"
     ]
@@ -32277,9 +32277,9 @@
     "level": "municipal",
     "ward": "39",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89857,
+    "lon": 29.45691,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1944. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -32381,7 +32381,7 @@
         "note": "Project no. 1944; R4 282 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 39,
     "clusters": [
       "City"
     ]
@@ -32717,9 +32717,9 @@
     "level": "municipal",
     "ward": "37",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.82055,
+    "lon": 29.39451,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 843. No pin: the budget's coordinates (-23.81944, 29.52222) fall in ward 23, not ward 37 as the budget states.",
     "sources": [
@@ -32804,7 +32804,7 @@
         "note": "Project no. 843; R870 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 37,
     "clusters": [
       "Seshego"
     ]
@@ -32904,9 +32904,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.83931,
+    "lon": 29.48666,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1991. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -32971,7 +32971,7 @@
         "note": "Project no. 1991; R5 009 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -33588,9 +33588,9 @@
     "level": "municipal",
     "ward": "25",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.88516,
+    "lon": 29.70951,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1808.",
     "sources": [
@@ -33631,7 +33631,7 @@
         "note": "IUDG; p.24"
       }
     ],
-    "mapWard": null,
+    "mapWard": 25,
     "clusters": [
       "Mankweng"
     ]
@@ -34148,9 +34148,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.82424,
+    "lon": 29.48579,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1666. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -34271,7 +34271,7 @@
         "note": "RBIG; outer year; p.24"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -34388,9 +34388,9 @@
     "level": "municipal",
     "ward": "12",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.83493,
+    "lon": 29.3563,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 814. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -34566,7 +34566,7 @@
         "note": "CWP_45 'Refurbishment of Seshego WWTW Phase 2': scoping report; POE draft feasibility report; p.41 (scanned page)"
       }
     ],
-    "mapWard": null,
+    "mapWard": 12,
     "clusters": [
       "Seshego"
     ]
@@ -34780,9 +34780,9 @@
     "level": "municipal",
     "ward": "14",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.84382,
+    "lon": 29.41442,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1619. No pin: the budget's coordinates (-23.99318, 29.45853) fall in ward 6, not ward 14 as the budget states.",
     "sources": [
@@ -34974,7 +34974,7 @@
         "note": "CWP_48 'Polokwane x108 design and implementation of internal engineering services Sewer'; final feasibility report; p.42 (scanned page)"
       }
     ],
-    "mapWard": null,
+    "mapWard": 14,
     "clusters": [
       "Seshego"
     ]
@@ -34996,9 +34996,9 @@
     "level": "municipal",
     "ward": "1",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -24.15618,
+    "lon": 29.35622,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1662. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -35184,7 +35184,7 @@
         "note": "Project no. 1662; R1 739 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 1,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -35269,9 +35269,9 @@
     "level": "municipal",
     "ward": "13",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.86162,
+    "lon": 29.39505,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1964. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -35373,7 +35373,7 @@
         "note": "Project no. 1964; R4 348 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 13,
     "clusters": [
       "Seshego"
     ]
@@ -35812,9 +35812,9 @@
     "level": "municipal",
     "ward": "40",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.90186,
+    "lon": 29.1772,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 250. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -36039,7 +36039,7 @@
         "note": "Project no. 250; R4 669 thousand in source; p.111"
       }
     ],
-    "mapWard": null,
+    "mapWard": 40,
     "clusters": [
       "Aganang"
     ]
@@ -36655,9 +36655,9 @@
     "level": "municipal",
     "ward": "17",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.85998,
+    "lon": 29.3994,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 606. No pin: the budget's coordinates (-23.89864, 29.38411) fall in ward 1, not ward 17 as the budget states.",
     "sources": [
@@ -36777,7 +36777,7 @@
         "note": "IUDG CWP_75; repairs of pool plant and equipment by 30 June 2027; same as budget R260 870 excl; p.23"
       }
     ],
-    "mapWard": null,
+    "mapWard": 17,
     "clusters": [
       "Seshego"
     ]
@@ -37455,9 +37455,9 @@
     "level": "municipal",
     "ward": "8",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.8976,
+    "lon": 29.40949,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 2005. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -37535,7 +37535,7 @@
         "note": "Project no. 2005; R5 000 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 8,
     "clusters": [
       "City"
     ]
@@ -37557,9 +37557,9 @@
     "level": "municipal",
     "ward": "8",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.88869,
+    "lon": 29.40319,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 2007. No pin: the budget's coordinates (-23.872, 29.455) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -37613,7 +37613,7 @@
         "note": "CRR CWP_208; 0.6 km stormwater at Ext 73 by 30 June 2027, ward 8; same as budget R5 000 000 excl; p.30"
       }
     ],
-    "mapWard": null,
+    "mapWard": 8,
     "clusters": [
       "City"
     ]
@@ -37823,9 +37823,9 @@
     "level": "municipal",
     "ward": "14",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.84882,
+    "lon": 29.4163,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1842.",
     "sources": [
@@ -37866,7 +37866,7 @@
         "note": "CRR; p.21"
       }
     ],
-    "mapWard": null,
+    "mapWard": 14,
     "clusters": [
       "Seshego"
     ]
@@ -37888,9 +37888,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.83649,
+    "lon": 29.47581,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1910. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -37944,7 +37944,7 @@
         "note": "CRR CWP_136; upgrade the stormwater drainage system at Stores Ladanna by 30 June 2027 (SDBIP ward column: '39 City CBD'; the budget gives ward 23); same as budget R1 304 348 excl; p.26"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -38294,9 +38294,9 @@
     "level": "municipal",
     "ward": "36",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.76402,
+    "lon": 29.42022,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 867. No pin: the budget's coordinates (-23.69003, 29.39511) fall in ward 38, not ward 36 as the budget states.",
     "sources": [
@@ -38363,7 +38363,7 @@
         "note": "Project no. 867; R25 217 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 36,
     "clusters": [
       "Moletjie"
     ]
@@ -38621,9 +38621,9 @@
     "level": "municipal",
     "ward": "27",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89651,
+    "lon": 29.72045,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1632. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -38778,7 +38778,7 @@
         "note": "Project no. 1632; R4 348 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 27,
     "clusters": [
       "Mankweng"
     ]
@@ -38889,9 +38889,9 @@
     "level": "municipal",
     "ward": "26",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89279,
+    "lon": 29.73466,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1633. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -39046,7 +39046,7 @@
         "note": "Project no. 1633; R4 348 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 26,
     "clusters": [
       "Mankweng"
     ]
@@ -39237,9 +39237,9 @@
     "level": "municipal",
     "ward": "17",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.86519,
+    "lon": 29.40156,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1634. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -39478,7 +39478,7 @@
         "note": "CWP_125 'Upgrading of Storm water in Seshego': sewer pipe burst upstream flowed into pre-shaped drains, damaging the working area; burst reported to Water and Sanitation; p.49 (scanned page)"
       }
     ],
-    "mapWard": null,
+    "mapWard": 17,
     "clusters": [
       "Seshego"
     ]
@@ -39502,9 +39502,9 @@
     "level": "municipal",
     "ward": "20",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.94457,
+    "lon": 29.46801,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 308, 1729. No pin: the budget's coordinates (-23.90190, 29.48792) fall in ward 21, not ward 20 as the budget states.",
     "sources": [
@@ -39621,7 +39621,7 @@
         "note": "Project no. 308; R8 696 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 20,
     "clusters": [
       "City"
     ]
@@ -39977,9 +39977,9 @@
     "level": "municipal",
     "ward": "4",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -24.00706,
+    "lon": 29.81676,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 312. No pin: the budget's coordinates (-24.16333, 29.46711) fall in ward 1, not ward 4 as the budget states.",
     "sources": [
@@ -40129,7 +40129,7 @@
         "note": "Project no. 312; R1 304 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 4,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -40151,9 +40151,9 @@
     "level": "municipal",
     "ward": "4",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -24.00441,
+    "lon": 29.81153,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 311. No pin: the budget's coordinates (-24.16591, 29.53928) fall in ward 2, not ward 4 as the budget states.",
     "sources": [
@@ -40303,7 +40303,7 @@
         "note": "Project no. 311; R1 304 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 4,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -40325,9 +40325,9 @@
     "level": "municipal",
     "ward": "20",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.94192,
+    "lon": 29.46278,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1663. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -40420,7 +40420,7 @@
         "note": "CRR; incl R575 000; p.25"
       }
     ],
-    "mapWard": null,
+    "mapWard": 20,
     "clusters": [
       "City"
     ]
@@ -40511,9 +40511,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.83408,
+    "lon": 29.49211,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1551. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -40630,7 +40630,7 @@
         "note": "Project no. 1551; R870 thousand in source; p.110"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -40652,9 +40652,9 @@
     "level": "municipal",
     "ward": "45",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.60756,
+    "lon": 29.12468,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1932. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -40695,7 +40695,7 @@
         "note": "Project no. 1932; R870 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 45,
     "clusters": [
       "Aganang"
     ]
@@ -40717,9 +40717,9 @@
     "level": "municipal",
     "ward": "40",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.90017,
+    "lon": 29.17535,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1966. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -40808,7 +40808,7 @@
         "note": "Project no. 1966; R4 348 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 40,
     "clusters": [
       "Aganang"
     ]
@@ -40830,9 +40830,9 @@
     "level": "municipal",
     "ward": "4",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.99762,
+    "lon": 29.81487,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 266. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -40958,7 +40958,7 @@
         "note": "Project no. 266; R3 781 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 4,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -41683,9 +41683,9 @@
     "level": "municipal",
     "ward": "40",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.90538,
+    "lon": 29.17751,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1667. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -41862,7 +41862,7 @@
         "note": "Project no. 1667; R4 348 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 40,
     "clusters": [
       "Aganang"
     ]
@@ -42109,9 +42109,9 @@
     "level": "municipal",
     "ward": "43",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.74117,
+    "lon": 28.92739,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1954. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -42200,7 +42200,7 @@
         "note": "Project no. 1954; R599 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 43,
     "clusters": [
       "Aganang"
     ]
@@ -42364,9 +42364,9 @@
     "level": "municipal",
     "ward": "45",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.61277,
+    "lon": 29.12683,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1953. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -42431,7 +42431,7 @@
         "note": "Project no. 1953; R4 762 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 45,
     "clusters": [
       "Aganang"
     ]
@@ -43915,9 +43915,9 @@
     "level": "municipal",
     "ward": "9",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.81837,
+    "lon": 29.24853,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 530. No pin: the budget's coordinates (-23.67975, 29.03916) fall in ward 44, not ward 9 as the budget states.",
     "sources": [
@@ -44091,7 +44091,7 @@
         "note": "Project no. 530; R6 957 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 9,
     "clusters": [
       "Moletjie"
     ]
@@ -44340,9 +44340,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.8245,
+    "lon": 29.47793,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1212. No pin: the budget's coordinates (-23.91503, 29.47861) fall in ward 22, not ward 23 as the budget states.",
     "sources": [
@@ -44543,7 +44543,7 @@
         "note": "CWP_47: bulk lines, valves and completion; defective work on the existing pipeline installed by the previous contractor; VO submitted for remedial works; completion anticipated 31 August 2026; p.42 (scanned page)"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -44569,9 +44569,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.84175,
+    "lon": 29.48206,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1985. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -44651,7 +44651,7 @@
         "note": "CRR CWP_33; commissioning of the boreholes and close-out by 30 June 2027; same as budget R434 783 excl; p.22"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -44675,9 +44675,9 @@
     "level": "municipal",
     "ward": "23",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.8257,
+    "lon": 29.49095,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1210. No pin: the budget's coordinates (-23.91503, 29.47861) fall in ward 22, not ward 23 as the budget states.",
     "sources": [
@@ -44878,7 +44878,7 @@
         "note": "CWP_46 'Polokwane Bulk Water Supply (Sandriver Water Treatment Works)': civil, mechanical and electrical works; target not achieved due to defective work on up-flow filters, flow meters (concrete roof slab) and waterproofing of the contact tank storage; contractor submitted a variation order; p.42 (scanned page)"
       }
     ],
-    "mapWard": null,
+    "mapWard": 23,
     "clusters": [
       "City"
     ]
@@ -45820,9 +45820,9 @@
     "level": "municipal",
     "ward": "5",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.94897,
+    "lon": 29.64475,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1775. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -45889,7 +45889,7 @@
         "note": "IUDG; incl R2 300 000; p.23"
       }
     ],
-    "mapWard": null,
+    "mapWard": 5,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -46199,9 +46199,9 @@
     "level": "municipal",
     "ward": "42",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.7523,
+    "lon": 29.11619,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1697. No pin: the budget's coordinates (-23.87669, 29.36014) fall in ward 13, not ward 42 as the budget states.",
     "sources": [
@@ -46375,7 +46375,7 @@
         "note": "Project no. 1697; R7 652 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 42,
     "clusters": [
       "Aganang"
     ]
@@ -46622,9 +46622,9 @@
     "level": "municipal",
     "ward": "27",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89938,
+    "lon": 29.71269,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 337. No pin: the budget's coordinates (-23.94600, 29.73100) fall in ward 7, not ward 27 as the budget states.",
     "sources": [
@@ -46849,7 +46849,7 @@
         "note": "Project no. 337; R7 718 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 27,
     "clusters": [
       "Mankweng"
     ]
@@ -46871,9 +46871,9 @@
     "level": "municipal",
     "ward": "27",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.90067,
+    "lon": 29.71909,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1776. No pin: the budget's coordinates (-23.913, 29.453) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -46940,7 +46940,7 @@
         "note": "CRR; incl R4 025 000; p.23"
       }
     ],
-    "mapWard": null,
+    "mapWard": 27,
     "clusters": [
       "Mankweng"
     ]
@@ -47187,9 +47187,9 @@
     "level": "municipal",
     "ward": "3",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -24.08387,
+    "lon": 29.67978,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 343. No pin: the budget's coordinates (-24.00850, 29.81580) fall in ward 4, not ward 3 as the budget states.",
     "sources": [
@@ -47414,7 +47414,7 @@
         "note": "Project no. 343; R7 324 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 3,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -47436,9 +47436,9 @@
     "level": "municipal",
     "ward": "4",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -24.00941,
+    "lon": 29.81341,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1777. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -47585,7 +47585,7 @@
         "note": "Project no. 1777; R4 348 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 4,
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -48780,9 +48780,9 @@
     "level": "municipal",
     "ward": "10",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.82163,
+    "lon": 29.36842,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 924. No pin: the budget's coordinates (-23.82982, 29.33264) fall in ward 16, not ward 10 as the budget states.",
     "sources": [
@@ -48983,7 +48983,7 @@
         "note": "Project no. 924; R6 957 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 10,
     "clusters": [
       "Moletjie"
     ]
@@ -49592,9 +49592,9 @@
     "level": "municipal",
     "ward": "22",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.95067,
+    "lon": 29.43127,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 353. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -49674,7 +49674,7 @@
         "note": "Project no. 353; R8 696 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 22,
     "clusters": [
       "City"
     ]
@@ -49696,9 +49696,9 @@
     "level": "municipal",
     "ward": "12",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.83318,
+    "lon": 29.36078,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 1992. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -49776,7 +49776,7 @@
         "note": "Project no. 1992; R6 957 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 12,
     "clusters": [
       "Seshego"
     ]
@@ -49798,9 +49798,9 @@
     "level": "municipal",
     "ward": "28",
     "village": "",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.88883,
+    "lon": 29.83662,
+    "pin": "ward",
     "route": null,
     "note": "Budget project no. 936. No pin: the budget's coordinates (-23.891, 29.382) are a placeholder repeated on many unrelated projects.",
     "sources": [
@@ -49923,7 +49923,7 @@
         "note": "Project no. 936; R5 217 thousand in source; p.109"
       }
     ],
-    "mapWard": null,
+    "mapWard": 28,
     "clusters": [
       "Mankweng"
     ]
@@ -59755,9 +59755,9 @@
     "level": "national",
     "ward": "34",
     "village": "Ga-Kgole",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.8831,
+    "lon": 29.82039,
+    "pin": "ward",
     "route": null,
     "note": "National (Eskom) project. Ward from the Final IDP 2026/31 ward 34 needs list, which names 'Ga-Kgole Extensions' (p.1381). No coordinates, so there is no pin.",
     "sources": [
@@ -59782,7 +59782,7 @@
         "note": "Eskom 2027/28 planned projects: LIM354_Polokwane 'Kgole Extension', planned capex 367 579, 86 connections; units not stated; p.504"
       }
     ],
-    "mapWard": null,
+    "mapWard": 34,
     "clusters": [
       "Mankweng"
     ]
@@ -59804,9 +59804,9 @@
     "level": "national",
     "ward": "28",
     "village": "Dubula / Dubula Ext",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.89578,
+    "lon": 29.8343,
+    "pin": "ward",
     "route": null,
     "note": "National (Eskom) project. Ward from the Final IDP 2026/31 ward 28 priorities: 'Electricity (Segwashi Ext, Dubula and Dubula Ext...)' (p.1380). The IDP waste table also mentions 'Mentz Dubula' (p.465). No coordinates, so there is no pin.",
     "sources": [
@@ -59831,7 +59831,7 @@
         "note": "Eskom 2028/29 planned projects: LIM354_Polokwane 'Dubula', planned capex 554 801, 150 connections; units not stated; p.505"
       }
     ],
-    "mapWard": null,
+    "mapWard": 28,
     "clusters": [
       "Mankweng"
     ]
@@ -59853,9 +59853,9 @@
     "level": "national",
     "ward": "15",
     "village": "Mashamaite",
-    "lat": null,
-    "lon": null,
-    "pin": "",
+    "lat": -23.62623,
+    "lon": 29.31965,
+    "pin": "ward",
     "route": null,
     "note": "National (Eskom) project. Ward from the Final IDP 2026/31 ward 15 needs list, which names Mashamaite (p.1362); the IDP water projects table lists Mashamaite under Aganang (p.297). EMIS also has a Mashamaite school in Mogalakwena, but the Eskom list puts this project in LIM354 Polokwane. No coordinates, so there is no pin.",
     "sources": [
@@ -59880,7 +59880,7 @@
         "note": "Eskom 2028/29 planned projects: LIM354_Polokwane 'Mashamaite', planned capex 155 372, 40 connections; units not stated; p.505"
       }
     ],
-    "mapWard": null,
+    "mapWard": 15,
     "clusters": [
       "Moletjie"
     ]

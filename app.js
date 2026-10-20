@@ -15,6 +15,12 @@ const ALL_WARDS = (window.WARDS?.features || []).map((f) => f.properties.ward).s
 const CLUSTERS = window.CLUSTERS || [];
 const clusterWards = (name) => new Set(CLUSTERS.find((c) => c.name === name)?.wards || []);
 
+// FY: the budget year the totals, ward shading and cluster table show.
+// CHANGE_FY: the year whose mid-year adjustments budget gives "added" and "cut".
+// Move CHANGE_FY on once that year's adjustments budget is in the data.
+const FY = "2026/27";
+const CHANGE_FY = "2025/26";
+
 const LABEL_ZOOM = 13;
 const LIST_STEP = 60;
 
@@ -22,6 +28,7 @@ const PIN_TEXT = {
   site: "Pin marks the project site",
   village: "Pin marks the village, not the exact site",
   route: "Line shows the road",
+  ward: "Pin is placed somewhere in the ward. The site is not published",
 };
 
 const state = {
@@ -117,7 +124,7 @@ const markers = {};
 
 function markerEl(p) {
   const el = document.createElement("div");
-  el.className = "pin" + (p.pin === "village" ? " approx" : "") + (p.pin === "route" ? " onroute" : "");
+  el.className = "pin" + (p.pin === "village" ? " approx" : "") + (p.pin === "ward" ? " inward" : "") + (p.pin === "route" ? " onroute" : "");
   el.innerHTML = `<i class="ring"></i><i class="dot"></i><span class="lbl">${esc(p.short || p.name)}</span>`;
   el.title = p.name;
   return el;
@@ -188,7 +195,7 @@ function declutter() {
 
     taken.push(dotRect);
 
-    const baseClass = "pin" + (p.pin === "village" ? " approx" : "") + (p.pin === "route" ? " onroute" : "") +
+    const baseClass = "pin" + (p.pin === "village" ? " approx" : "") + (p.pin === "ward" ? " inward" : "") + (p.pin === "route" ? " onroute" : "") +
       (state.selected === p.id ? " sel" : "") + (!isVisible(p) ? " dim" : "");
 
     if ((narrow || zoomedOut) && p.id !== state.selected) {
@@ -248,10 +255,8 @@ function fitTo(list) {
 const fitAll = () => fitTo(state.cluster !== "all" ? state.projects.filter(isVisible) : state.projects);
 
 // ---------- money by area ----------
-function budget2526(p) {
-  return (p.budget || []).filter((r) => r.fy === "2025/26").reduce((t, r) => t + (r.adjusted != null ? +r.adjusted || 0 : +r.original || 0), 0);
-}
-const planned2627 = (p) => (p.budget || []).filter((r) => r.fy === "2026/27").reduce((t, r) => t + (+r.original || 0), 0);
+// Adjusted amount where the adjustments budget gives one, otherwise original.
+const yearBudget = (p, fy) => (p.budget || []).filter((r) => r.fy === fy).reduce((t, r) => t + (r.adjusted != null ? +r.adjusted || 0 : +r.original || 0), 0);
 function shareWards(p) {
   const w = [...parseWards(p.ward)].filter((n) => ALL_WARDS.includes(n));
   return w.length ? w : p.mapWard ? [p.mapWard] : [];
@@ -266,12 +271,12 @@ function visibleAnyArea(p) {
 }
 
 function moneyByWard() {
-  const by = new Map(ALL_WARDS.map((w) => [w, { amount: 0, added: 0, cut: 0, planned: 0, n: 0 }]));
-  const none = { amount: 0, added: 0, cut: 0, planned: 0, n: 0 };
+  const by = new Map(ALL_WARDS.map((w) => [w, { amount: 0, prev: 0, added: 0, cut: 0, n: 0 }]));
+  const none = { amount: 0, prev: 0, added: 0, cut: 0, n: 0 };
   for (const p of state.projects.filter(visibleAnyArea)) {
     const ws = shareWards(p), k = ws.length || 1, g = gain(p);
     for (const t of ws.length ? ws.map((w) => by.get(w)) : [none]) {
-      t.amount += budget2526(p) / k; t.planned += planned2627(p) / k; t.n += 1;
+      t.amount += yearBudget(p, FY) / k; t.prev += yearBudget(p, CHANGE_FY) / k; t.n += 1;
       if (g > 0) t.added += g / k; else t.cut += g / k;
     }
   }
@@ -284,26 +289,26 @@ function renderAreas() {
   const { by, none } = (wardCache = moneyByWard());
   const shown = state.projects.filter(visibleAnyArea);
   const nIn = (ws) => shown.filter((p) => shareWards(p).some((w) => ws.includes(w))).length;
-  const sum = (ws) => ws.reduce((t, w) => { const x = by.get(w); for (const k in t) t[k] += x[k]; return t; }, { amount: 0, added: 0, cut: 0, planned: 0, n: 0 });
+  const sum = (ws) => ws.reduce((t, w) => { const x = by.get(w); for (const k in t) t[k] += x[k]; return t; }, { amount: 0, prev: 0, added: 0, cut: 0, n: 0 });
   const rows = CLUSTERS.map((c) => ({ name: c.name, ...sum(c.wards), n: nIn(c.wards) })).sort((a, b) => b.amount - a.amount);
-  const total = rows.reduce((t, r) => ({ ...t, amount: t.amount + r.amount, added: t.added + r.added, cut: t.cut + r.cut, planned: t.planned + r.planned }), { ...none, n: shown.length });
+  const total = rows.reduce((t, r) => ({ ...t, amount: t.amount + r.amount, added: t.added + r.added, cut: t.cut + r.cut, prev: t.prev + r.prev }), { ...none, n: shown.length });
   const max = Math.max(1, ...rows.map((r) => r.amount));
   const row = (r, cls = "") => `<tr class="${cls}"${r.name && cls !== "tot" && cls !== "nw" ? ` data-cluster="${esc(r.name)}" tabindex="0" title="Click to view ${esc(r.name)} on map"` : ""}>
       <th scope="row">${esc(r.name)}</th>
       <td class="n">${r.n ?? ""}</td>
       <td class="n">${fmt(r.amount)}${cls === "tot" || cls === "nw" ? "" : `<div class="bar"><i style="width:${(r.amount / max * 100).toFixed(1)}%;background:var(--fund)"></i></div>`}</td>
+      <td class="n">${fmt(r.prev)}</td>
       <td class="n up">${r.added ? "+" + fmt(r.added) : "–"}</td>
-      <td class="n">${r.cut ? "−" + fmt(-r.cut) : "–"}</td>
-      <td class="n">${fmt(r.planned)}</td></tr>`;
+      <td class="n">${r.cut ? "−" + fmt(-r.cut) : "–"}</td></tr>`;
   areasEl.innerHTML = `
     <h3 class="sect">Where the money goes</h3>
-    <p class="hint">2025/26 budget per cluster for projects matching your sector, level and status filters. Click any cluster to open it directly on the interactive map.</p>
+    <p class="hint">${FY} budget per cluster for projects matching your sector, level and status filters. Click any cluster to open it directly on the interactive map.</p>
     <div class="tablewrap"><table class="budget areatable">
-      <thead><tr><th>Cluster</th><th class="n">Projects</th><th class="n">2025/26 budget</th><th class="n">Added mid-year</th><th class="n">Cut mid-year</th><th class="n">2026/27 planned</th></tr></thead>
+      <thead><tr><th>Cluster</th><th class="n">Projects</th><th class="n">${FY} budget</th><th class="n">${CHANGE_FY} budget</th><th class="n">Added mid-${CHANGE_FY}</th><th class="n">Cut mid-${CHANGE_FY}</th></tr></thead>
       <tbody>${rows.map((r) => row(r, r.name === state.cluster ? "sel" : "")).join("")}
         ${row({ name: "No ward given (municipality-wide)", ...none }, "nw")}
         ${row({ name: "Total", ...total }, "tot")}</tbody></table></div>
-    <p class="hint">2025/26 budget is the adjusted amount where the adjustments budget gives one, otherwise original. Multi-ward projects are split equally across wards.</p>`;
+    <p class="hint">A year's budget is the adjusted amount where the adjustments budget gives one, otherwise the original. Multi-ward projects are split equally across wards.</p>`;
 
   for (const tr of areasEl.querySelectorAll("tr[data-cluster]")) {
     const go = () => {
@@ -336,7 +341,7 @@ function renderShadeLegend(by) {
   if (!box) return;
   box.classList.toggle("hidden", !state.shade);
   let lo = 0;
-  box.innerHTML = "Ward 2025/26 budget: " + shadeBins.map((b, i) => {
+  box.innerHTML = `Ward ${FY} budget: ` + shadeBins.map((b, i) => {
     const t = `<span><i class="sw sq" style="background:${mix(css("--paper"), css("--fund"), [0.18, 0.36, 0.54, 0.72, 0.92][i])}"></i>${fmt(lo)}–${fmt(b)}</span>`;
     lo = b; return t;
   }).join("") + '<span><i class="sw sq none"></i>none</span>';
@@ -347,7 +352,7 @@ function renderShadeLegend(by) {
 }
 
 // ---------- sorting ----------
-const lastSeen = (p) => (p.history || []).reduce((d, h) => (h.date > d ? h.date : d), "");
+const lastSeen = (p) => p.lastSeen ?? (p.history || []).reduce((d, h) => (h.date > d ? h.date : d), "");
 const SORTS = {
   name:    { label: "Name (A to Z)",           cmp: (a, b) => a.name.localeCompare(b.name) },
   budget:  { label: "Biggest budget",          cmp: (a, b) => (headline(b)?.amount || 0) - (headline(a)?.amount || 0) },
@@ -365,10 +370,10 @@ function renderTally() {
     const m = moneyChange(p);
     if (m.kind === "more" || m.kind === "new") more++;
     if (m.kind === "cut") cut++;
-    total += budget2526(p);
+    total += yearBudget(p, FY);
   }
   const noFigs = state.projects.filter((p) => !(p.budget || []).length).length;
-  const caption = ["2025/26 budgets across all levels of government (adjusted where revised mid-year)",
+  const caption = [`${FY} budgets across all levels of government`,
     noFigs ? `${noFigs} project${noFigs > 1 ? "s" : ""} with no figures yet` : ""].filter(Boolean).join("; ");
   const levels = new Set(state.projects.map((p) => p.level)).size;
 
@@ -383,10 +388,10 @@ function renderTally() {
          <b>${fmt(total)}</b><span>${esc(caption)}</span>
        </div>
        <div class="stat more${isMoreActive ? " active" : ""}" id="statMore" role="button" tabindex="0" title="Click to filter projects with budget increases">
-         <b>▲ ${more}</b><span>got more money mid-year</span>
+         <b>▲ ${more}</b><span>got more money in the ${CHANGE_FY} mid-year budget</span>
        </div>
        <div class="stat cut${isCutActive ? " active" : ""}" id="statCut" role="button" tabindex="0" title="Click to filter projects with budget cuts">
-         <b>▼ ${cut}</b><span>were cut, some to nothing</span>
+         <b>▼ ${cut}</b><span>were cut in ${CHANGE_FY}, some to nothing</span>
        </div>`
     : "";
 
@@ -518,7 +523,7 @@ function renderList() {
   for (const p of visible.slice(0, state.listMax)) {
     const m = moneyChange(p);
     const st = STATUS[p.status] || STATUS.planned;
-    const meta = [LEVELS[p.level], p.village, p.ward ? "Ward " + p.ward : "", !hasLoc(p) ? "not on map" : p.pin === "village" ? "approximate pin" : ""].filter(Boolean).join(" · ");
+    const meta = [LEVELS[p.level], p.village, p.ward ? "Ward " + p.ward : "", !hasLoc(p) ? "not on map" : p.pin === "village" ? "approximate pin" : p.pin === "ward" ? "ward pin" : ""].filter(Boolean).join(" · ");
     const li = document.createElement("li");
     const h = headline(p);
     const pProgress = pct(p.progress);
@@ -654,6 +659,24 @@ function historyChart(byFy, fys) {
 const noteText = (p, st) => p.statusNote.replace(new RegExp("^" + st.label + "\\s*:\\s*", "i"), "");
 const firmLink = (n) => `<button type="button" class="linkbtn firm" data-firm="${esc(n)}">${esc(n)}</button>`;
 
+// Budget history and source links are in data/details.js, loaded after the map
+// so the first view comes up sooner. projects.json already has them.
+let detailsPromise = null;
+const hasDetails = () => !state.projects.length || "history" in state.projects[0];
+function loadDetails() {
+  if (hasDetails()) return Promise.resolve();
+  detailsPromise ||= new Promise((resolve, reject) => {
+    const s = document.createElement("script");
+    s.src = window.DETAILS_URL || "data/details.js";
+    s.onload = resolve;
+    s.onerror = () => { detailsPromise = null; reject(new Error("could not load data/details.js")); };
+    document.head.appendChild(s);
+  }).then(() => {
+    for (const p of state.projects) Object.assign(p, window.DETAILS?.[p.id] || { history: [], sources: [] });
+  });
+  return detailsPromise;
+}
+
 function renderDetail() {
   const box = $("detail");
   const backdrop = $("detailBackdrop");
@@ -664,6 +687,10 @@ function renderDetail() {
     backdrop?.classList.remove("open");
     document.body.classList.remove("drawer-open");
     return;
+  }
+  if (!hasDetails()) {
+    loadDetails().then(() => { if (state.selected === p.id) renderDetail(); })
+      .catch((e) => notice("Budget history did not load: " + e.message));
   }
 
   box.classList.add("open");
@@ -717,12 +744,12 @@ function renderDetail() {
       ? `<table class="budget"><thead><tr><th>Year</th><th class="n">Original</th><th class="n">Adjusted</th><th></th></tr></thead><tbody>${budgetRows}</tbody></table>
          <p class="hint">Rands, from the budget documents listed below. Municipal figures exclude VAT.</p>`
       : '<p class="note hint">No budget figures on record yet.</p>'}
-    ${historyTable(p)}
+    ${hasDetails() ? historyTable(p) : '<p class="hint">Loading budget history…</p>'}
     ${p.note ? `<p class="note">${esc(p.note)}</p>` : ""}
     ${(p.sources || []).length ? `<div class="src">${p.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label || s.url)}</a>`).join("")}</div>` : ""}
     <div class="actions">
       <button type="button" class="btn copy">Copy link to this project</button>
-      ${hasLoc(p) ? `<a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}">Open in Google Maps ↗</a>` : ""}
+      ${hasLoc(p) && p.pin !== "ward" ? `<a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}">Open in Google Maps ↗</a>` : ""}
     </div>`;
 
   const closeDetail = () => {
@@ -769,8 +796,6 @@ function writeUrl() {
 
 function projectUrl(id) {
   const u = new URLSearchParams();
-  const theme = new URLSearchParams(location.search).get("theme");
-  if (theme) u.set("theme", theme);
   u.set("p", id);
   return location.origin + location.pathname + "?" + u;
 }
@@ -787,7 +812,8 @@ function csvCell(v) {
   return /[",\n]/.test(t) ? '"' + t.replace(/"/g, '""') + '"' : t;
 }
 
-function downloadCsv() {
+async function downloadCsv() {
+  try { await loadDetails(); } catch { /* the export still works, without source links */ }
   const head = ["id", "name", "sector", "status", "status_note", "level", "implementer", "contractor", "consultant", "contract_note", "ward", "village", "lat", "lon", "pin",
     "headline_fy", "headline_amount", "headline_kind", "budget_change", "budget_change_rands", "budget_lines", "link", "sources"];
   const rows = sorted(state.projects.filter(isVisible)).map((p) => {
@@ -842,7 +868,7 @@ function wardTip(w, ev) {
   if (!ev) return;
   const x = (wardCache || (wardCache = moneyByWard())).by.get(w);
   const c = CLUSTERS.find((k) => k.wards.includes(w));
-  tip.textContent = `Ward ${w}${c ? " · " + c.name : ""} · ${x.n} project${x.n === 1 ? "" : "s"} · 2025/26 budget ${fmt(x.amount)}`;
+  tip.textContent = `Ward ${w}${c ? " · " + c.name : ""} · ${x.n} project${x.n === 1 ? "" : "s"} · ${FY} budget ${fmt(x.amount)}`;
   tip.classList.remove("hidden");
   tip.style.left = Math.min(innerWidth - tip.offsetWidth - 8, ev.clientX + 12) + "px";
   tip.style.top = (ev.clientY + scrollY + 14) + "px";
@@ -972,40 +998,13 @@ function initNavigation() {
   }
 }
 
-function initThemeAndMode() {
-  const themeFonts = {
-    clean: "https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap",
-    editorial: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,0..100&family=Source+Sans+3:wght@400..700&display=swap",
-    civic: "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400..800&display=swap"
-  };
-
-  const currentTheme = new URLSearchParams(location.search).get("theme") || localStorage.getItem("dikgale_theme") || "";
-  if ($("themeSelect")) {
-    $("themeSelect").value = currentTheme;
-    $("themeSelect").onchange = (e) => {
-      const t = e.target.value;
-      localStorage.setItem("dikgale_theme", t);
-      const u = new URLSearchParams(location.search);
-      if (t) u.set("theme", t); else u.delete("theme");
-      history.replaceState(null, "", location.pathname + (u.toString() ? "?" + u.toString() : "") + location.hash);
-
-      const tf = $("themeFont");
-      if (tf) tf.href = themeFonts[t] || "";
-      const tc = $("themeCss");
-      if (tc) tc.href = t ? `themes/${t}.css?v=e0dc2d3c` : "";
-
-      requestAnimationFrame(() => {
-        render();
-        drawMarkers();
-      });
-    };
-  }
-
+function initMode() {
   const updateModeIcon = (mode) => {
     if ($("modeIcon")) $("modeIcon").textContent = mode === "dark" ? "☀️" : "🌙";
   };
 
-  const savedMode = localStorage.getItem("dikgale_mode") ||
+  const urlMode = new URLSearchParams(location.search).get("mode");
+  const savedMode = (urlMode === "dark" || urlMode === "light" ? urlMode : "") || localStorage.getItem("dikgale_mode") ||
     (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
   document.documentElement.setAttribute("data-theme-mode", savedMode);
   updateModeIcon(savedMode);
@@ -1296,7 +1295,7 @@ async function initBackend() {
 
 // ---------- boot ----------
 initNavigation();
-initThemeAndMode();
+initMode();
 
 Promise.all([
   window.PROJECTS ? Promise.resolve(window.PROJECTS)
@@ -1312,5 +1311,7 @@ Promise.all([
     const p = data.find((x) => x.id === state.selected);
     if (p && hasLoc(p)) select(p.id, false);
     else fitAll();
+    // Fetch the detail data in the background so the first project opens at once.
+    setTimeout(() => loadDetails().catch(() => {}), 1500);
   })
   .catch(() => notice("Couldn't load project data. Run python3 tools/build_data.py to create data/projects.js."));
