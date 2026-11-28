@@ -390,6 +390,7 @@
       }
     ],
     "mapWard": 32,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -747,6 +748,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -971,6 +973,7 @@
       }
     ],
     "mapWard": 29,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -1224,6 +1227,7 @@
       }
     ],
     "mapWard": 32,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -1486,6 +1490,7 @@
       }
     ],
     "mapWard": 30,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -1752,6 +1757,7 @@
       }
     ],
     "mapWard": 29,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -2027,6 +2033,7 @@
       }
     ],
     "mapWard": 33,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -2105,6 +2112,7 @@
       }
     ],
     "mapWard": 33,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -2154,6 +2162,7 @@
       }
     ],
     "mapWard": 30,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -2232,6 +2241,7 @@
       }
     ],
     "mapWard": 30,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -2410,6 +2420,7 @@
       }
     ],
     "mapWard": 32,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -2658,6 +2669,7 @@
       }
     ],
     "mapWard": 33,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -2727,6 +2739,7 @@
       }
     ],
     "mapWard": 29,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -2953,6 +2966,7 @@
       }
     ],
     "mapWard": 29,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -3051,6 +3065,7 @@
       }
     ],
     "mapWard": 32,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -3255,6 +3270,7 @@
     ],
     "mapWard": 30,
     "routeNote": "OSM road ref D844, clipped from its junction with D617 in Mankweng north to its junction with D3997 in Sebayeng. The project says 'Mankweng to Sebayeng' but gives no chainage, so the end points are an interpretation: D844 continues north of Sebayeng towards the R81.",
+    "contracts": [],
     "clusters": [
       "Mankweng",
       "Sebayeng/Dikgale"
@@ -3508,6 +3524,7 @@
     ],
     "mapWard": 29,
     "routeNote": "OSM road ref D3997, drawn in full from its junction with D844 at Sebayeng to its junction with D617, which matches the project's endpoints 'Sebayeng (D844) to Ga-Moswedi (D617)'. The spur D3997A is not included.",
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -3600,6 +3617,7 @@
     ],
     "mapWard": 32,
     "routeNote": "OSM road ref D3959: the whole of the road as mapped in OSM, from D3997 near Sebayeng south-east past Mantheding (Ga-Dikgale) to D4019. The Polokwane Final IDP 2025/26 (p.641) lists the 'arterial road Sebayeng Mantheding to Ga-Dikgale' as D3959-D3997, which matches this road. The regravelled section is not stated, so the whole mapped road is drawn. OSM tags most of it as asphalt and the last 1.5 km as unpaved; the asphalt may come from that later municipal upgrading.",
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -3802,6 +3820,7 @@
     ],
     "mapWard": 24,
     "routeNote": "OSM road refs D3339 and D3989: D3339 from where it enters Makotopong (Census 2011 boundary) south to its junction with D3989, then D3989 south through Ga-Mothiba to the R71. This follows 'from Makotopong to Ga-Mothiba'; the exact section is not stated. The project also names D3959, but the only D3959 in OSM is 8 km away near Sebayeng and is not connected, so that part is not drawn.",
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -3965,6 +3984,7 @@
       }
     ],
     "mapWard": 33,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4070,6 +4090,7 @@
       }
     ],
     "mapWard": 24,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4170,6 +4191,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -4224,6 +4246,7 @@
       }
     ],
     "mapWard": 29,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4284,6 +4307,7 @@
       }
     ],
     "mapWard": 32,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4366,6 +4390,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -4474,6 +4499,7 @@
       }
     ],
     "mapWard": 31,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4547,6 +4573,7 @@
       }
     ],
     "mapWard": 32,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4673,6 +4700,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4819,6 +4847,7 @@
       }
     ],
     "mapWard": 24,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4974,6 +5003,7 @@
       }
     ],
     "mapWard": 29,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5052,6 +5082,7 @@
       }
     ],
     "mapWard": 31,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5101,6 +5132,7 @@
       }
     ],
     "mapWard": 29,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5202,6 +5234,7 @@
       }
     ],
     "mapWard": 31,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5275,6 +5308,7 @@
       }
     ],
     "mapWard": 31,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5370,6 +5404,7 @@
       }
     ],
     "mapWard": 33,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5452,6 +5487,7 @@
       }
     ],
     "mapWard": 24,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5532,6 +5568,7 @@
       }
     ],
     "mapWard": 33,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5594,6 +5631,7 @@
       }
     ],
     "mapWard": 29,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5659,6 +5697,7 @@
       }
     ],
     "mapWard": 3,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -5737,6 +5776,7 @@
       }
     ],
     "mapWard": 8,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -5802,6 +5842,7 @@
       }
     ],
     "mapWard": 3,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -5867,6 +5908,7 @@
       }
     ],
     "mapWard": 45,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -5932,6 +5974,7 @@
       }
     ],
     "mapWard": 2,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -5997,6 +6040,7 @@
       }
     ],
     "mapWard": 19,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -6062,6 +6106,7 @@
       }
     ],
     "mapWard": 2,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -6127,6 +6172,7 @@
       }
     ],
     "mapWard": 44,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -6192,6 +6238,7 @@
       }
     ],
     "mapWard": 28,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -6257,6 +6304,7 @@
       }
     ],
     "mapWard": 2,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -6322,6 +6370,7 @@
       }
     ],
     "mapWard": 27,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -6387,6 +6436,7 @@
       }
     ],
     "mapWard": 27,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -6452,6 +6502,7 @@
       }
     ],
     "mapWard": 4,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -6517,6 +6568,7 @@
       }
     ],
     "mapWard": 1,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -6630,6 +6682,7 @@
       }
     ],
     "mapWard": 28,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -6695,6 +6748,7 @@
       }
     ],
     "mapWard": 3,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -6760,6 +6814,7 @@
       }
     ],
     "mapWard": 7,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -6825,6 +6880,7 @@
       }
     ],
     "mapWard": 18,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -6890,6 +6946,7 @@
       }
     ],
     "mapWard": 10,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -6955,6 +7012,7 @@
       }
     ],
     "mapWard": 8,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -7020,6 +7078,7 @@
       }
     ],
     "mapWard": 44,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -7085,6 +7144,7 @@
       }
     ],
     "mapWard": 5,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -7150,6 +7210,7 @@
       }
     ],
     "mapWard": 34,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -7347,6 +7408,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -7587,6 +7649,7 @@
       }
     ],
     "mapWard": 20,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -7705,6 +7768,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -7794,6 +7858,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -7883,6 +7948,7 @@
       }
     ],
     "mapWard": 45,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -8105,6 +8171,7 @@
       }
     ],
     "mapWard": 39,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -8218,6 +8285,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -8281,6 +8349,7 @@
       }
     ],
     "mapWard": 25,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -8346,6 +8415,7 @@
       }
     ],
     "mapWard": 26,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -8435,6 +8505,7 @@
       }
     ],
     "mapWard": 31,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -8539,6 +8610,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -8705,6 +8777,7 @@
       }
     ],
     "mapWard": 19,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -8873,6 +8946,7 @@
       }
     ],
     "mapWard": 19,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -8986,6 +9060,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -9249,6 +9324,7 @@
       }
     ],
     "mapWard": 8,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -9372,6 +9448,7 @@
       }
     ],
     "mapWard": 21,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -9476,6 +9553,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -9547,6 +9625,7 @@
       }
     ],
     "mapWard": 14,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -9665,6 +9744,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -9793,6 +9873,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -9906,6 +9987,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -10059,6 +10141,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -10216,6 +10299,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -10307,6 +10391,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -10468,6 +10553,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -10483,8 +10569,12 @@
     "due": "",
     "dataIssue": "Budget GPS falls in ward 23; budget gives ward 13.",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Tumishi"
+    ],
+    "consultant": [
+      "Kgosihadi Consulting Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "13",
@@ -10572,6 +10662,36 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Tumishi",
+        "tender": "PM51/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-07-01 to 2025-06-30",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "846",
+        "likely": true,
+        "note": "Annual report row \"Electrification of Urban household's in Seshego Zone 8 Extension 133 (Phase 2 and phase 3)\". The map has separate rows for phases 4 and 5; this unphased row is the closest."
+      },
+      {
+        "role": "consultant",
+        "firm": "Kgosihadi Consulting Engineers",
+        "tender": "PM51/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-07-01 to 2025-06-30",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "846",
+        "likely": true,
+        "note": "Same Annual report row (phases 2 and 3)."
+      }
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -10685,6 +10805,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -10796,6 +10917,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -10988,6 +11110,7 @@
       }
     ],
     "mapWard": 8,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -11265,6 +11388,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -11378,6 +11502,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -11450,6 +11575,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -11554,6 +11680,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -11667,6 +11794,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -11771,6 +11899,7 @@
       }
     ],
     "mapWard": 20,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -11997,6 +12126,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -12013,7 +12143,9 @@
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Superior Quality Engineering Technologies"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "6",
@@ -12142,6 +12274,22 @@
       }
     ],
     "mapWard": 6,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Superior Quality Engineering Technologies",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "617",
+        "likely": false,
+        "note": "Annual report row \"Bakone Malapa Engineering Services\"; no contractor."
+      }
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -12287,6 +12435,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -12450,6 +12599,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -12644,6 +12794,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -12717,6 +12868,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -12867,6 +13019,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -12880,7 +13033,9 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
+    "contractor": [
+      "Zerbacraft"
+    ],
     "consultant": [],
     "contractNote": "",
     "level": "municipal",
@@ -12970,6 +13125,22 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Zerbacraft",
+        "tender": "PM51/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-07-01 to 2025-06-30",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "846",
+        "likely": false,
+        "note": "Annual report row \"Retrofit high mast lights with Solar lights in Rural Clusters\"; in-house design."
+      }
+    ],
     "clusters": []
   },
   {
@@ -13059,6 +13230,7 @@
       }
     ],
     "mapWard": 19,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -13336,6 +13508,7 @@
       }
     ],
     "mapWard": 39,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -13438,6 +13611,7 @@
       }
     ],
     "mapWard": 20,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -13568,6 +13742,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -13687,6 +13862,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -13702,7 +13878,9 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
+    "contractor": [
+      "Capotex Construction"
+    ],
     "consultant": [],
     "contractNote": "",
     "level": "municipal",
@@ -13778,6 +13956,22 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Capotex Construction",
+        "tender": "PM51/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-10-03 to 2025-02-03",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "846",
+        "likely": false,
+        "note": "Annual report row \"Installation of Solar High Mast lights (City entrances)\"; in-house design."
+      }
+    ],
     "clusters": []
   },
   {
@@ -13922,6 +14116,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -13937,7 +14132,9 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
+    "contractor": [
+      "Downlow Construction"
+    ],
     "consultant": [],
     "contractNote": "",
     "level": "municipal",
@@ -14199,6 +14396,22 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Downlow Construction",
+        "tender": "PM51/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-10-03 to 2025-02-03",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "845",
+        "likely": true,
+        "note": "Five Annual report rows \"Installation of High Mast lights (Rural Area)\" at Fynbos, Seshego Luthuli, OR Tambo View, Ga Mamabolo (Moshate) and Tibana, all to the same firm, in-house design, waiting for material. Probably the 2024/25 batch of this rural solar high-mast programme."
+      }
+    ],
     "clusters": [
       "City"
     ]
@@ -14297,6 +14510,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -14360,6 +14574,7 @@
       }
     ],
     "mapWard": 12,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -14425,6 +14640,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -14641,6 +14857,7 @@
       }
     ],
     "mapWard": 14,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -14793,6 +15010,7 @@
       }
     ],
     "mapWard": 14,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -14967,6 +15185,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -15097,6 +15316,7 @@
       }
     ],
     "mapWard": 17,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -15375,6 +15595,7 @@
       }
     ],
     "mapWard": 20,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -15527,6 +15748,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -15651,6 +15873,7 @@
       }
     ],
     "mapWard": 8,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -15755,6 +15978,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -15855,6 +16079,7 @@
       }
     ],
     "mapWard": 39,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -15946,6 +16171,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -16009,6 +16235,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -16124,6 +16351,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -16241,6 +16469,7 @@
       }
     ],
     "mapWard": 12,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -16358,6 +16587,7 @@
       }
     ],
     "mapWard": 11,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -16423,6 +16653,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -16486,6 +16717,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -16555,6 +16787,7 @@
       }
     ],
     "mapWard": 25,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -16720,6 +16953,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -16837,6 +17071,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -16954,6 +17189,7 @@
       }
     ],
     "mapWard": 12,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -17071,6 +17307,7 @@
       }
     ],
     "mapWard": 11,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -17229,6 +17466,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -17294,6 +17532,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -17308,7 +17547,9 @@
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Ndidali Quantity Surveyors"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "All",
@@ -17517,6 +17758,22 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Ndidali Quantity Surveyors",
+        "tender": "pm51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-04-21 to 2026-06-26",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "614",
+        "likely": false,
+        "note": "Design of parks in rural areas; no contractor."
+      }
+    ],
     "clusters": []
   },
   {
@@ -17593,6 +17850,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -17608,7 +17866,9 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
+    "contractor": [
+      "Chats connection"
+    ],
     "consultant": [],
     "contractNote": "",
     "level": "municipal",
@@ -17896,6 +18156,22 @@
       }
     ],
     "mapWard": 20,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Chats connection",
+        "tender": "pm51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-03-22 to 2024-05-31",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "613",
+        "likely": false,
+        "note": "Annual report row \"Upgrading of game reserve facilities\": thatching of chalets, tiling, painting. No consultant."
+      }
+    ],
     "clusters": [
       "City"
     ]
@@ -17911,7 +18187,9 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
+    "contractor": [
+      "Ele Investment and Mintech solutions"
+    ],
     "consultant": [],
     "contractNote": "",
     "level": "municipal",
@@ -18121,6 +18399,22 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Ele Investment and Mintech solutions",
+        "tender": "PM 122/2020",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-05-17 to 2026-05-17",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "614",
+        "likely": false,
+        "note": "Supply and delivery of trees; possibly two firms (printed as one entry)."
+      }
+    ],
     "clusters": []
   },
   {
@@ -18134,7 +18428,9 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
+    "contractor": [
+      "Elle Investment Solutions"
+    ],
     "consultant": [],
     "contractNote": "",
     "level": "municipal",
@@ -18316,6 +18612,22 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Elle Investment Solutions",
+        "tender": "PM 122",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-05-17 to 2026-05-17",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "614",
+        "likely": false,
+        "note": "Annual report row \"Greening Distening\": supply and delivery of trees."
+      }
+    ],
     "clusters": [
       "City"
     ]
@@ -18418,6 +18730,7 @@
       }
     ],
     "mapWard": 8,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -18489,6 +18802,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -18600,6 +18914,7 @@
       }
     ],
     "mapWard": 25,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -18665,6 +18980,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -18680,8 +18996,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Rural Blue Belt (PTY) Ltd"
+    ],
+    "consultant": [
+      "Ndindali Quantity Surveyors"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "All",
@@ -18810,6 +19130,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Rural Blue Belt (PTY) Ltd",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-10-04 to 2024-02-06",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "845",
+        "likely": false,
+        "note": "Annual report 2024/25 row \"Upgrading of Tom Naude Park\" (ablutions, sewer, water, electrical connection), practical completion not achieved, contractor rated 1. Annual report 2023/24 p.613 (\"Construction of ablution facilities at Tom Naude Park\") prints \"Rural Blue Belt\", ref pm51/2021, end 4 January 2024, consultant \"Ndidali Quantity Survey\"."
+      },
+      {
+        "role": "consultant",
+        "firm": "Ndindali Quantity Surveyors",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-10-04 to 2024-02-06",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "845",
+        "likely": false,
+        "note": "Annual report 2024/25 row \"Upgrading of Tom Naude Park\" (ablutions, sewer, water, electrical connection), practical completion not achieved, contractor rated 1. Annual report 2023/24 p.613 (\"Construction of ablution facilities at Tom Naude Park\") prints \"Rural Blue Belt\", ref pm51/2021, end 4 January 2024, consultant \"Ndidali Quantity Survey\"."
+      }
+    ],
     "clusters": []
   },
   {
@@ -18938,6 +19288,7 @@
       }
     ],
     "mapWard": 17,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -19009,6 +19360,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -19096,6 +19448,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -19282,6 +19635,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -19395,6 +19749,7 @@
       }
     ],
     "mapWard": 35,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -19410,8 +19765,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Blue Dot G Services"
+    ],
+    "consultant": [
+      "Royal HaskoningDHV (Pty) Ltd"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "All",
@@ -19460,6 +19819,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Blue Dot G Services",
+        "tender": "TBA",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-10-26 to 2023-12-08 (as printed)",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "561",
+        "likely": true,
+        "note": "Annual report row \"Construction of Non-Motorised Transport Infrastructure in Polokwane\", project completed; ref TBA. The map project is a city-wide 2026/27+ budget line, so this may be an earlier phase. The printed dates are inconsistent (start 26/10/24, end 08/12/23)."
+      },
+      {
+        "role": "consultant",
+        "firm": "Royal HaskoningDHV (Pty) Ltd",
+        "tender": "TBA",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "561",
+        "likely": true,
+        "note": "Annual report row \"Construction of Non-Motorised Transport Infrastructure in Polokwane\", project completed; ref TBA. The map project is a city-wide 2026/27+ budget line, so this may be an earlier phase. The printed dates are inconsistent (start 26/10/24, end 08/12/23). Printed wrapped as \"Royal HaskoningD HV (PTY) LTD\"."
+      }
+    ],
     "clusters": []
   },
   {
@@ -19634,6 +20023,7 @@
       }
     ],
     "mapWard": 20,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -19794,6 +20184,7 @@
       }
     ],
     "mapWard": 39,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -20011,6 +20402,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -20126,6 +20518,7 @@
       }
     ],
     "mapWard": 8,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -20141,8 +20534,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Mocheku / Motsewakhumo JV"
+    ],
+    "consultant": [
+      "Mapco projects and development"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -20219,6 +20616,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Mocheku / Motsewakhumo JV",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-08-06 to 2025-02-06",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "833",
+        "likely": false,
+        "note": "Annual report row \"RAL Upgrading of road from Maja Moshate to Feke\", 0.6 km gravel to 30 mm asphalt. Consultant the same in Annual report 2023/24 p.567 (design stage). PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Mapco projects and development",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-08-06 to 2025-02-06",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "833",
+        "likely": false,
+        "note": "Annual report row \"RAL Upgrading of road from Maja Moshate to Feke\", 0.6 km gravel to 30 mm asphalt. Consultant the same in Annual report 2023/24 p.567 (design stage). PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": []
   },
   {
@@ -20233,7 +20660,9 @@
     "dataIssue": "",
     "implementer": "Polokwane Municipality (RAL roads list)",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Ralema Consulting Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -20297,6 +20726,22 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Ralema Consulting Engineers",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Design only; contractor not yet appointed (TBA). Same consultant in Annual report 2023/24 p.549. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": []
   },
   {
@@ -20310,7 +20755,9 @@
     "due": "",
     "dataIssue": "Budget GPS (-24.46318, 29.69256) falls outside the municipality.",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
+    "contractor": [
+      "Cascade Pivotal projects"
+    ],
     "consultant": [
       "Muteo Consulting Engineers"
     ],
@@ -20457,6 +20904,22 @@
       }
     ],
     "mapWard": 17,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Cascade Pivotal projects",
+        "tender": "PM31/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2022-06-14 to not completed",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "548",
+        "likely": true,
+        "note": "Earlier contract, not the current phase: PM31/2021 from 14/06/2022, not completed, delayed by a court interdict, contractor rated 1 and put on terms. The current phase has a new consultant (Muteo) and no contractor (Annual report 2024/25 p.834)."
+      }
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -20472,8 +20935,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Sabela Mathatva Construction"
+    ],
+    "consultant": [
+      "Sebego Maloka and Viljoen Civil Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "41",
@@ -20580,6 +21047,36 @@
       }
     ],
     "mapWard": 41,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Sabela Mathatva Construction",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-05-06 to 2024-11-12",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Annual report row \"RAL Upgrading of arterial road D3355 from Monotwane to Matlala clinic\". SPELLING CONFLICT: Annual report 2023/24 p.573 prints \"Sabela Mathaba Construction\" and consultant \"SMV civil engineers\". PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Sebego Maloka and Viljoen Civil Engineers",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-05-06 to 2024-11-12",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Annual report row \"RAL Upgrading of arterial road D3355 from Monotwane to Matlala clinic\". SPELLING CONFLICT: Annual report 2023/24 p.573 prints \"Sabela Mathaba Construction\" and consultant \"SMV civil engineers\". PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -20595,8 +21092,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "DN Dludlu Investments"
+    ],
+    "consultant": [
+      "Sebego Maloka and Viljoen Civil Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "43",
@@ -20673,6 +21174,36 @@
       }
     ],
     "mapWard": 43,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "DN Dludlu Investments",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-05-06 to 2024-11-12",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Annual report row \"RAL Upgrading of arterial road D3383 in Setumong via Mahoai\", 1.2 km. Annual report 2023/24 p.575 prints \"DN DLUDLU\" and \"SMV civil engineers\", end 1/11/2024. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Sebego Maloka and Viljoen Civil Engineers",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-05-06 to 2024-11-12",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Annual report row \"RAL Upgrading of arterial road D3383 in Setumong via Mahoai\", 1.2 km. Annual report 2023/24 p.575 prints \"DN DLUDLU\" and \"SMV civil engineers\", end 1/11/2024. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -20738,6 +21269,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -20877,6 +21409,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -20890,8 +21423,12 @@
     "due": "",
     "dataIssue": "Budget GPS falls in ward 2; budget gives ward 44. The May 2025 budget (Annexure A) gave R4 750 913 for 2025/26, but the adjustments budget lists the original as R4 035 363.",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Forturest Enterprise"
+    ],
+    "consultant": [
+      "Mapco projects and development"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "44",
@@ -20999,6 +21536,36 @@
       }
     ],
     "mapWard": 44,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Forturest Enterprise",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-08-06 to 2025-02-06",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "833",
+        "likely": false,
+        "note": "Annual report row \"WIP Upgrading of arterial road from Ditshweneng to Maja Moshate\". PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Mapco projects and development",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-08-06 to 2025-02-06",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "833",
+        "likely": false,
+        "note": "Annual report row \"WIP Upgrading of arterial road from Ditshweneng to Maja Moshate\". PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -21014,8 +21581,12 @@
     "due": "",
     "dataIssue": "The May 2025 budget (Annexure A) gave R4 695 652 for 2025/26, but the adjustments budget lists the original as R6 895 652.",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Malerate Construction"
+    ],
+    "consultant": [
+      "Sebego Maloka and Viljoen Civil Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -21092,6 +21663,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Malerate Construction",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-08-21 to 2025-02-17",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Annual report row \"RAL Upgrading of arterial road in Magongwa village from road D3378 to road D19\". Consultant \"SMV civil engineers\" in Annual report 2023/24 p.574 (design stage). PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Sebego Maloka and Viljoen Civil Engineers",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-08-21 to 2025-02-17",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Annual report row \"RAL Upgrading of arterial road in Magongwa village from road D3378 to road D19\". Consultant \"SMV civil engineers\" in Annual report 2023/24 p.574 (design stage). PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": []
   },
   {
@@ -21105,8 +21706,12 @@
     "due": "",
     "dataIssue": "The May 2025 budget (Annexure A) gave R3 917 276 for 2025/26, but the adjustments budget lists the original as R2 617 276.",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Picabiz 367"
+    ],
+    "consultant": [
+      "Sebego Maloka and Viljoen Civil Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -21183,6 +21788,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Picabiz 367",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-07-23 to 2025-02-14",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Annual report row \"RAL Upgrading of arterial road from Moetagare to Setumong D3382\". PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Sebego Maloka and Viljoen Civil Engineers",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-07-23 to 2025-02-14",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Annual report row \"RAL Upgrading of arterial road from Moetagare to Setumong D3382\". PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": []
   },
   {
@@ -21246,6 +21881,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -21296,6 +21932,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -21441,6 +22078,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -21610,6 +22248,7 @@
       }
     ],
     "mapWard": 21,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -21729,6 +22368,7 @@
       }
     ],
     "mapWard": 8,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -21956,6 +22596,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -22095,6 +22736,7 @@
       }
     ],
     "mapWard": 39,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -22111,7 +22753,9 @@
     "dataIssue": "Budget GPS falls in ward 16; budget gives ward 10.",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Maranje consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "10",
@@ -22186,6 +22830,22 @@
       }
     ],
     "mapWard": 10,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Maranje consulting",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "830",
+        "likely": false,
+        "note": "Design only; contractor not yet appointed."
+      }
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -22344,6 +23004,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -22466,6 +23127,7 @@
     ],
     "mapWard": 39,
     "routeNote": "Bok Street from Thabo Mbeki Street to Devenish Street (the budget name is cut off at 'Deve'); about 0.75 km, matching the 0.74 km in the Q4 report 2025/26. Line length about 750 m.",
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -22687,6 +23349,7 @@
     ],
     "mapWard": 39,
     "routeNote": "Boom Street from Devenish Street to Excelsior Street, as named in the project. Line length about 500 m.",
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -22765,6 +23428,7 @@
       }
     ],
     "mapWard": 20,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -22991,6 +23655,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -23099,6 +23764,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -23241,6 +23907,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -23256,8 +23923,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Down Low Construction and Projects"
+    ],
+    "consultant": [
+      "Acute innovation"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "45",
@@ -23306,6 +23977,36 @@
       }
     ],
     "mapWard": 45,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Down Low Construction and Projects",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-17 to 2024-05-18",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "558-559",
+        "likely": true,
+        "note": "Annual report row \"Paving of streets in Aganang Cluster (Paving of internal street at Ceres)\", practically completed. The map project is a 2026/27+ budget line, so it may be a later phase. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Acute innovation",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-17 to 2024-05-18",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "558-559",
+        "likely": true,
+        "note": "Annual report row \"Paving of streets in Aganang Cluster (Paving of internal street at Ceres)\", practically completed. The map project is a 2026/27+ budget line, so it may be a later phase. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -23321,8 +24022,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Tow Africa"
+    ],
+    "consultant": [
+      "Nemurango Consultanting Engineer"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "26",
@@ -23451,6 +24156,36 @@
       }
     ],
     "mapWard": 26,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Tow Africa",
+        "tender": "",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-07-01 to 2024-05-07",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "612",
+        "likely": true,
+        "note": "Annual report row \"Upgrading of City Traffic and Licensing\": scope \"Construction & upgrading of Ladanna Traffic Facility\", completed. The map project is a funded 2025/26 line, so it may be a later phase."
+      },
+      {
+        "role": "consultant",
+        "firm": "Nemurango Consultanting Engineer",
+        "tender": "",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-07-01 to 2024-05-07",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "612",
+        "likely": true,
+        "note": "Annual report row \"Upgrading of City Traffic and Licensing\": scope \"Construction & upgrading of Ladanna Traffic Facility\", completed. The map project is a funded 2025/26 line, so it may be a later phase."
+      }
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -23529,6 +24264,7 @@
       }
     ],
     "mapWard": 39,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -23718,6 +24454,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -23781,6 +24518,7 @@
       }
     ],
     "mapWard": 31,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -23846,6 +24584,7 @@
       }
     ],
     "mapWard": 31,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -23891,6 +24630,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -23904,8 +24644,12 @@
     "due": "",
     "dataIssue": "The May 2025 budget (Annexure A) gave R2 122 240 for 2025/26, but the adjustments budget lists the original as R3 422 240.",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Chat Connection Enterprise"
+    ],
+    "consultant": [
+      "Aphane Consulting Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -23982,6 +24726,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Chat Connection Enterprise",
+        "tender": "TBA",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-23 to 2024-06-28",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "568",
+        "likely": false,
+        "note": "Annual report row \"Upgrading of road D3432 from Ga-Mosi (Gilead road) via Sengatane to Chebeng (ward 16)\"; ref TBA."
+      },
+      {
+        "role": "consultant",
+        "firm": "Aphane Consulting Engineers",
+        "tender": "TBA",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-23 to 2024-06-28",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "568",
+        "likely": false,
+        "note": "Annual report row \"Upgrading of road D3432 from Ga-Mosi (Gilead road) via Sengatane to Chebeng (ward 16)\"; ref TBA."
+      }
+    ],
     "clusters": []
   },
   {
@@ -24073,6 +24847,7 @@
       }
     ],
     "mapWard": 5,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -24298,6 +25073,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -24470,6 +25246,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -24632,6 +25409,7 @@
     ],
     "mapWard": 23,
     "routeNote": "De Wet Drive from Outspan Drive to Diemeer Street (budget: 'Dewet street from Outspan street to Diemee'); about 1.2 km, matching the 1.15 km in the Q4 report 2025/26. Line length about 1200 m.",
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -24747,6 +25525,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -24762,8 +25541,12 @@
     "due": "",
     "dataIssue": "Budget GPS falls in ward 19; budget gives ward 22.",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "October Integrated"
+    ],
+    "consultant": [
+      "Kgoshigadi Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "22",
@@ -25009,6 +25792,36 @@
     ],
     "mapWard": 22,
     "routeNote": "Dorp Street from Thabo Mbeki Street to Rabe Street: the 0.488 km section rehabilitated in 2024/25 (Q3 report 2024/25). The section for the 2026/27 phase (0.35 km) is not named, so it is not drawn. Line length about 500 m.",
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "October Integrated",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-11-25 to 2025-03-26",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "835",
+        "likely": false,
+        "note": "Annual report row \"Rehabilitation of Dorp street from Grobler to Rabe street\". PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Kgoshigadi Consulting",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-11-25 to 2025-03-26",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "835",
+        "likely": false,
+        "note": "Annual report row \"Rehabilitation of Dorp street from Grobler to Rabe street\". PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "City"
     ]
@@ -25180,6 +25993,7 @@
       }
     ],
     "mapWard": 25,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -25195,8 +26009,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Mocheku/Motsewakhumo JV"
+    ],
+    "consultant": [
+      "Klok Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "8",
@@ -25262,6 +26080,36 @@
       }
     ],
     "mapWard": 8,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Mocheku/Motsewakhumo JV",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-13 to not stated",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "556-557",
+        "likely": true,
+        "note": "Annual report row \"Paving of streets in SDA1 (Paving of Dwars Street Connecting ext 40 and 78 (Ward 08))\", practical completion reached, end date not given. The map project is planned (later budget), so it may be a later phase. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Klok Engineers",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-13 to not stated",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "556-557",
+        "likely": true,
+        "note": "Annual report row \"Paving of streets in SDA1 (Paving of Dwars Street Connecting ext 40 and 78 (Ward 08))\", practical completion reached, end date not given. The map project is planned (later budget), so it may be a later phase. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "City"
     ]
@@ -25340,6 +26188,7 @@
       }
     ],
     "mapWard": 8,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -25418,6 +26267,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -25483,6 +26333,7 @@
       }
     ],
     "mapWard": 14,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -25548,6 +26399,7 @@
       }
     ],
     "mapWard": 14,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -25563,8 +26415,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Venaqua Holdings"
+    ],
+    "consultant": [
+      "Nkgo Professional Services/Xilumani Consulting JV"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "34",
@@ -25650,6 +26506,36 @@
       }
     ],
     "mapWard": 34,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Venaqua Holdings",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-04-17 to 2024-12-17",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Annual report row \"RAL Upgrading of road from Ga Mamphaka to Spitzkop (ward 34)\". Annual report 2023/24 p.570 agrees. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Nkgo Professional Services/Xilumani Consulting JV",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-04-17 to 2024-12-17",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Annual report row \"RAL Upgrading of road from Ga Mamphaka to Spitzkop (ward 34)\". Annual report 2023/24 p.570 agrees. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -25665,8 +26551,12 @@
     "due": "",
     "dataIssue": "Budget GPS falls in ward 11; budget gives ward 35.",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "HLTC"
+    ],
+    "consultant": [
+      "Chiefton facilities"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "35",
@@ -25719,6 +26609,36 @@
       }
     ],
     "mapWard": 35,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "HLTC",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-20 to 2024-04-09",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "555-556",
+        "likely": true,
+        "note": "Annual report row \"Paving of streets in Moletjie Cluster (ward 35) (Paving of internal street in Ga Rankhuwe)\", project practically completed. The map project is a 2026/27+ budget line, so it may be a later phase. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Chiefton facilities",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-20 to 2024-04-09",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "555-556",
+        "likely": true,
+        "note": "Annual report row \"Paving of streets in Moletjie Cluster (ward 35) (Paving of internal street in Ga Rankhuwe)\", project practically completed. The map project is a 2026/27+ budget line, so it may be a later phase. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -25734,8 +26654,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Chisa Multi Projects"
+    ],
+    "consultant": [
+      "Ralema consulting Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "27",
@@ -25821,6 +26745,36 @@
       }
     ],
     "mapWard": 27,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Chisa Multi Projects",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-06 to 2024-05-06",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "830",
+        "likely": false,
+        "note": "Dates conflict: Annual report 2024/25 gives 06-Nov-23 to 06-May-24; Annual report 2023/24 p.569 gives 23/11/2023 to 27/07/2024. Firm name from Annual report 2023/24 p.569 (wrapped in Annual report 2024/25). PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Ralema consulting Engineers",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-06 to 2024-05-06",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "830",
+        "likely": false,
+        "note": "Dates conflict: Annual report 2024/25 gives 06-Nov-23 to 06-May-24; Annual report 2023/24 p.569 gives 23/11/2023 to 27/07/2024. Firm name from Annual report 2023/24 p.569 (wrapped in Annual report 2024/25). PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -25836,8 +26790,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Saatchi Civil Engineering"
+    ],
+    "consultant": [
+      "TTM & Associates"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "40",
@@ -25931,6 +26889,36 @@
       }
     ],
     "mapWard": 40,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Saatchi Civil Engineering",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-30 to 2024-06-23",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "572",
+        "likely": true,
+        "note": "Annual report row \"Paving of Internal Street in Ga Ujane to D3363 (ward 40)\". The map project is deferred, so it may be a later phase. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "TTM & Associates",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-30 to 2024-06-23",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "572",
+        "likely": true,
+        "note": "Annual report row \"Paving of Internal Street in Ga Ujane to D3363 (ward 40)\". The map project is deferred, so it may be a later phase. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -26021,6 +27009,7 @@
     ],
     "mapWard": 22,
     "routeNote": "General Joubert Street from Suid Street to Marshall Street; about 0.25 km, matching the 0.24 km in the Q4 report 2025/26. Line length about 250 m.",
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -26178,6 +27167,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -26335,6 +27325,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -26492,6 +27483,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -26596,6 +27588,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -26700,6 +27693,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -26887,6 +27881,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -26976,6 +27971,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -27189,6 +28185,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -27267,6 +28264,7 @@
       }
     ],
     "mapWard": 19,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -27282,8 +28280,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Polokwane Surfacing"
+    ],
+    "consultant": [
+      "Superior quality engineering"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "2",
@@ -27332,6 +28334,36 @@
       }
     ],
     "mapWard": 2,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Polokwane Surfacing",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-02-22 to 2024-06-24",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "558",
+        "likely": true,
+        "note": "Annual report row \"Paving of streets in Molepo, Maja Chuene Cluster (Paving of Kopermyn internal road Ga-Maja)\", practically completed. The map project is a 2026/27+ budget line, so it may be a later phase. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Superior quality engineering",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-02-22 to 2024-06-24",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "558",
+        "likely": true,
+        "note": "Annual report row \"Paving of streets in Molepo, Maja Chuene Cluster (Paving of Kopermyn internal road Ga-Maja)\", practically completed. The map project is a 2026/27+ budget line, so it may be a later phase. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -27410,6 +28442,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -27512,6 +28545,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -27590,6 +28624,7 @@
       }
     ],
     "mapWard": 39,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -27683,6 +28718,7 @@
       }
     ],
     "mapWard": 18,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -27744,6 +28780,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -27816,6 +28853,7 @@
       }
     ],
     "mapWard": 30,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -27831,8 +28869,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Iceburg Trading 751"
+    ],
+    "consultant": [
+      "BWM Projects"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "4",
@@ -27963,6 +29005,36 @@
       }
     ],
     "mapWard": 4,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Iceburg Trading 751",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-12-05 to 2024-09-27",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "830",
+        "likely": false,
+        "note": "Same place and scope. Annual report 2023/24 p.549 gives 5/12/2023 to 12/6/24 and the firm as \"Iceburg Trading 751\". The phase 2 map project (road-mankgaile-ga-mokoatedi-d4040-until-2) has no named contractor. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "BWM Projects",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-12-05 to 2024-09-27",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "830",
+        "likely": false,
+        "note": "Same place and scope. Annual report 2023/24 p.549 gives 5/12/2023 to 12/6/24 and the firm as \"Iceburg Trading 751\". The phase 2 map project (road-mankgaile-ga-mokoatedi-d4040-until-2) has no named contractor. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -28028,6 +29100,7 @@
       }
     ],
     "mapWard": 4,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -28253,6 +29326,7 @@
       }
     ],
     "mapWard": 26,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -28368,6 +29442,7 @@
       }
     ],
     "mapWard": 25,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -28383,8 +29458,13 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Lilithalethu Trading 41 cc"
+    ],
+    "consultant": [
+      "VNMM Holding (Pty) Ltd",
+      "Mapco Projects and Development"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -28461,6 +29541,50 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Lilithalethu Trading 41 cc",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-04-04 to 2024-10-04",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "831",
+        "likely": false,
+        "note": "Annual report row \"Upgrading of road from Silicon to Matobole\". PM53/2022 is a panel reference, not a per-project tender. Annual report 2023/24 p.566 agrees on the contractor."
+      },
+      {
+        "role": "consultant",
+        "firm": "VNMM Holding (Pty) Ltd",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-04-04 to 2024-10-04",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "831",
+        "likely": true,
+        "note": "CONFLICT: Annual report 2024/25 names the consultant \"VNMM Holding (Pty) Ltd\"; Annual report 2023/24 p.566 names \"Mapco Projects and Development\" for the same contract. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Mapco Projects and Development",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-04-04 to 2024-10-25",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "566",
+        "likely": true,
+        "note": "CONFLICT: Annual report 2023/24 names \"Mapco Projects and Development\"; Annual report 2024/25 p.831 names \"VNMM Holding (Pty) Ltd\" for the same contract. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": []
   },
   {
@@ -28601,6 +29725,7 @@
     ],
     "mapWard": 21,
     "routeNote": "Meteor Avenue from Munnik Avenue to Pierre Street; about 0.83 km, matching the 0.8 km in the Q4 report 2025/26. Line length about 830 m.",
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -28616,8 +29741,12 @@
     "due": "",
     "dataIssue": "The May 2025 budget (Annexure A) gave R1 978 594 for 2025/26, but the adjustments budget lists the original as R2 778 594.",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "DN Dludlu Investments"
+    ],
+    "consultant": [
+      "Zakumi Consulting engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -28694,6 +29823,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "DN Dludlu Investments",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-06-03 to 2025-02-24",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Annual report 2024/25 row \"Mohlonong to Kalkspruit Upgrading of roads from gravel to tar Phase 3\" (790 m). Annual report 2023/24 p.554 prints the contractor as \"DN DLUDLU\", ref \"TBC\", 3/06/24 to 3/12/24. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Zakumi Consulting engineers",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-06-03 to 2025-02-24",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Annual report 2024/25 row \"Mohlonong to Kalkspruit Upgrading of roads from gravel to tar Phase 3\" (790 m). Annual report 2023/24 p.554 prints the contractor as \"DN DLUDLU\", ref \"TBC\", 3/06/24 to 3/12/24. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": []
   },
   {
@@ -28707,8 +29866,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Mamayila Trading Enterprise / RM Mashaba Projects JV"
+    ],
+    "consultant": [
+      "Kgosihadi Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "38",
@@ -28757,6 +29920,36 @@
       }
     ],
     "mapWard": 38,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Mamayila Trading Enterprise / RM Mashaba Projects JV",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-12-04 to 2024-07-26",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "831",
+        "likely": true,
+        "note": "Annual report row \"Paving of internal street in Moletjie Ga-Makibelo to GaHlahla ring road (ward 38)\". Annual report 2023/24 p.572 prints the JV as \"Mamayile /RM Mashaba JV\" and the end date as 15/06/24. The map project is planned (later budget), so it may be a later phase. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Kgosihadi Consulting",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-12-04 to 2024-07-26",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "831",
+        "likely": true,
+        "note": "Annual report row \"Paving of internal street in Moletjie Ga-Makibelo to GaHlahla ring road (ward 38)\". Annual report 2023/24 p.572 prints the JV as \"Mamayile /RM Mashaba JV\" and the end date as 15/06/24. The map project is planned (later budget), so it may be a later phase. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -28772,8 +29965,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Magand Projects"
+    ],
+    "consultant": [
+      "Maloka Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -28850,6 +30047,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Magand Projects",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-22 to 2024-07-06",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "831",
+        "likely": false,
+        "note": "Annual report row \"Monyoaneng Lonsdale upgrading of roads from gravel to tar\"."
+      },
+      {
+        "role": "consultant",
+        "firm": "Maloka Consulting",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-22 to 2024-07-06",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "831",
+        "likely": false,
+        "note": "Annual report row \"Monyoaneng Lonsdale upgrading of roads from gravel to tar\"."
+      }
+    ],
     "clusters": []
   },
   {
@@ -28863,8 +30090,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Brunel Engineering"
+    ],
+    "consultant": [
+      "Sebego Maloka and Viljoen Civil Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "4",
@@ -28937,6 +30168,36 @@
       }
     ],
     "mapWard": 4,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Brunel Engineering",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-10-23 to 2024-07-15",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "830",
+        "likely": true,
+        "note": "Phase 1 \"Paving of internal streets in Mountain view\", project completed. The map project is phase 2. Annual report 2023/24 p.549 gives start 11/12/2023 and consultant \"Sebego Maloka and Viljoen Civil Engineers\". PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Sebego Maloka and Viljoen Civil Engineers",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-10-23 to 2024-07-15",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "830",
+        "likely": true,
+        "note": "Phase 1 \"Paving of internal streets in Mountain view\", project completed. The map project is phase 2. Annual report 2023/24 p.549 gives start 11/12/2023 and consultant \"Sebego Maloka and Viljoen Civil Engineers\". PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -29162,6 +30423,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -29300,6 +30562,7 @@
       }
     ],
     "mapWard": 19,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -29316,7 +30579,9 @@
     "dataIssue": "",
     "implementer": "Polokwane Municipality (RAL roads list)",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Zakumi Consulting Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -29393,6 +30658,22 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Zakumi Consulting Engineers",
+        "tender": "",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "562",
+        "likely": false,
+        "note": "Design only; contractor TBA, ref TBA, detailed design completed."
+      }
+    ],
     "clusters": []
   },
   {
@@ -29554,6 +30835,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -29569,8 +30851,12 @@
     "due": "",
     "dataIssue": "The May 2025 budget (Annexure A) gave R5 982 967 for 2025/26, but the adjustments budget lists the original as R9 498 517.",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Chat Connection Enterprise"
+    ],
+    "consultant": [
+      "Zakumi Consulting engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -29647,6 +30933,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Chat Connection Enterprise",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-08-07 to 2025-05-16",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Annual report row \"RAL Completion of road from Phomolong to Makgwareng\". Same consultant in Annual report 2023/24 p.563 (design stage). PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Zakumi Consulting engineers",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-08-07 to 2025-05-16",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Annual report row \"RAL Completion of road from Phomolong to Makgwareng\". Same consultant in Annual report 2023/24 p.563 (design stage). PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": []
   },
   {
@@ -29716,6 +31032,7 @@
       }
     ],
     "mapWard": 17,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -29811,6 +31128,7 @@
       }
     ],
     "mapWard": 6,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -29900,6 +31218,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -29978,6 +31297,7 @@
       }
     ],
     "mapWard": 20,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -30181,6 +31501,7 @@
     ],
     "mapWard": 22,
     "routeNote": "Rabe (OSM 'Rabé') Street from Plein Street to Oost Street, the 0.514 km section the Q3 report 2024/25 says was rehabilitated. Line length about 580 m.",
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -30349,6 +31670,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -30365,7 +31687,9 @@
     "dataIssue": "",
     "implementer": "Polokwane Municipality (RAL roads list)",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Zakumi Consulting Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -30444,6 +31768,22 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Zakumi Consulting Engineers",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "834",
+        "likely": false,
+        "note": "Design only; contractor not yet appointed. Same consultant in Annual report 2023/24 p.571."
+      }
+    ],
     "clusters": []
   },
   {
@@ -30507,6 +31847,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -30523,7 +31864,9 @@
     "dataIssue": "Budget GPS falls in ward 8; budget gives ward 25.",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Victory Development Projects"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "25",
@@ -30615,6 +31958,22 @@
       }
     ],
     "mapWard": 25,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Victory Development Projects",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "834",
+        "likely": false,
+        "note": "Design only; contractor not yet appointed."
+      }
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -30680,6 +32039,7 @@
       }
     ],
     "mapWard": 18,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -30695,8 +32055,12 @@
     "due": "",
     "dataIssue": "Budget GPS falls in ward 9; budget gives ward 16.",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Mamayila Trading Enterprise / RM Mashaba Projects JV"
+    ],
+    "consultant": [
+      "Orbitals Trading and Projects"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "16",
@@ -30790,6 +32154,36 @@
       }
     ],
     "mapWard": 16,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Mamayila Trading Enterprise / RM Mashaba Projects JV",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-08-07 to 2024-12-12",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "830",
+        "likely": false,
+        "note": "Annual report row \"Paving of road from Sengatane (D3330) to Chebeng (ward 09)\", 716 m. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Orbitals Trading and Projects",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-08-07 to 2024-12-12",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "830",
+        "likely": false,
+        "note": "Annual report row \"Paving of road from Sengatane (D3330) to Chebeng (ward 09)\", 716 m. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -30855,6 +32249,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -30966,6 +32361,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -31122,6 +32518,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -31338,6 +32735,7 @@
       }
     ],
     "mapWard": 37,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -31543,6 +32941,7 @@
       }
     ],
     "mapWard": 37,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -31625,6 +33024,7 @@
       }
     ],
     "mapWard": 12,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -31785,6 +33185,7 @@
       }
     ],
     "mapWard": 11,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -31990,6 +33391,7 @@
       }
     ],
     "mapWard": 37,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -32195,6 +33597,7 @@
       }
     ],
     "mapWard": 11,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -32256,6 +33659,7 @@
       }
     ],
     "mapWard": 1,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -32382,6 +33786,7 @@
       }
     ],
     "mapWard": 39,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -32397,8 +33802,12 @@
     "due": "",
     "dataIssue": "The May 2025 budget (Annexure A) gave R11 219 321 for 2025/26, but the adjustments budget lists the original as R6 219 321.",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Venaqua Holdings"
+    ],
+    "consultant": [
+      "Nkgo Professional Services/Xilumani Consulting JV"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -32484,6 +33893,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Venaqua Holdings",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-23 to 2024-10-24",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "830",
+        "likely": false,
+        "note": "Annual report row \"Upgrading of road from Spitskop to Segwashi\". Annual report 2023/24 p.564 agrees on firms and dates. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Nkgo Professional Services/Xilumani Consulting JV",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-23 to 2024-10-24",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "830",
+        "likely": false,
+        "note": "Annual report row \"Upgrading of road from Spitskop to Segwashi\". Annual report 2023/24 p.564 agrees on firms and dates. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": []
   },
   {
@@ -32497,8 +33936,12 @@
     "due": "",
     "dataIssue": "The May 2025 budget (Annexure A) gave R6 507 931 for 2025/26, but the adjustments budget lists the original as R12 295 897.",
     "implementer": "Polokwane Municipality (RAL roads list)",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Maloka Machaba Surfacing"
+    ],
+    "consultant": [
+      "Mapco Projects and Development"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -32698,6 +34141,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Maloka Machaba Surfacing",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-03-07 to 2024-11-07",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "831",
+        "likely": false,
+        "note": "Annual report row \"Tarring of Road from Tshebela to Moshate\". Annual report 2023/24 p.566 gives 14/02/2024 to 07/10/24. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Mapco Projects and Development",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-03-07 to 2024-11-07",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "831",
+        "likely": false,
+        "note": "Annual report row \"Tarring of Road from Tshebela to Moshate\". Annual report 2023/24 p.566 gives 14/02/2024 to 07/10/24. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": []
   },
   {
@@ -32805,6 +34278,7 @@
       }
     ],
     "mapWard": 37,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -32883,6 +34357,7 @@
       }
     ],
     "mapWard": 31,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -32972,6 +34447,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -32987,8 +34463,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Capotex Trading Enterprise"
+    ],
+    "consultant": [
+      "Kgosihadi Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "27",
@@ -33095,6 +34575,36 @@
       }
     ],
     "mapWard": 27,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Capotex Trading Enterprise",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-23 to 2024-05-30",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "557-558",
+        "likely": true,
+        "note": "Annual report row \"Paving of streets in Mankweng Cluster (Paving of street in Mothiba tribal office and Paving of internal street from University road to Makanye primary school)\"; the row also covers a second street. The map project is deferred, so it may be a later phase. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Kgosihadi Consulting",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-23 to 2024-05-30",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "557-558",
+        "likely": true,
+        "note": "Annual report row \"Paving of streets in Mankweng Cluster (Paving of street in Mothiba tribal office and Paving of internal street from University road to Makanye primary school)\"; the row also covers a second street. The map project is deferred, so it may be a later phase. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -33173,6 +34683,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -33251,6 +34762,7 @@
       }
     ],
     "mapWard": 39,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -33266,8 +34778,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Zacks Business Enterprise"
+    ],
+    "consultant": [
+      "Banareng project Managers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "19",
@@ -33342,6 +34858,36 @@
       }
     ],
     "mapWard": 19,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Zacks Business Enterprise",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-06 to 2024-06-26",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "561",
+        "likely": true,
+        "note": "Phase 2 only: \"Paving of Cebio and Lemur streets in Westernburg RDP Section (Phase 2)\". The map project is the remaining streets (2026/27). PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "Banareng project Managers",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-06 to 2024-06-26",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "561",
+        "likely": true,
+        "note": "Phase 2 only: \"Paving of Cebio and Lemur streets in Westernburg RDP Section (Phase 2)\". The map project is the remaining streets (2026/27). PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": [
       "City"
     ]
@@ -33420,6 +34966,7 @@
       }
     ],
     "mapWard": 8,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -33567,6 +35114,7 @@
       }
     ],
     "mapWard": 26,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -33632,6 +35180,7 @@
       }
     ],
     "mapWard": 25,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -33811,6 +35360,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -33824,7 +35374,9 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
+    "contractor": [
+      "FM Infrastructure JV Capotex"
+    ],
     "consultant": [
       "Zakumi Consulting Engineers"
     ],
@@ -34127,6 +35679,22 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "FM Infrastructure JV Capotex",
+        "tender": "PM91/2019",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-03-30 to 2025-08-12",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "841",
+        "likely": false,
+        "note": "Contractor suspended works on 17 Sept 2024; the SLA was later terminated (Q2 performance report 2025/26 p.18 names \"FM Infrastructure JV Capotex Construction\" under fruitless expenditure)."
+      }
+    ],
     "clusters": [
       "City"
     ]
@@ -34272,6 +35840,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -34287,8 +35856,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Iceburg Consulting Engineers"
+    ],
+    "consultant": [
+      "Zakumi Consulting Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "All",
@@ -34369,6 +35942,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Iceburg Consulting Engineers",
+        "tender": "PM38/2022-07",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-07-03 to 2024-08-26",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "842",
+        "likely": true,
+        "note": "Annual report row \"Regional Waste Water Treatment Plant- Outfall Sewers phase 1A\" (Seshego outfall). The firm in the contractor column is printed \"Iceburg Consulting Engineers\". The map project is \"Outfall Sewers phase 1\", funded 2025/26."
+      },
+      {
+        "role": "consultant",
+        "firm": "Zakumi Consulting Engineers",
+        "tender": "PM38/2022-07",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-07-03 to 2024-08-26",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "842",
+        "likely": true,
+        "note": "Annual report row \"Regional Waste Water Treatment Plant- Outfall Sewers phase 1A\" (Seshego outfall). The firm in the contractor column is printed \"Iceburg Consulting Engineers\". The map project is \"Outfall Sewers phase 1\", funded 2025/26."
+      }
+    ],
     "clusters": []
   },
   {
@@ -34382,8 +35985,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "October integrated"
+    ],
+    "consultant": [
+      "Morwa Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "12",
@@ -34567,6 +36174,36 @@
       }
     ],
     "mapWard": 12,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "October integrated",
+        "tender": "PM38/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-04-03 to 2024-09-30",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "842",
+        "likely": true,
+        "note": "Annual report row \"Refurbishment of Seshego WWTW\" (inlet works etc.). The map project is phase 2 (planning in 2025/26). DATE CONFLICT: Annual report 2023/24 p.610 gives PM38/2022-09, 30-Mar-24 to 30-Jun-24. Contractor printed \"October intergrated\" [sic] in Annual report 2024/25 and \"October integrated\" in Annual report 2023/24."
+      },
+      {
+        "role": "consultant",
+        "firm": "Morwa Consulting",
+        "tender": "PM38/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-04-03 to 2024-09-30",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "842",
+        "likely": true,
+        "note": "Annual report row \"Refurbishment of Seshego WWTW\" (inlet works etc.). The map project is phase 2 (planning in 2025/26). DATE CONFLICT: Annual report 2023/24 p.610 gives PM38/2022-09, 30-Mar-24 to 30-Jun-24. Contractor printed \"October intergrated\" [sic] in Annual report 2024/25 and \"October integrated\" in Annual report 2023/24."
+      }
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -34643,6 +36280,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -34656,8 +36294,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Iceburg"
+    ],
+    "consultant": [
+      "Zakumi Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "23",
@@ -34759,6 +36401,36 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Iceburg",
+        "tender": "PM38/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-07-31 to 2024-11-30",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "842",
+        "likely": true,
+        "note": "Annual report row \"Refurbishment of Polokwane WWTW\" (main pump station, biofilters). The map project is phase 2."
+      },
+      {
+        "role": "consultant",
+        "firm": "Zakumi Consulting",
+        "tender": "PM38/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-07-31 to 2024-11-30",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "842",
+        "likely": true,
+        "note": "Annual report row \"Refurbishment of Polokwane WWTW\" (main pump station, biofilters). The map project is phase 2."
+      }
+    ],
     "clusters": [
       "City"
     ]
@@ -34975,6 +36647,7 @@
       }
     ],
     "mapWard": 14,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -35185,6 +36858,7 @@
       }
     ],
     "mapWard": 1,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -35250,6 +36924,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -35374,6 +37049,7 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -35389,8 +37065,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Chisa Multi projects"
+    ],
+    "consultant": [
+      "Muteo Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -35435,6 +37115,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Chisa Multi projects",
+        "tender": "PM91/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-09-07 to 2024-11-29",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "844",
+        "likely": false,
+        "note": "Grandstand, artificial pitch, ablution block. Annual report 2023/24 p.611 gives 21-Sep-23 to 05-Jul-24 and consultant \"SI Architects/Muteo Consulting\"."
+      },
+      {
+        "role": "consultant",
+        "firm": "Muteo Consulting",
+        "tender": "PM91/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-09-07 to 2024-11-29",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "844",
+        "likely": false,
+        "note": "Grandstand, artificial pitch, ablution block. Annual report 2023/24 p.611 gives 21-Sep-23 to 05-Jul-24 and consultant \"SI Architects/Muteo Consulting\"."
+      }
+    ],
     "clusters": []
   },
   {
@@ -35520,6 +37230,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -35533,8 +37244,13 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Rural blue belt",
+      "Blue train holdings"
+    ],
+    "consultant": [
+      "Makone consulting engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "25",
@@ -35791,6 +37507,50 @@
       }
     ],
     "mapWard": 25,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Rural blue belt",
+        "tender": "TBC",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "844",
+        "likely": true,
+        "note": "CONFLICT: Annual report 2024/25 row \"Construction of Mankweng Sports Complex\" names \"Rural blue belt\" (construction not yet commenced, project suspended over unapproved building plans and land issues); Annual report 2023/24 p.611 row \"Upgrading of Mankweng Stadium- roadworks\" names \"Blue train holdings\". Not clear if these are the same contract."
+      },
+      {
+        "role": "contractor",
+        "firm": "Blue train holdings",
+        "tender": "TBC",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "611",
+        "likely": true,
+        "note": "CONFLICT: Annual report 2023/24 row \"Upgrading of Mankweng Stadium- roadworks\" (not yet started) names \"Blue train holdings\"; Annual report 2024/25 p.844 names \"Rural blue belt\" for the sports complex."
+      },
+      {
+        "role": "consultant",
+        "firm": "Makone consulting engineers",
+        "tender": "TBC",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "844",
+        "likely": true,
+        "note": "Same consultant in both annual reports (Annual report 2023/24 p.611)."
+      }
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -36040,6 +37800,7 @@
       }
     ],
     "mapWard": 40,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -36317,6 +38078,7 @@
       }
     ],
     "mapWard": 19,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -36496,6 +38258,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -36565,6 +38328,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -36579,7 +38343,9 @@
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Ndidali Quantity surveyors"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -36634,6 +38400,22 @@
       }
     ],
     "mapWard": 13,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Ndidali Quantity surveyors",
+        "tender": "TBC",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "583",
+        "likely": false,
+        "note": "Annual report row \"Construction of Safe Hub at NDPG Seshego (Planning)\"; no contractor."
+      }
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -36778,6 +38560,7 @@
       }
     ],
     "mapWard": 17,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -36909,6 +38692,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -37288,6 +39072,7 @@
       }
     ],
     "mapWard": 20,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -37377,6 +39162,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -37390,8 +39176,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Makeyise Trading and projects"
+    ],
+    "consultant": [
+      "AMCE"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -37436,6 +39226,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Makeyise Trading and projects",
+        "tender": "PM11/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-03-30 to 2024-04-16",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "582",
+        "likely": true,
+        "note": "Annual report row \"Construction of Storm water Canal (Phase 2) in Seshego\"; the map project \"Stormwater Canal\" gives no place. Annual report 2023/24 p.582 gives ref PM11/2021, end 16-Apr-24; Annual report 2024/25 p.834 gives PM53/2022, end pending determination."
+      },
+      {
+        "role": "consultant",
+        "firm": "AMCE",
+        "tender": "PM11/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-03-30 to 2024-04-16",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "582",
+        "likely": true,
+        "note": "Annual report row \"Construction of Storm water Canal (Phase 2) in Seshego\"; the map project \"Stormwater Canal\" gives no place. Annual report 2023/24 p.582 gives ref PM11/2021, end 16-Apr-24; Annual report 2024/25 p.834 gives PM53/2022, end pending determination."
+      }
+    ],
     "clusters": []
   },
   {
@@ -37536,6 +39356,7 @@
       }
     ],
     "mapWard": 8,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -37614,6 +39435,7 @@
       }
     ],
     "mapWard": 8,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -37679,6 +39501,7 @@
       }
     ],
     "mapWard": 8,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -37802,6 +39625,7 @@
       }
     ],
     "mapWard": 12,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -37867,6 +39691,7 @@
       }
     ],
     "mapWard": 14,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -37945,6 +39770,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -37960,8 +39786,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Malerate Construction"
+    ],
+    "consultant": [
+      "AES Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "",
@@ -38006,6 +39836,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Malerate Construction",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-01-15 to 2024-10-01",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "829",
+        "likely": false,
+        "note": "Annual report row \"Upgrading stormwater Polokwane ext 76\". Annual report 2023/24 p.580 gives 17/11/2023 to 12/7/24. PM53/2022 is a panel reference, not a per-project tender."
+      },
+      {
+        "role": "consultant",
+        "firm": "AES Consulting",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-01-15 to 2024-10-01",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "829",
+        "likely": false,
+        "note": "Annual report row \"Upgrading stormwater Polokwane ext 76\". Annual report 2023/24 p.580 gives 17/11/2023 to 12/7/24. PM53/2022 is a panel reference, not a per-project tender."
+      }
+    ],
     "clusters": []
   },
   {
@@ -38272,6 +40132,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": [
       "Mankweng",
       "City"
@@ -38289,7 +40150,9 @@
     "dataIssue": "Budget GPS falls in ward 38; budget gives ward 36.",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Endecon Ubuntu"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "36",
@@ -38364,6 +40227,22 @@
       }
     ],
     "mapWard": 36,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Endecon Ubuntu",
+        "tender": "PM53/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "832",
+        "likely": false,
+        "note": "Design only; contractor not yet appointed. Same consultant in Annual report 2023/24 p.577."
+      }
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -38600,6 +40479,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -38779,6 +40659,7 @@
       }
     ],
     "mapWard": 27,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -38868,6 +40749,7 @@
       }
     ],
     "mapWard": 25,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -39047,6 +40929,7 @@
       }
     ],
     "mapWard": 26,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -39216,6 +41099,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -39479,6 +41363,7 @@
       }
     ],
     "mapWard": 17,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -39622,6 +41507,7 @@
       }
     ],
     "mapWard": 20,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -39735,6 +41621,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -39958,6 +41845,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -39972,7 +41860,9 @@
     "dataIssue": "Budget GPS falls in ward 1; budget gives ward 4.",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Infra Project Africa"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "4",
@@ -40130,6 +42020,22 @@
       }
     ],
     "mapWard": 4,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Infra Project Africa",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-17 to 2026-06-30",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "615",
+        "likely": false,
+        "note": "No contractor; 17 November 2023 to 30 June 2026."
+      }
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -40146,7 +42052,9 @@
     "dataIssue": "Budget GPS falls in ward 2; budget gives ward 4.",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Infra Project Africa"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "4",
@@ -40304,6 +42212,22 @@
       }
     ],
     "mapWard": 4,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Infra Project Africa",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-11-17 to 2026-06-30",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "614",
+        "likely": false,
+        "note": "No contractor; 17 November 2023 to 30 June 2026."
+      }
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -40421,6 +42345,7 @@
       }
     ],
     "mapWard": 20,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -40492,6 +42417,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -40631,6 +42557,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -40696,6 +42623,7 @@
       }
     ],
     "mapWard": 45,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -40809,6 +42737,7 @@
       }
     ],
     "mapWard": 40,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -40959,6 +42888,7 @@
       }
     ],
     "mapWard": 4,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -41030,6 +42960,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -41198,6 +43129,7 @@
       }
     ],
     "mapWard": 11,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -41269,6 +43201,7 @@
       }
     ],
     "mapWard": 9,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -41494,6 +43427,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -41662,6 +43596,7 @@
       }
     ],
     "mapWard": 19,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -41678,7 +43613,9 @@
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Maranje Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "40",
@@ -41863,6 +43800,22 @@
       }
     ],
     "mapWard": 40,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Maranje Consulting",
+        "tender": "PM38/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "837",
+        "likely": false,
+        "note": "Design; contractor not yet appointed."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -41879,7 +43832,9 @@
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Morwa Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "41",
@@ -42088,6 +44043,22 @@
       }
     ],
     "mapWard": 41,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Morwa Consulting",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "839",
+        "likely": false,
+        "note": "Planning (geohydrological investigation); contractor TBA."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -42201,6 +44172,7 @@
       }
     ],
     "mapWard": 43,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -42216,8 +44188,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Blue Dot G Services"
+    ],
+    "consultant": [
+      "Morwa Comsulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "44",
@@ -42343,6 +44319,36 @@
       }
     ],
     "mapWard": 44,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Morwa Comsulting",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "839",
+        "likely": false,
+        "note": ""
+      },
+      {
+        "role": "contractor",
+        "firm": "Blue Dot G Services",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "839",
+        "likely": true,
+        "note": "The contractor column names \"Blue Dot G Services\" (rated 3), but the start, end and comment columns say \"Not Yet Appointed\"; treat as unconfirmed."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -42432,6 +44438,7 @@
       }
     ],
     "mapWard": 45,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -42547,6 +44554,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -42560,8 +44568,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Paxana Solutions"
+    ],
+    "consultant": [
+      "Superior Quality Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "45",
@@ -42690,6 +44702,36 @@
       }
     ],
     "mapWard": 45,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Paxana Solutions",
+        "tender": "",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2025-03-18 to 2025-08-18",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "840",
+        "likely": false,
+        "note": "Annual report row \"Aganang RWS (3) (Kgabo Park Village)\", WSIG; ref \"Not Yet Appointed\" in the source."
+      },
+      {
+        "role": "consultant",
+        "firm": "Superior Quality Engineers",
+        "tender": "",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "840",
+        "likely": false,
+        "note": "Annual report row \"Aganang RWS (3) (Kgabo Park Village)\"."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -42805,6 +44847,7 @@
       }
     ],
     "mapWard": 35,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -42820,8 +44863,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Paxana Solutions"
+    ],
+    "consultant": [
+      "Superior Quality Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "45",
@@ -42950,6 +44997,36 @@
       }
     ],
     "mapWard": 45,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Paxana Solutions",
+        "tender": "",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2025-03-18 to 2025-09-18",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "840",
+        "likely": false,
+        "note": "Annual report row \"Aganang RWS (3) (Rapitsi village)\", WSIG; ref \"Not Yet Appointed\" in the source."
+      },
+      {
+        "role": "consultant",
+        "firm": "Superior Quality Engineers",
+        "tender": "",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "840",
+        "likely": false,
+        "note": "Annual report row \"Aganang RWS (3) (Rapitsi village)\"."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -42966,7 +45043,9 @@
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Superior Quality Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "42",
@@ -43175,6 +45254,22 @@
       }
     ],
     "mapWard": 42,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Superior Quality Engineers",
+        "tender": "",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "841",
+        "likely": false,
+        "note": "Contractor not yet appointed."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -43190,8 +45285,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Mmakoto Business Enterprise"
+    ],
+    "consultant": [
+      "AES Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "All",
@@ -43400,6 +45499,36 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Mmakoto Business Enterprise",
+        "tender": "PM47/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-03-24 to 2024-02-29",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "602",
+        "likely": true,
+        "note": "Earlier phase \"Badimong RWS Phase\". The map project is deferred; the new phase is at planning."
+      },
+      {
+        "role": "consultant",
+        "firm": "AES Consulting",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "840",
+        "likely": false,
+        "note": "Annual report row \"Badimong RWS-New\" (planning; technical report). Annual report 2023/24 p.602 names the same consultant."
+      }
+    ],
     "clusters": []
   },
   {
@@ -43555,6 +45684,7 @@
       }
     ],
     "mapWard": 44,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -43570,8 +45700,13 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "TLM Engineering",
+      "MM Surfacing"
+    ],
+    "consultant": [
+      "SMI Consulting Group"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "43",
@@ -43646,6 +45781,50 @@
       }
     ],
     "mapWard": 43,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "TLM Engineering",
+        "tender": "",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2025-03-24 to 2025-09-24",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "841",
+        "likely": false,
+        "note": "Annual report row \"Bakone RWS (2) (Ga-Phoffu)-New\"; ref \"Not Yet Appointed\" in the source."
+      },
+      {
+        "role": "contractor",
+        "firm": "MM Surfacing",
+        "tender": "PM38/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-03-06 to 2024-11-06",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "841",
+        "likely": true,
+        "note": "Rollover phase (\"Ga-Phoffu-Roll over\"). Annual report 2023/24 p.600 names the phase 1 contractor \"Maloka Machaba Surfacing\" with end 06-Aug-24; probably the same firm."
+      },
+      {
+        "role": "consultant",
+        "firm": "SMI Consulting Group",
+        "tender": "PM38/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "841",
+        "likely": false,
+        "note": "Annual report rows \"Ga-Phoffu-New\" and \"Roll over\"."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -43803,6 +45982,7 @@
       }
     ],
     "mapWard": 44,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -43818,8 +45998,13 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Mmakoto Business ENTERPRISE",
+      "Capotex Construction"
+    ],
+    "consultant": [
+      "SMI Consulting Group"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "43",
@@ -43894,6 +46079,50 @@
       }
     ],
     "mapWard": 43,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Mmakoto Business ENTERPRISE",
+        "tender": "",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2025-03-31 to 2025-11-30",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "841",
+        "likely": false,
+        "note": "Annual report row \"Bakone RWS (2) (Ga-Ntlolane)-New\"; ref \"Not Yet Appointed\" in the source."
+      },
+      {
+        "role": "contractor",
+        "firm": "Capotex Construction",
+        "tender": "PM38/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-02-26 to 2024-10-26",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "841",
+        "likely": true,
+        "note": "Rollover phase (\"Ga-Ntlolane-Roll over\"); Annual report 2023/24 p.600 prints \"Capotex Trading Enterprise\", end 27-Jul-24."
+      },
+      {
+        "role": "consultant",
+        "firm": "SMI Consulting Group",
+        "tender": "PM38/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "841",
+        "likely": false,
+        "note": "Annual report rows \"Ga-Ntlolane-New\" and \"Roll over\"."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -43910,7 +46139,9 @@
     "dataIssue": "Budget GPS falls in ward 44; budget gives ward 9.",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "SMI Consulting Group"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "9",
@@ -44092,6 +46323,22 @@
       }
     ],
     "mapWard": 9,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "SMI Consulting Group",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "839",
+        "likely": false,
+        "note": "Design; contractor not yet appointed."
+      }
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -44107,8 +46354,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Paxana Solutions"
+    ],
+    "consultant": [
+      "Infra Projects Africa"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "4",
@@ -44317,6 +46568,36 @@
       }
     ],
     "mapWard": 4,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Paxana Solutions",
+        "tender": "PM38/2022-03",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-04-06 to 2024-07-18",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "838",
+        "likely": true,
+        "note": "Rollover phase (\"Boyne RWS-Roll over\", phase 12 in Annual report 2023/24 p.600), practical completion reached. The new phase has no contractor yet."
+      },
+      {
+        "role": "consultant",
+        "firm": "Infra Projects Africa",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "838",
+        "likely": false,
+        "note": "Annual report rows \"Boyne RWS-New\" (technical report) and \"Roll over\"."
+      }
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -44332,7 +46613,9 @@
     "due": "2026-08",
     "dataIssue": "Budget GPS falls in ward 22; budget gives ward 23.",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
+    "contractor": [
+      "Diges"
+    ],
     "consultant": [
       "Makone Consulting Engineers"
     ],
@@ -44544,6 +46827,22 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Diges",
+        "tender": "PM133/2019",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2019-06-25 to not determined",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "843",
+        "likely": false,
+        "note": "Contractor was terminated; a new contractor for the outstanding work was awaited (not named). Annual report 2023/24 p.609 prints \"DIGES\", ref PM133/2018, end 4 March 2021."
+      }
+    ],
     "clusters": [
       "City"
     ]
@@ -44652,6 +46951,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -44667,7 +46967,9 @@
     "due": "",
     "dataIssue": "Budget GPS falls in ward 22; budget gives ward 23.",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
+    "contractor": [
+      "Koephu Business Enterprise / ZerbaCraft/Lance Management Services / Mamondo Development Consortium"
+    ],
     "consultant": [
       "MAPCO Projects & Development Pty Ltd"
     ],
@@ -44879,6 +47181,22 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Koephu Business Enterprise / ZerbaCraft/Lance Management Services / Mamondo Development Consortium",
+        "tender": "PM131/2018",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2019-06-04 to 2024-09-09",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "843",
+        "likely": false,
+        "note": "Sand River North WTW. Annual report 2023/24 p.610 prints \"Zerbacraft/Lance MS/Mamondo/Koephu Business Enterprise consortium\", start 15-Aug-19."
+      }
+    ],
     "clusters": [
       "City"
     ]
@@ -45104,6 +47422,7 @@
       }
     ],
     "mapWard": 1,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -45119,8 +47438,14 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Mocheku/Motsewakhumo JV",
+      "TN Molefe Construction/Take Note Trading JV"
+    ],
+    "consultant": [
+      "Kgosihadi Consulting Engineers",
+      "Victory/Satsope JV"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "1",
@@ -45329,6 +47654,64 @@
       }
     ],
     "mapWard": 1,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Mocheku/Motsewakhumo JV",
+        "tender": "PM51/2021/06",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-05-02 to 2024-04-25",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "598",
+        "likely": true,
+        "note": "Earlier phase \"Chuene Maja RWS phase 13\". The map project is the funded new phase."
+      },
+      {
+        "role": "contractor",
+        "firm": "TN Molefe Construction/Take Note Trading JV",
+        "tender": "PM65/2019",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2020-02-23 to 2024-01-23",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "602",
+        "likely": true,
+        "note": "Earlier phase \"Chuene Maja RWS phase 11\"."
+      },
+      {
+        "role": "consultant",
+        "firm": "Kgosihadi Consulting Engineers",
+        "tender": "PM65/2019",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2020-02-23 to 2024-01-23",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "602",
+        "likely": true,
+        "note": "Consultant for earlier phase 11."
+      },
+      {
+        "role": "consultant",
+        "firm": "Victory/Satsope JV",
+        "tender": "PM38/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "838",
+        "likely": true,
+        "note": "Annual report row \"Chuene Maja RWS-New\" (Leshikishiki, Skoenheid, Mmoto-wa-Bogobe, Mmakata); contractor TBC. Phase 13 consultant printed \"Victory Development Projects/ Satsope Consulting Engineers JV\" (Annual report 2023/24 p.598)."
+      }
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -45447,6 +47830,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -45554,6 +47938,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -45801,6 +48186,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -45890,6 +48276,7 @@
       }
     ],
     "mapWard": 5,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -45955,6 +48342,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -45968,8 +48356,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Good example trading"
+    ],
+    "consultant": [
+      "SMV"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "18",
@@ -46178,6 +48570,36 @@
       }
     ],
     "mapWard": 18,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Good example trading",
+        "tender": "PM80/2020",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-03-09 to 2024-02-20",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "597",
+        "likely": true,
+        "note": "Earlier phase \"Houtriver phase 14\". The map project is the funded new phase."
+      },
+      {
+        "role": "consultant",
+        "firm": "SMV",
+        "tender": "PM38/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "838",
+        "likely": true,
+        "note": "Annual report row \"Houtriver RWS-New\" (planning; contractor not yet appointed). Phase 14 consultant printed \"SMV Consulting\" (Annual report 2023/24 p.597)."
+      }
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -46193,8 +48615,12 @@
     "due": "",
     "dataIssue": "Budget GPS falls in ward 13; budget gives ward 42.",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Mmakoto Business enterprise"
+    ],
+    "consultant": [
+      "SMV"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "42",
@@ -46376,6 +48802,36 @@
       }
     ],
     "mapWard": 42,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Mmakoto Business enterprise",
+        "tender": "38/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-08-26 to 2024-08-20",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "839",
+        "likely": true,
+        "note": "Rollover phase (\"Kalkspruit Water Supply (Aganang Ward 42)-Roll Over\"); the new phase has no contractor."
+      },
+      {
+        "role": "consultant",
+        "firm": "SMV",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "839",
+        "likely": false,
+        "note": "Annual report rows \"-New\" (scoping) and \"-Roll Over\"."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -46392,7 +48848,9 @@
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Sizeya Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "5",
@@ -46601,6 +49059,22 @@
       }
     ],
     "mapWard": 5,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Sizeya Consulting",
+        "tender": "PM51/2021/08",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "838",
+        "likely": false,
+        "note": "Annual report row \"Laastehoop RWS new phase\" (planning); contractor TBC."
+      }
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -46617,7 +49091,9 @@
     "dataIssue": "Budget GPS falls in ward 7; budget gives ward 27.",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Ralema Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "27",
@@ -46850,6 +49326,22 @@
       }
     ],
     "mapWard": 27,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Ralema Consulting",
+        "tender": "PM51/2021/09",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "838",
+        "likely": false,
+        "note": "Annual report row \"Mankweng RWS new phase\" (planning); contractor TBC. Not tied to the separate IUDG top-up line (water-mankweng-rws-top-up)."
+      }
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -46941,6 +49433,7 @@
       }
     ],
     "mapWard": 27,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -46956,8 +49449,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "TLM Engineering Services"
+    ],
+    "consultant": [
+      "Victory Development / Satsope JV"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "40",
@@ -47166,6 +49663,36 @@
       }
     ],
     "mapWard": 40,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "TLM Engineering Services",
+        "tender": "PM38/2022-14",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-05-05 to 2024-04-15",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "601",
+        "likely": true,
+        "note": "Earlier phase \"Mashashane Water Works Phase 2\", complete."
+      },
+      {
+        "role": "consultant",
+        "firm": "Victory Development / Satsope JV",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "839",
+        "likely": true,
+        "note": "Annual report row \"Mashashane Water Works-new\"; contractor not yet appointed. Phase 2 consultant printed \"Victory Development projects/Setsopa Projects JV\" (Annual report 2023/24 p.601)."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -47181,8 +49708,13 @@
     "due": "",
     "dataIssue": "Budget GPS falls in ward 4; budget gives ward 3.",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Mungona Holdings",
+      "Iceburg"
+    ],
+    "consultant": [
+      "Maloka Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "3",
@@ -47415,6 +49947,50 @@
       }
     ],
     "mapWard": 3,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Mungona Holdings",
+        "tender": "PM38/2022-02",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-06-19 to 2023-11-16",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "598",
+        "likely": true,
+        "note": "Earlier phase \"Molepo RWS phase 12\"."
+      },
+      {
+        "role": "contractor",
+        "firm": "Iceburg",
+        "tender": "PM38/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2024-12-08 to 2024-07-05 (as printed)",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "838",
+        "likely": true,
+        "note": "Earlier phase \"Molepo RWS Phase 12B\" (6 000 m 200 mm pipe, 1 ML steel tank); printed dates 08-Dec-24 to 05-Jul-24 (start after end); contractor on penalties."
+      },
+      {
+        "role": "consultant",
+        "firm": "Maloka Consulting",
+        "tender": "PM51/2021/027",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "838",
+        "likely": true,
+        "note": "Annual report rows \"Molepo RWS new phase\" (planning) and \"Phase 12B\". Annual report 2023/24 p.598 prints \"Maloka Consulting Engineers\"."
+      }
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -47586,6 +50162,7 @@
       }
     ],
     "mapWard": 4,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -47601,8 +50178,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Picabiz 367"
+    ],
+    "consultant": [
+      "Superior Quality Engineering & Technologies"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "36",
@@ -47835,6 +50416,36 @@
       }
     ],
     "mapWard": 36,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Picabiz 367",
+        "tender": "PM38/2022-01",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-03-27 to 2024-05-16",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "597",
+        "likely": true,
+        "note": "Earlier phase \"Moletjie East RWS phase 15\", completed. The map project is the funded new phase."
+      },
+      {
+        "role": "consultant",
+        "firm": "Superior Quality Engineering & Technologies",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "837",
+        "likely": true,
+        "note": "Annual report row \"Moletjie East RWS-New\" (not yet started). Phase 15 consultant was \"Superior Quality Engineers and project managers\" (Annual report 2023/24 p.597)."
+      }
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -47850,8 +50461,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Bateline"
+    ],
+    "consultant": [
+      "Zakumi"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "35",
@@ -48060,6 +50675,36 @@
       }
     ],
     "mapWard": 35,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Bateline",
+        "tender": "PM38/2022-06",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-04-14 to 2023-07-12",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "839",
+        "likely": true,
+        "note": "Rollover phase (\"Moletjie North RWS-Rollover\"). DATE CONFLICT: Annual report 2023/24 p.607 prints \"Bateline investments\", 14-Oct-23 to 7-12-2023."
+      },
+      {
+        "role": "consultant",
+        "firm": "Zakumi",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "839",
+        "likely": false,
+        "note": "Annual report rows \"Moletjie North RWS-New\" and \"-Rollover\"; Annual report 2023/24 p.607 prints \"Zakumi Consulting\"."
+      }
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -48076,7 +50721,9 @@
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Morula Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "41",
@@ -48285,6 +50932,22 @@
       }
     ],
     "mapWard": 41,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Morula Consulting",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "840",
+        "likely": true,
+        "note": "Annual report row \"Moletjie South RWS-New\" (planning) does not say which of the two map projects (Bellingsgate/Sepanapudi or Vaalkop). Annual report 2023/24 p.607 prints \"Morula Consulting engineers\"."
+      }
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -48301,7 +50964,9 @@
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Morula Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "9",
@@ -48510,6 +51175,22 @@
       }
     ],
     "mapWard": 9,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Morula Consulting",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "840",
+        "likely": true,
+        "note": "Annual report row \"Moletjie South RWS-New\" (planning) does not say which of the two map projects (Bellingsgate/Sepanapudi or Vaalkop). Annual report 2023/24 p.607 prints \"Morula Consulting engineers\"."
+      }
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -48525,8 +51206,12 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Beten"
+    ],
+    "consultant": [
+      "Hlayeleni Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "6",
@@ -48759,6 +51444,36 @@
       }
     ],
     "mapWard": 6,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Beten",
+        "tender": "PM51/2021/02",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-05-30 to 2024-06-30",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "837",
+        "likely": true,
+        "note": "Phase 16 (electrification, backup generator, 500 m rising main, Thakgalang borehole); contractor on penalties. Annual report 2023/24 p.601 gives start 13-Jun-23. The map project may be a later phase."
+      },
+      {
+        "role": "consultant",
+        "firm": "Hlayeleni Consulting",
+        "tender": "PM51/2021/02",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "837",
+        "likely": true,
+        "note": "Phase 16 consultant (Annual report 2023/24 p.601 prints \"Hlayeleni\")."
+      }
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -48774,8 +51489,12 @@
     "due": "",
     "dataIssue": "Budget GPS falls in ward 16; budget gives ward 10.",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Bo-Mamohlala Projects"
+    ],
+    "consultant": [
+      "Mont Consulting"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "10",
@@ -48984,6 +51703,36 @@
       }
     ],
     "mapWard": 10,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Bo-Mamohlala Projects",
+        "tender": "PM63/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-03-06 to 2024-03-19",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "837",
+        "likely": true,
+        "note": "Rollover phase (\"Olifantspoort (Mmotong Perekisi)-Roll over\", phase 2 in Annual report 2023/24 p.605)."
+      },
+      {
+        "role": "consultant",
+        "firm": "Mont Consulting",
+        "tender": "PM38/2022",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "837",
+        "likely": false,
+        "note": "Annual report rows \"-New\" and \"-Roll over\". Annual report 2023/24 p.605 prints \"Monte Consulting\"."
+      }
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -49097,6 +51846,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -49320,6 +52070,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -49334,7 +52085,9 @@
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
     "contractor": [],
-    "consultant": [],
+    "consultant": [
+      "Nemarango Consulting Engineers"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "All",
@@ -49573,6 +52326,22 @@
       }
     ],
     "mapWard": null,
+    "contracts": [
+      {
+        "role": "consultant",
+        "firm": "Nemarango Consulting Engineers",
+        "tender": "PM51/2021",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "837",
+        "likely": false,
+        "note": "Contractor not yet appointed."
+      }
+    ],
     "clusters": []
   },
   {
@@ -49675,6 +52444,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -49777,6 +52547,7 @@
       }
     ],
     "mapWard": 12,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -49792,8 +52563,13 @@
     "due": "",
     "dataIssue": "",
     "implementer": "Polokwane Municipality",
-    "contractor": [],
-    "consultant": [],
+    "contractor": [
+      "Picabiz",
+      "Magand projects"
+    ],
+    "consultant": [
+      "BWM Projects"
+    ],
     "contractNote": "",
     "level": "municipal",
     "ward": "28",
@@ -49924,6 +52700,50 @@
       }
     ],
     "mapWard": 28,
+    "contracts": [
+      {
+        "role": "contractor",
+        "firm": "Picabiz",
+        "tender": "TBC",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2025-03-18 to 2025-09-14",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "841",
+        "likely": false,
+        "note": "Annual report row \"Segwasi RWS\", ref TBC."
+      },
+      {
+        "role": "contractor",
+        "firm": "Magand projects",
+        "tender": "PM38/2023",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "2023-12-11 to 2024-07-12",
+        "source": "Polokwane Annual report 2023/24",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/2025/04/2023-2024-Annual-Report-with-Attachments-March-2025.pdf",
+        "page": "602",
+        "likely": true,
+        "note": "Earlier phase \"Segwasi RWS Phase 6\"."
+      },
+      {
+        "role": "consultant",
+        "firm": "BWM Projects",
+        "tender": "TBC",
+        "date": "",
+        "value": null,
+        "vat": "not stated",
+        "period": "",
+        "source": "Polokwane Annual report 2024/25",
+        "url": "https://www.polokwane.gov.za/wp-content/uploads/202425-ANNUAL-REPORT-WITH-ANNEXURES-PLK-MUNICIPALITY-INCLUDING-ENTITY.pdf",
+        "page": "841",
+        "likely": false,
+        "note": "Same consultant for phase 6 (Annual report 2023/24 p.602)."
+      }
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -50127,6 +52947,7 @@
       }
     ],
     "mapWard": 14,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -50254,6 +53075,7 @@
       }
     ],
     "mapWard": 36,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -50381,6 +53203,7 @@
       }
     ],
     "mapWard": 41,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -50514,6 +53337,7 @@
       }
     ],
     "mapWard": 9,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -50643,6 +53467,7 @@
       }
     ],
     "mapWard": 42,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -50776,6 +53601,7 @@
       }
     ],
     "mapWard": 28,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -50909,6 +53735,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -51005,6 +53832,7 @@
       }
     ],
     "mapWard": 36,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -51144,6 +53972,7 @@
       }
     ],
     "mapWard": 5,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -51277,6 +54106,7 @@
       }
     ],
     "mapWard": 10,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -51406,6 +54236,7 @@
       }
     ],
     "mapWard": 41,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -51502,6 +54333,7 @@
       }
     ],
     "mapWard": 28,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -51629,6 +54461,7 @@
       }
     ],
     "mapWard": 10,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -51725,6 +54558,7 @@
       }
     ],
     "mapWard": 44,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -51852,6 +54686,7 @@
       }
     ],
     "mapWard": 44,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -51985,6 +54820,7 @@
       }
     ],
     "mapWard": 43,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -52112,6 +54948,7 @@
       }
     ],
     "mapWard": 44,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -52239,6 +55076,7 @@
       }
     ],
     "mapWard": 40,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -52366,6 +55204,7 @@
       }
     ],
     "mapWard": 5,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -52505,6 +55344,7 @@
       }
     ],
     "mapWard": 43,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -52638,6 +55478,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -52773,6 +55614,7 @@
       }
     ],
     "mapWard": 14,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -52829,6 +55671,7 @@
       }
     ],
     "mapWard": 11,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -52885,6 +55728,7 @@
       }
     ],
     "mapWard": 16,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -52941,6 +55785,7 @@
       }
     ],
     "mapWard": 43,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -52997,6 +55842,7 @@
       }
     ],
     "mapWard": 36,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -53053,6 +55899,7 @@
       }
     ],
     "mapWard": 36,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -53109,6 +55956,7 @@
       }
     ],
     "mapWard": 33,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -53165,6 +56013,7 @@
       }
     ],
     "mapWard": 41,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -53221,6 +56070,7 @@
       }
     ],
     "mapWard": 7,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -53277,6 +56127,7 @@
       }
     ],
     "mapWard": 16,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -53333,6 +56184,7 @@
       }
     ],
     "mapWard": 16,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -53389,6 +56241,7 @@
       }
     ],
     "mapWard": 31,
+    "contracts": [],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -53445,6 +56298,7 @@
       }
     ],
     "mapWard": 38,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
@@ -53497,6 +56351,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -53551,6 +56406,7 @@
       }
     ],
     "mapWard": 40,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -53686,6 +56542,7 @@
       }
     ],
     "mapWard": 25,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -53821,6 +56678,7 @@
       }
     ],
     "mapWard": 39,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -53913,6 +56771,7 @@
       }
     ],
     "mapWard": 39,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -53965,6 +56824,7 @@
       }
     ],
     "mapWard": 39,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -54054,6 +56914,7 @@
       }
     ],
     "mapWard": 39,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -54183,6 +57044,7 @@
       }
     ],
     "mapWard": 25,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -54272,6 +57134,7 @@
       }
     ],
     "mapWard": 25,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -54361,6 +57224,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -54435,6 +57299,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -54498,6 +57363,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -54601,6 +57467,7 @@
       }
     ],
     "mapWard": 19,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -54693,6 +57560,7 @@
       }
     ],
     "mapWard": 17,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -54785,6 +57653,7 @@
       }
     ],
     "mapWard": 25,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -54903,6 +57772,7 @@
       }
     ],
     "mapWard": 17,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -55027,6 +57897,7 @@
       }
     ],
     "mapWard": 37,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -55110,6 +57981,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -55215,6 +58087,7 @@
       }
     ],
     "mapWard": 20,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -55385,6 +58258,7 @@
       }
     ],
     "mapWard": 23,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -55477,6 +58351,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -55627,6 +58502,7 @@
       }
     ],
     "mapWard": 21,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -55725,6 +58601,7 @@
       }
     ],
     "mapWard": 21,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -55866,6 +58743,7 @@
       }
     ],
     "mapWard": 22,
+    "contracts": [],
     "clusters": [
       "City"
     ]
@@ -55945,6 +58823,7 @@
       }
     ],
     "mapWard": 43,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -56049,6 +58928,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -56145,6 +59025,7 @@
       }
     ],
     "mapWard": 17,
+    "contracts": [],
     "clusters": [
       "Seshego"
     ]
@@ -56274,6 +59155,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -56401,6 +59283,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -56491,6 +59374,7 @@
       }
     ],
     "mapWard": 1,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -56626,6 +59510,7 @@
       }
     ],
     "mapWard": 41,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -56755,6 +59640,7 @@
       }
     ],
     "mapWard": 42,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -56878,6 +59764,7 @@
       }
     ],
     "mapWard": 42,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -57013,6 +59900,7 @@
       }
     ],
     "mapWard": 42,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -57148,6 +60036,7 @@
       }
     ],
     "mapWard": 42,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -57271,6 +60160,7 @@
       }
     ],
     "mapWard": 42,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -57400,6 +60290,7 @@
       }
     ],
     "mapWard": 42,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -57456,6 +60347,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -57577,6 +60469,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -57715,6 +60608,7 @@
       }
     ],
     "mapWard": 44,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -57838,6 +60732,7 @@
       }
     ],
     "mapWard": 6,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -57961,6 +60856,7 @@
       }
     ],
     "mapWard": 4,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -58127,6 +61023,7 @@
       }
     ],
     "mapWard": 6,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -58250,6 +61147,7 @@
       }
     ],
     "mapWard": 4,
+    "contracts": [],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -58373,6 +61271,7 @@
       }
     ],
     "mapWard": 44,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -58496,6 +61395,7 @@
       }
     ],
     "mapWard": 44,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -58632,6 +61532,7 @@
       }
     ],
     "mapWard": 28,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -58723,6 +61624,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -58825,6 +61727,7 @@
       }
     ],
     "mapWard": 40,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -58929,6 +61832,7 @@
       }
     ],
     "mapWard": 40,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -59033,6 +61937,7 @@
       }
     ],
     "mapWard": 34,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -59141,6 +62046,7 @@
       }
     ],
     "mapWard": 28,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -59245,6 +62151,7 @@
       }
     ],
     "mapWard": 40,
+    "contracts": [],
     "clusters": [
       "Aganang"
     ]
@@ -59362,6 +62269,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -59458,6 +62366,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -59560,6 +62469,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -59603,6 +62513,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -59650,6 +62561,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -59693,6 +62605,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -59736,6 +62649,7 @@
       }
     ],
     "mapWard": null,
+    "contracts": [],
     "clusters": []
   },
   {
@@ -59783,6 +62697,7 @@
       }
     ],
     "mapWard": 34,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -59832,6 +62747,7 @@
       }
     ],
     "mapWard": 28,
+    "contracts": [],
     "clusters": [
       "Mankweng"
     ]
@@ -59881,6 +62797,7 @@
       }
     ],
     "mapWard": 15,
+    "contracts": [],
     "clusters": [
       "Moletjie"
     ]
