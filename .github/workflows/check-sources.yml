@@ -1,0 +1,52 @@
+name: Weekly source check
+
+# Every Monday 06:00 UTC (08:00 in South Africa), list documents the publishers in
+# tools/watch.json uploaded since the last check, and open an issue when there are any.
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit tools/sources_seen.json
+  issues: write     # open the "new documents" issue
+
+concurrency:
+  group: source-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check publisher sites
+        run: python3 -I tools/check_sources.py
+
+      - name: Open an issue for new documents
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s new_documents.md ]; then
+            gh label create new-documents --color 1D76DB --description "Found by the weekly source check" 2>/dev/null || true
+            gh issue create \
+              --title "New documents to check ($(date -u +%Y-%m-%d))" \
+              --label new-documents \
+              --body-file new_documents.md
+          else
+            echo "Nothing new."
+          fi
+
+      - name: Remember what was seen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add tools/sources_seen.json
+          git diff --cached --quiet || git commit -m "Source check: update seen documents"
+          git push

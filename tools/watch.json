@@ -1,0 +1,59 @@
+{
+  "_comment": "Sites that tools/check_sources.py checks for new documents. wordpress = the site's /wp-json/wp/v2/media list of uploads; page = links to .pdf/.docx/.xlsx on an HTML page. 'skip' drops uploads whose URL matches (tender opening registers, images and so on). 'intermediate' = the address of an intermediate certificate a site fails to send (Limpopo Treasury since its October 2026 renewal); checking stays on. Limpopo Treasury is not listed yet: no page found that links its documents directly (needs 'intermediate': http://crt.sectigo.com/SectigoPublicServerAuthenticationCAOVR36.crt).",
+  "relevant": "budget|idp|sdbip|performance|quarter|annual.?report|adjust|mid.?year|bids?.?awarded|awarded|tender.?bulletin|projects?|infrastructure|epre|estimates|speech|app|plan|mtref|a.?schedule|oversight|mpac",
+  "sources": [
+    {
+      "name": "Polokwane Municipality",
+      "type": "wordpress",
+      "url": "https://www.polokwane.gov.za",
+      "skip": "OPENING-AND-CLOSING-REGISTER|REGISTER-PM|\\.(jpe?g|png|gif|webp|mp4)$"
+    },
+    {
+      "name": "Capricorn District Municipality",
+      "type": "wordpress",
+      "url": "https://www.cdm.org.za",
+      "skip": "BID-OPENING|REGISTER|\\.(jpe?g|png|gif|webp|mp4)$"
+    },
+    {
+      "name": "Roads Agency Limpopo",
+      "type": "wordpress",
+      "url": "https://www.ral.co.za",
+      "skip": "\\.(jpe?g|png|gif|webp|mp4)$"
+    },
+    {
+      "name": "Limpopo DPWRI: awarded tenders",
+      "type": "page",
+      "url": "https://www.dpw.limpopo.gov.za/pages/awarded_tenders.php"
+    },
+    {
+      "name": "Limpopo DPWRI: latest documents",
+      "type": "page",
+      "url": "https://www.dpw.limpopo.gov.za/pages/latest_document.php"
+    },
+    {
+      "name": "Limpopo DPWRI: annual reports",
+      "type": "page",
+      "url": "https://www.dpw.limpopo.gov.za/pages/reports.php?tab=annual"
+    },
+    {
+      "name": "Limpopo DPWRI: plans",
+      "type": "page",
+      "url": "https://www.dpw.limpopo.gov.za/pages/reports.php?tab=plan"
+    },
+    {
+      "name": "Limpopo DPWRI: budget speeches",
+      "type": "page",
+      "url": "https://www.dpw.limpopo.gov.za/pages/speeches.php?tab=budget"
+    },
+    {
+      "name": "National Treasury: provincial budgets 2026",
+      "type": "page",
+      "url": "https://www.treasury.gov.za/documents/provincial%20budget/2026/default.aspx"
+    },
+    {
+      "name": "National Treasury: provincial budgets 2027",
+      "type": "page",
+      "url": "https://www.treasury.gov.za/documents/provincial%20budget/2027/default.aspx"
+    }
+  ]
+}
