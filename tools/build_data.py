@@ -10,6 +10,9 @@ data/history.csv       optional: what each budget or plan document said, over ti
 data/routes.geojson    optional: road lines, one feature per project (properties.project_id)
 data/wards.geojson     ward boundaries (Municipal Demarcation Board, 2020/21 wards)
 data/clusters.csv      optional: Polokwane's clusters and their wards (cluster,wards,source)
+data/contracts.csv     optional: who each project was awarded to, one row per award, with source and page
+data/councillors.csv   optional: ward councillor per ward, with source
+data/officials.csv     optional: public office holders accountable per implementer (and department), with source
 
 A project with no lat/lon and no route, in exactly one ward, gets a "ward" pin:
 a point inside that ward. Pins in the same ward are spread out so they don't stack.
@@ -29,6 +32,7 @@ DATA = ROOT / "data"
 STATUSES = {"complete", "in_progress", "funded", "deferred", "planned"}
 LEVELS = {"municipal", "district", "provincial", "national"}
 PINS = {"site", "village", "route"}  # "ward" is set by this script, not the CSV
+CONTRACT_ROLES = {"contractor", "consultant", "implementing agent"}
 
 
 def num(value, field, where):
@@ -256,6 +260,74 @@ def main():
         for p in projects.values():
             p["history"].sort(key=lambda h: (h["date"], h["fy"]))
 
+    # Who was it awarded to: one row per award, from bid lists and reports.
+    contracts_path = DATA / "contracts.csv"
+    for p in projects.values():
+        p["contracts"] = []
+    if contracts_path.exists():
+        with open(contracts_path, newline="", encoding="utf-8") as f:
+            for i, row in enumerate(csv.DictReader(f), start=2):
+                where = f"contracts.csv line {i}"
+                pid = (row.get("project_id") or "").strip()
+                if pid not in projects:
+                    sys.exit(f"{where}: unknown project_id {pid!r}")
+                role = (row.get("role") or "").strip()
+                if role not in CONTRACT_ROLES:
+                    sys.exit(f"{where}: role must be one of {sorted(CONTRACT_ROLES)}, got {role!r}")
+                conf = (row.get("confidence") or "").strip()
+                if conf not in ("exact", "likely"):
+                    sys.exit(f"{where}: confidence must be exact or likely, got {conf!r}")
+                firm = (row.get("firm") or "").strip()
+                if not firm or not (row.get("source_url") or "").strip():
+                    sys.exit(f"{where}: needs a firm and a source_url")
+                p = projects[pid]
+                p["contracts"].append({
+                    "role": role, "firm": firm,
+                    "tender": (row.get("tender_no") or "").strip(),
+                    "date": (row.get("award_date") or "").strip(),
+                    "value": num(row.get("contract_value"), "contract_value", where),
+                    "vat": (row.get("vat") or "").strip(),
+                    "period": (row.get("contract_period") or "").strip(),
+                    "source": (row.get("source_label") or "").strip(),
+                    "url": row["source_url"].strip(),
+                    "page": (row.get("page") or "").strip(),
+                    "likely": conf == "likely",
+                    "note": (row.get("match_note") or "").strip(),
+                })
+                # Firms found this way also feed the contractor filter.
+                key = "consultant" if role == "consultant" else "contractor"
+                if role != "implementing agent" and firm not in p[key]:
+                    p[key].append(firm)
+        for p in projects.values():
+            p["contracts"].sort(key=lambda c: c["date"], reverse=True)
+
+    # Who is accountable: ward councillors and office holders, by role.
+    people = {"councillors": {}, "officials": []}
+    cpath_people = DATA / "councillors.csv"
+    if cpath_people.exists():
+        with open(cpath_people, newline="", encoding="utf-8") as f:
+            for i, row in enumerate(csv.DictReader(f), start=2):
+                where = f"councillors.csv line {i}"
+                w = (row.get("ward") or "").strip()
+                if not w.isdigit() or not (row.get("councillor") or "").strip() or not (row.get("source_url") or "").strip():
+                    sys.exit(f"{where}: needs a ward number, a councillor and a source_url")
+                people["councillors"][w] = {k: (row.get(k) or "").strip() for k in
+                                            ("councillor", "party", "term", "source_label", "source_url", "checked")}
+    opath = DATA / "officials.csv"
+    if opath.exists():
+        implementers = {p["implementer"] for p in projects.values()}
+        with open(opath, newline="", encoding="utf-8") as f:
+            for i, row in enumerate(csv.DictReader(f), start=2):
+                where = f"officials.csv line {i}"
+                rec = {k: (row.get(k) or "").strip() for k in
+                       ("implementer", "department", "sectors", "role", "name", "since", "source_label", "source_url", "checked")}
+                if not rec["role"] or not rec["name"] or not rec["source_url"]:
+                    sys.exit(f"{where}: needs a role, a name and a source_url")
+                if rec["implementer"] not in implementers:
+                    print(f"warning: {where}: no project has implementer {rec['implementer']!r}")
+                rec["sectors"] = [x.strip() for x in rec["sectors"].split(";") if x.strip()]
+                people["officials"].append(rec)
+
     # Clusters: each project gets the clusters its wards (or its pin's ward) fall in.
     clusters = []
     cpath = DATA / "clusters.csv"
@@ -280,11 +352,12 @@ def main():
     # source links. These are most of the data and only the detail panel uses
     # them, so they go in data/details.js, which app.js loads after the map.
     # Both are scripts, so index.html also works when opened from file://.
-    DETAIL_KEYS = ("history", "sources")
+    DETAIL_KEYS = ("history", "sources", "contracts")
     slim = [{k: v for k, v in p.items() if k not in DETAIL_KEYS}
             | {"lastSeen": max((h["date"] for h in p["history"]), default="")} for p in projects.values()]
     details = {p["id"]: {k: p[k] for k in DETAIL_KEYS} for p in projects.values()}
-    details_js = "window.DETAILS = " + json.dumps(details, separators=(",", ":"), ensure_ascii=False) + ";\n"
+    details_js = ("window.DETAILS = " + json.dumps(details, separators=(",", ":"), ensure_ascii=False) + ";\n"
+                  "window.PEOPLE = " + json.dumps(people, separators=(",", ":"), ensure_ascii=False) + ";\n")
     (DATA / "details.js").write_text(details_js, encoding="utf-8")
     details_url = "data/details.js?v=" + hashlib.sha1(details_js.encode("utf-8")).hexdigest()[:8]
     compact = json.dumps(slim, separators=(",", ":"), ensure_ascii=False)

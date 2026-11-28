@@ -1,6 +1,8 @@
-# Polokwane projects map
+# Limpopo projects map
 
-An interactive map of government projects across all 45 wards of Polokwane Municipality, Limpopo. It shows each project's status, its budget per year (original vs adjusted), whether money was added or cut, and who built it. The Sebayeng/Dikgale cluster (wards 24 and 29 to 33) has the most detail: every project there was traced through budgets, IDPs and performance reports.
+An interactive map of government projects in Limpopo, South Africa. It starts with all 45 wards of Polokwane Municipality; other municipalities follow. It shows each project's status, its budget per year (original vs adjusted), whether money was added or cut, and who built it. The Sebayeng/Dikgale cluster (wards 24 and 29 to 33) has the most detail: every project there was traced through budgets, IDPs and performance reports.
+
+For how the map works, where the data comes from and when it is updated, see [docs/how-it-works.md](docs/how-it-works.md).
 
 The map is a static site: HTML, CSS and JavaScript on the [Google Maps JavaScript API](https://developers.google.com/maps/documentation/javascript). It has no backend and no build step. You can switch between road, satellite (hybrid) and terrain views on the map.
 

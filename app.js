@@ -1,4 +1,4 @@
-// Polokwane projects map & ledger — Buttery Smooth Modern Explorer.
+// Limpopo projects map & ledger — Buttery Smooth Modern Explorer.
 // Reads data/projects.json (built from the CSVs by tools/build_data.py).
 
 const STATUS = {
@@ -381,17 +381,17 @@ function renderTally() {
   const isCutActive = state.money === "cut";
 
   $("tally").innerHTML = state.projects.length
-    ? `<div class="stat" id="statAll" role="button" tabindex="0" title="Click to view all projects">
-         <b>${state.projects.length}</b><span>projects tracked across ${levels} levels of government</span>
+    ? `<div class="stat" id="statAll" role="button" tabindex="0" title="Projects tracked across ${levels} levels of government. Click to clear filters">
+         <b>${state.projects.length}</b><span>projects, ${levels} levels of government</span>
        </div>
-       <div class="stat" id="statBudget" role="button" tabindex="0" title="Click to sort by largest budget">
-         <b>${fmt(total)}</b><span>${esc(caption)}</span>
+       <div class="stat" id="statBudget" role="button" tabindex="0" title="${esc(caption)}. Click to sort by largest budget">
+         <b>${fmt(total)}</b><span>${FY} budget, all projects</span>
        </div>
-       <div class="stat more${isMoreActive ? " active" : ""}" id="statMore" role="button" tabindex="0" title="Click to filter projects with budget increases">
-         <b>▲ ${more}</b><span>got more money in the ${CHANGE_FY} mid-year budget</span>
+       <div class="stat more${isMoreActive ? " active" : ""}" id="statMore" role="button" tabindex="0" title="Got more money in the ${CHANGE_FY} mid-year budget. Click to filter">
+         <b>▲ ${more}</b><span>got more money mid-${CHANGE_FY}</span>
        </div>
-       <div class="stat cut${isCutActive ? " active" : ""}" id="statCut" role="button" tabindex="0" title="Click to filter projects with budget cuts">
-         <b>▼ ${cut}</b><span>were cut in ${CHANGE_FY}, some to nothing</span>
+       <div class="stat cut${isCutActive ? " active" : ""}" id="statCut" role="button" tabindex="0" title="Cut in the ${CHANGE_FY} mid-year budget, some to nothing. Click to filter">
+         <b>▼ ${cut}</b><span>were cut mid-${CHANGE_FY}</span>
        </div>`
     : "";
 
@@ -428,7 +428,7 @@ function renderFilters() {
   $("sector").innerHTML = '<option value="all">All sectors</option>' +
     sectors.map((s) => `<option value="${esc(s)}" ${s === state.sector ? "selected" : ""}>${esc(s)}</option>`).join("");
   const count = (k) => state.projects.filter((p) => p.level === k).length;
-  $("level").innerHTML = '<option value="all">All government levels</option>' +
+  $("level").innerHTML = '<option value="all">All levels</option>' +
     Object.entries(LEVELS).filter(([k]) => count(k))
       .map(([k, l]) => `<option value="${k}" ${k === state.level ? "selected" : ""}>${l} (${count(k)})</option>`).join("");
   const wcount = (w) => state.projects.filter((p) => projectWards(p).has(w)).length;
@@ -659,6 +659,65 @@ function historyChart(byFy, fys) {
 const noteText = (p, st) => p.statusNote.replace(new RegExp("^" + st.label + "\\s*:\\s*", "i"), "");
 const firmLink = (n) => `<button type="button" class="linkbtn firm" data-firm="${esc(n)}">${esc(n)}</button>`;
 
+// ---------- who's responsible: awards, office holders, ward councillors ----------
+function fmtDate(d) {
+  const [y, m, day] = String(d || "").split("-");
+  if (!y) return "";
+  return [day ? +day : "", m ? MONTHS[+m - 1] : "", y].filter(Boolean).join(" ");
+}
+const srcLink = (label, url, page) => url
+  ? `<a class="resp-src" href="${esc(url)}" target="_blank" rel="noopener">${esc(label || "Source")}${page ? ", p." + esc(page) : ""} ↗</a>` : "";
+
+function responsible(p) {
+  if (!hasDetails()) return '<p class="hint">Loading who is responsible…</p>';
+  const people = window.PEOPLE || { councillors: {}, officials: [] };
+  const awards = p.contracts || [];
+  const listed = new Set(awards.map((c) => c.firm));
+  const extra = [...(p.contractor || []).map((n) => ["Contractor", n]), ...(p.consultant || []).map((n) => ["Consultant", n])]
+    .filter(([, n]) => !listed.has(n));
+
+  const awardItems = awards.map((c) => {
+    const value = c.value != null ? fmt(c.value) + (c.vat === "incl" ? " incl. VAT" : c.vat === "excl" ? " excl. VAT" : "") : "";
+    const span = /^(\d{4}-\d{2}(?:-\d{2})?) to (\d{4}-\d{2}(?:-\d{2})?)$/.exec(c.period || "");
+    const period = span ? `contract ${fmtDate(span[1])} to ${fmtDate(span[2])}` : esc(c.period);
+    const meta = [value, c.date ? "awarded " + fmtDate(c.date) : "", c.tender ? "ref " + esc(c.tender) : "", period].filter(Boolean).join(" · ");
+    return `<li><div class="resp-line"><span class="resp-role">${esc(c.role[0].toUpperCase() + c.role.slice(1))}</span>${firmLink(c.firm)}${c.likely ? '<span class="tag" title="The award description is close to this project but not identical. Check the source.">probable match</span>' : ""}</div>
+      ${meta ? `<div class="resp-meta">${meta}</div>` : ""}
+      ${c.note ? `<div class="resp-meta">${esc(c.note)}</div>` : ""}
+      ${srcLink(c.source, c.url, c.page)}</li>`;
+  }).concat(extra.map(([role, n]) => `<li><div class="resp-line"><span class="resp-role">${role}</span>${firmLink(n)}</div></li>`));
+  const awardHtml = awardItems.length
+    ? `<ul class="resp-list">${awardItems.join("")}</ul>${p.contractNote ? `<p class="resp-meta">${esc(p.contractNote)}</p>` : ""}`
+    : `<p class="resp-none">No award found in the documents we checked.${p.contractNote ? " " + esc(p.contractNote) : ""}</p>`;
+
+  // Who answers for delivery: the political head, the accounting officer and the
+  // department head. Speaker and whips run council, not projects.
+  const officials = people.officials.filter((o) => o.implementer === p.implementer && !/speaker|whip/i.test(o.role) &&
+    (o.sectors.length ? o.sectors.includes(p.sector) : !/director/i.test(o.role)));
+  const offHtml = officials.length
+    ? `<ul class="resp-list">${officials.map((o) => `<li><div class="resp-line"><span class="resp-role">${esc(o.role)}</span><span class="resp-name">${esc(o.name)}</span></div>
+        <div class="resp-meta">${[esc(o.department), o.since ? "since " + (/^\d{4}-\d{2}/.test(o.since) ? fmtDate(o.since) : esc(o.since)) : ""].filter(Boolean).join(" · ")}</div>
+        ${srcLink(o.source_label, o.source_url)}</li>`).join("")}</ul>`
+    : "";
+
+  const wards = [...new Set([...parseWards(p.ward), ...(p.mapWard ? [p.mapWard] : [])])].sort((a, b) => a - b);
+  const cllr = wards.map((w) => [w, people.councillors[String(w)]]).filter(([, c]) => c);
+  const shown = cllr.slice(0, 6);
+  const cllrHtml = shown.length
+    ? `<ul class="resp-list">${shown.map(([w, c]) => `<li><div class="resp-line"><span class="resp-role">Ward ${w}</span><span class="resp-name">${esc(c.councillor)}</span>${c.party ? `<span class="resp-party">${esc(c.party)}</span>` : ""}</div>
+        ${srcLink(c.source_label, c.source_url)}</li>`).join("")}</ul>${cllr.length > shown.length ? `<p class="resp-meta">and ${cllr.length - shown.length} more wards</p>` : ""}`
+    : "";
+  const checked = [...officials.map((o) => o.checked), ...shown.map(([, c]) => c.checked)].filter(Boolean).sort().at(-1);
+
+  return `<section class="resp">
+    <h3>Who's responsible</h3>
+    <div class="resp-block"><h4>Awarded to</h4>${awardHtml}</div>
+    <div class="resp-block"><h4>Implemented by</h4><p class="resp-impl">${esc(p.implementer || "Not stated")}</p>${offHtml}</div>
+    ${cllrHtml ? `<div class="resp-block"><h4>Ward councillor${shown.length > 1 ? "s" : ""}</h4>${cllrHtml}</div>` : ""}
+    <p class="resp-foot">Companies as named in the award documents. People are public office holders, named in their official role${checked ? `, checked ${fmtDate(checked)}` : ""}. Something wrong? <a href="https://github.com/DougMerciless/dikgale-map/issues" target="_blank" rel="noopener">Report it</a>.</p>
+  </section>`;
+}
+
 // Budget history and source links are in data/details.js, loaded after the map
 // so the first view comes up sooner. projects.json already has them.
 let detailsPromise = null;
@@ -729,11 +788,8 @@ function renderDetail() {
       ${deltaText(m) ? `<div class="delta ${m.kind}"><b>${deltaText(m)}</b><span>change at mid-year adjustment</span></div>` : ""}</div>` : ""}
     ${p.dataIssue ? `<p class="issue"><b>Figures disputed:</b> ${esc(p.dataIssue)}</p>` : ""}
     ${pct(p.progress) != null ? `<div class="prog"><div class="bar"><i style="width:${pct(p.progress)}%;background:var(${pct(p.progress) >= 100 ? "--ok" : "--prog"})"></i></div><span>${esc(p.progress)} complete${p.due ? ", due " + esc(p.due) : ""}</span></div>` : ""}
+    ${responsible(p)}
     <dl class="kv">
-      ${p.implementer ? `<dt>Implementer</dt><dd>${esc(p.implementer)}</dd>` : ""}
-      <dt>Contractor</dt><dd>${(p.contractor || []).length ? p.contractor.map(firmLink).join(", ") : '<span class="hint">Not named in the documents we found</span>'}</dd>
-      ${(p.consultant || []).length ? `<dt>Consultant</dt><dd>${p.consultant.map(firmLink).join(", ")}</dd>` : ""}
-      ${p.contractNote ? `<dt>Contract</dt><dd class="hint">${esc(p.contractNote)}</dd>` : ""}
       ${p.level ? `<dt>Government</dt><dd>${LEVELS[p.level]}</dd>` : ""}
       ${p.sector ? `<dt>Sector</dt><dd>${esc(p.sector)}</dd>` : ""}
       ${p.village ? `<dt>Area</dt><dd>${esc(p.village)}${p.ward ? ", ward " + esc(p.ward) : ""}</dd>` : ""}
@@ -894,7 +950,7 @@ function setView(viewName) {
 
   if (!isExplorer) {
     renderAreas();
-    $("areas")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    window.scrollTo({ top: 0 });
   } else {
     setTimeout(() => {
       window.dispatchEvent(new Event("resize"));
@@ -943,6 +999,8 @@ function initNavigation() {
       legBtn.setAttribute("aria-expanded", String(!hidden));
     };
   }
+  // Phones: start with the legend folded so the map gets the space.
+  if (legBtn && legBody && window.matchMedia("(max-width: 768px)").matches) legBtn.click();
 
   // Clear search button
   if ($("clearSearch")) {
@@ -1000,7 +1058,9 @@ function initNavigation() {
 
 function initMode() {
   const updateModeIcon = (mode) => {
-    if ($("modeIcon")) $("modeIcon").textContent = mode === "dark" ? "☀️" : "🌙";
+    const sun = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+    const moon = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
+    if ($("modeIcon")) $("modeIcon").innerHTML = mode === "dark" ? sun : moon;
   };
 
   const urlMode = new URLSearchParams(location.search).get("mode");
@@ -1216,7 +1276,7 @@ async function initLeaflet(cfg) {
   sheet.href = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css";
   document.head.append(sheet);
   await loadScript("https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js");
-  const map = L.map("map").setView([-23.77, 29.74], 12);
+  const map = L.map("map", { zoomSnap: 0.25, zoomDelta: 0.5 }).setView([-23.77, 29.74], 12);
   mapLock(map);
   const street = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19, className: "tiles-street", attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
@@ -1228,7 +1288,7 @@ async function initLeaflet(cfg) {
     L.tileLayer(places, { maxZoom: 19 }),
   ]);
   (cfg.mapType === "roadmap" ? street : satellite).addTo(map);
-  L.control.layers({ Satellite: satellite, Street: street }, null, { collapsed: false }).addTo(map);
+  L.control.layers({ Map: street, Satellite: satellite }, null, { collapsed: false, position: "topright" }).addTo(map);
   return {
     addMarker(pos, el, title, onClick) {
       const mk = L.marker([pos.lat, pos.lng], {
@@ -1246,7 +1306,7 @@ async function initLeaflet(cfg) {
         if (sel) { casing.bringToFront(); top.bringToFront(); }
       };
     },
-    fit(pts) { map.fitBounds(pts.map((pt) => [pt.lat, pt.lng]), { padding: [40, 40], maxZoom: 14 }); },
+    fit(pts) { map.fitBounds(pts.map((pt) => [pt.lat, pt.lng]), { padding: [24, 24], maxZoom: 14 }); },
     panTo(pos) { map.panTo([pos.lat, pos.lng]); },
     getZoom() { return map.getZoom(); },
     onView(cb) { map.on("zoomend moveend", cb); },
@@ -1287,9 +1347,8 @@ async function initBackend() {
   if (cfg.apiKey) {
     mapApi = await initGoogle(cfg);
   } else {
-    mapApi = await initLeaflet({ mapType: "hybrid", ...cfg });
-    $("mapnote").textContent = "Free map (Esri imagery and OpenStreetMap). Add a Google Maps API key in config.js to switch to Google Maps.";
-    $("mapnote").classList.remove("hidden");
+    mapApi = await initLeaflet({ mapType: "roadmap", ...cfg });
+    console.info("Free map (Esri imagery and OpenStreetMap). Add a Google Maps API key in config.js to switch to Google Maps.");
   }
 }
 
