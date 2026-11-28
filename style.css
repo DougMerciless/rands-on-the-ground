@@ -632,3 +632,93 @@ h1 { font-family: var(--head); font-weight: 800; font-size: clamp(22px, 2.4vw, 3
     transform: translateY(0);
   }
 }
+
+/* ---------- landing page ---------- */
+a.strip-brand { color: inherit; text-decoration: none; }
+.land-maplink {
+  display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border-radius: var(--radius-full);
+  background: var(--fund); color: #fff; font: 600 13px var(--serif); text-decoration: none; box-shadow: var(--shadow-xs);
+}
+.land-maplink:hover { background: color-mix(in srgb, var(--fund) 85%, black); }
+.land { max-width: 760px; margin: 0 auto; padding: 0 20px 24px; }
+.land-hero { padding: 56px 0 28px; text-align: center; }
+.land-hero .kicker { margin-bottom: 10px; }
+.land-hero h1 { font-size: clamp(32px, 6vw, 52px); margin: 0 auto 14px; max-width: 16ch; }
+.land-dek { font-size: 17px; line-height: 1.55; color: var(--muted); max-width: 54ch; margin: 0 auto 26px; }
+.land-search {
+  position: relative; display: flex; align-items: center; gap: 8px; max-width: 620px; margin: 0 auto;
+  padding: 6px 6px 6px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-full);
+  box-shadow: var(--shadow-md);
+}
+.land-search:focus-within { border-color: var(--fund); box-shadow: 0 0 0 4px color-mix(in srgb, var(--fund) 16%, transparent), var(--shadow-md); }
+.land-search > .i { color: var(--muted); width: 18px; height: 18px; }
+.land-search input { flex: 1; min-width: 0; border: 0; background: transparent; outline: none; font: 400 17px var(--serif); padding: 10px 0; }
+.land-search button { border: 0; border-radius: var(--radius-full); background: var(--fund); color: #fff; font: 600 15px var(--serif); padding: 11px 22px; cursor: pointer; }
+.land-search button:hover { background: color-mix(in srgb, var(--fund) 85%, black); }
+.land-suggest {
+  position: absolute; z-index: 20; top: calc(100% + 8px); left: 0; right: 0; margin: 0; padding: 6px; list-style: none; text-align: left;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);
+}
+.land-suggest a { display: grid; grid-template-columns: 64px 1fr; gap: 0 10px; padding: 8px 10px; border-radius: var(--radius-md); color: var(--ink); text-decoration: none; }
+.land-suggest li[aria-selected="true"] a, .land-suggest a:hover { background: var(--grid); }
+.land-kind { grid-row: span 2; align-self: center; font: 700 10.5px var(--serif); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.land-lbl { font: 600 15px var(--serif); }
+.land-meta { font: 12.5px var(--serif); color: var(--muted); }
+.land-try { margin: 16px 0 0; font: 14px var(--serif); color: var(--muted); }
+.land-try a { margin: 0 6px; color: var(--fund); font-weight: 600; text-decoration: none; }
+.land-try a:hover { text-decoration: underline; }
+
+.land-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 8px 0 32px; }
+.land-stat {
+  display: block; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--panel);
+  color: var(--ink); text-decoration: none; box-shadow: var(--shadow-xs); transition: transform .2s var(--ease), box-shadow .2s var(--ease);
+}
+.land-stat:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.land-stat b { display: block; font: 800 26px var(--head); letter-spacing: -.02em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.land-stat span { display: block; margin-top: 4px; font: 500 12.5px/1.35 var(--serif); color: var(--muted); }
+.land-stat.more b { color: var(--more); }
+.land-stat.cut b { color: var(--muted); }
+
+.land-sect { padding: 24px 0; border-top: 1px solid var(--line); }
+.land-sect h2 { margin: 0 0 14px; font: 800 20px var(--head); letter-spacing: -.01em; }
+.land-muni {
+  display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 16px; padding: 16px 18px;
+  border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--panel); color: var(--ink); text-decoration: none;
+  box-shadow: var(--shadow-xs); transition: border-color .15s, box-shadow .2s var(--ease);
+}
+.land-muni:hover { border-color: var(--fund); box-shadow: var(--shadow-md); }
+.land-muni b { display: block; font: 700 17px var(--serif); }
+.land-muni small { display: block; font: 12.5px var(--serif); color: var(--muted); margin-top: 2px; }
+.land-muni-fig { text-align: right; }
+.land-go { font: 700 20px var(--head); color: var(--fund); }
+.land-coming { margin-top: 10px; padding: 10px 4px; font: 14px var(--serif); color: var(--muted); }
+.land-coming summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+.land-coming p { margin: 8px 0 0; line-height: 1.6; }
+.land-coming p b { color: var(--ink); margin-right: 6px; }
+
+.land-how ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.land-how li { display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: start; font: 14.5px/1.5 var(--serif); color: var(--muted); }
+.land-how b { color: var(--ink); }
+.land-dots { display: flex; gap: 3px; padding-top: 6px; }
+.land-dots i { width: 11px; height: 11px; border-radius: 50%; border: 1.5px solid var(--panel); box-shadow: 0 0 0 1px var(--line); }
+.land-ring { width: 18px; height: 18px; margin-top: 2px; border-radius: 50%; border: 2.5px solid var(--more); }
+.land-doc { color: var(--fund); padding-top: 2px; }
+.land-doc .i { width: 20px; height: 20px; }
+.land-foot p { margin: 0; font: 14px/1.6 var(--serif); color: var(--muted); }
+.land-foot a, .foot a { color: var(--fund); }
+
+@media (max-width: 640px) {
+  .land-hero { padding: 32px 0 20px; }
+  .land-dek { font-size: 15.5px; }
+  .land-search { padding-left: 12px; }
+  .land-search input { font-size: 16px; }
+  .land-search button { padding: 10px 14px; }
+  .land-stats { grid-template-columns: 1fr 1fr; }
+  .land-muni { grid-template-columns: 1fr auto; }
+  .land-go { display: none; }
+  .land-maplink { padding: 6px 11px; font-size: 12.5px; }
+}
+.landing-page .strip { flex-wrap: nowrap; }
+@media (max-width: 640px) { .land-long { display: none; } .land-maplink { text-transform: capitalize; } }
+/* The landing page has no bottom tab bar on phones. */
+@media (max-width: 768px) { body.landing-page { padding-bottom: 0; } }

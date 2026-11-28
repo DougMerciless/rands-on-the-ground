@@ -135,15 +135,16 @@ def place_ward_pins(projects, wards):
 
 
 def stamp_versions():
-    """Add ?v=<hash> to the files index.html loads, so browsers fetch a new copy
+    """Add ?v=<hash> to the files the pages load, so browsers fetch a new copy
     after each change instead of mixing a cached app.js with new data."""
-    index = ROOT / "index.html"
-    html = index.read_text(encoding="utf-8")
-    files = ["style.css", "app.js", "data/projects.js", "data/wards.js"]
+    files = ["style.css", "shared.js", "app.js", "landing.js", "data/projects.js", "data/wards.js"]
     digest = hashlib.sha1(b"".join((ROOT / f).read_bytes() for f in files)).hexdigest()[:8]
-    for f in ["style.css", "app.js", "data/projects.js", "data/wards.js"]:
-        html = re.sub(r'(["\'])' + re.escape(f) + r'(\?v=[0-9a-f]*)?(["\'])', rf"\g<1>{f}?v={digest}\g<3>", html)
-    index.write_text(html, encoding="utf-8")
+    for page in ("index.html", "map.html"):
+        path = ROOT / page
+        html = path.read_text(encoding="utf-8")
+        for f in files:
+            html = re.sub(r'(["\'])' + re.escape(f) + r'(\?v=[0-9a-f]*)?(["\'])', rf"\g<1>{f}?v={digest}\g<3>", html)
+        path.write_text(html, encoding="utf-8")
 
 
 def main():
