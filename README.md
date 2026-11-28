@@ -1,4 +1,4 @@
-# Limpopo projects map
+# Rands on the Ground
 
 An interactive map of government projects in Limpopo, South Africa. It starts with all 45 wards of Polokwane Municipality; other municipalities follow. It shows each project's status, its budget per year (original vs adjusted), whether money was added or cut, and who built it. The Sebayeng/Dikgale cluster (wards 24 and 29 to 33) has the most detail: every project there was traced through budgets, IDPs and performance reports.
 
