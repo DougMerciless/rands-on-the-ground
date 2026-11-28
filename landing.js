@@ -106,7 +106,8 @@ function initSearch() {
   input.addEventListener("input", () => {
     const q = input.value.trim().toLowerCase();
     active = -1;
-    if (!q) { hits = []; return show(); }
+    // A question gets an answer on Search/Enter, not place suggestions.
+    if (!q || Answers.isQuestion(q)) { hits = []; return show(); }
     const ward = q.match(/^(?:ward\s*)?(\d{1,2})$/);
     const terms = q.split(/\s+/);
     const rank = { Ward: 0, Area: 1, Place: 2, Project: 3 };
@@ -125,11 +126,47 @@ function initSearch() {
   $("landSearch").addEventListener("submit", (e) => {
     e.preventDefault();
     const q = input.value.trim();
+    if (q && Answers.isQuestion(q) && active < 0) return ask(q);
     if (active >= 0 && hits[active]) location.href = hits[active].href;
     else if (hits.length === 1) location.href = hits[0].href;
     else location.href = q ? mapLink({ q }) : mapLink();
   });
   document.addEventListener("click", (e) => { if (!$("landSearch").contains(e.target)) { hits = []; show(); } });
+}
+
+// ---------- smart answers ----------
+// Spending, delays, awards and people are in data/details.js: load it on the first question.
+let details = null;
+function loadDetails() {
+  details ||= new Promise((resolve, reject) => {
+    const s = document.createElement("script");
+    s.src = window.DETAILS_URL || "data/details.js";
+    s.onload = () => { for (const p of projects) Object.assign(p, window.DETAILS?.[p.id] || {}); resolve(); };
+    s.onerror = () => { details = null; reject(new Error("could not load data/details.js")); };
+    document.head.appendChild(s);
+  });
+  return details;
+}
+async function ask(q) {
+  const box = $("landAnswer");
+  box.classList.remove("hidden");
+  box.innerHTML = '<p class="hint">Looking through the documents…</p>';
+  try {
+    await loadDetails();
+    const a = Answers.answer(q, projects);
+    box.innerHTML = `<p class="ans-q">${esc(q)}</p>${a.html}`;
+  } catch (err) {
+    box.innerHTML = `<p class="ans-lead">Sorry, the data did not load (${esc(err.message)}). Try again in a moment.</p>`;
+  }
+  try { history.replaceState(null, "", "?ask=" + encodeURIComponent(q)); } catch (e) { /* file:// */ }
+}
+function initAsk() {
+  for (const a of document.querySelectorAll("[data-ask]")) {
+    a.onclick = (e) => { e.preventDefault(); $("landQ").value = a.dataset.ask; ask(a.dataset.ask); };
+  }
+  // A shared answer link: ?ask=...
+  const q = new URLSearchParams(location.search).get("ask");
+  if (q) { $("landQ").value = q; ask(q); }
 }
 
 // ---------- dark / light ----------
@@ -152,4 +189,5 @@ renderStats();
 renderMunis();
 renderUpdated();
 initSearch();
+initAsk();
 initMode();

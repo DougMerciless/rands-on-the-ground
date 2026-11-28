@@ -731,3 +731,20 @@ a.strip-brand { color: inherit; text-decoration: none; }
 @media (max-width: 640px) { .land-long { display: none; } .land-maplink { text-transform: capitalize; } }
 /* The landing page has no bottom tab bar on phones. */
 @media (max-width: 768px) { body.landing-page { padding-bottom: 0; } }
+
+/* Smart answers on the landing page */
+.land-answer {
+  max-width: 620px; margin: 18px auto 0; padding: 18px 20px; text-align: left;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-md);
+  font: 15px/1.55 var(--serif);
+}
+.ans-q { margin: 0 0 8px; font: 700 12px var(--serif); letter-spacing: .04em; text-transform: uppercase; color: var(--fund); }
+.ans-lead { margin: 0 0 10px; font: 600 16.5px/1.45 var(--serif); }
+.ans-body { margin: 0 0 12px; padding-left: 18px; display: grid; gap: 8px; }
+.ans-body a, .ans-src a { color: var(--fund); }
+.ans-actions { margin: 0 0 10px; }
+.ans-map { font-weight: 700; color: var(--fund); text-decoration: none; }
+.ans-map:hover { text-decoration: underline; }
+.ans-src { margin: 0 0 6px; font-size: 12.5px; color: var(--muted); }
+.ans-note { margin: 0; font-size: 12px; color: var(--muted); }
+.land-try a[data-ask] { display: inline-block; margin: 3px 6px; }

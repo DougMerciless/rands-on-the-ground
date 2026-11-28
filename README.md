@@ -41,6 +41,7 @@ index.html              landing page: search, headline figures, municipalities (
 map.html                the map and project list
 shared.js               labels, budget years and money rules used by both pages
 landing.js              landing page search and figures
+answers.js              smart answers to questions ("Is money well spent in Ga-Dikgale?"), written from the data by rules, no AI or server
 config.example.js       template for config.js (API key, map ID, map type)
 style.css               styles (light and dark mode)
 app.js                  map, filters, list and detail panel
