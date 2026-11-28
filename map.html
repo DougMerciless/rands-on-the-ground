@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limpopo Projects Ledger</title>
+<meta name="description" content="Government projects in Limpopo, starting with all 45 wards of Polokwane: what was budgeted, what was added or cut, how far it got and who built it.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Limpopo Projects Ledger">
+<meta property="og:title" content="Where the money went in Limpopo">
+<meta property="og:description" content="Government projects in Limpopo, starting with all 45 wards of Polokwane: what was budgeted, what was added or cut, how far it got and who built it.">
+<meta property="og:url" content="https://dougmerciless.github.io/dikgale-map/map.html">
+<meta property="og:image" content="https://dougmerciless.github.io/dikgale-map/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Map of project pins in Polokwane's 45 wards, next to the title Where the money went in Limpopo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2563EB">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M16 6a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="baseFont" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Inter+Tight:wght@500..800&display=swap">
+<link rel="stylesheet" href="style.css?v=e264cb50">
+<script>
+  // Dark or light mode before first paint: ?mode=dark|light, else the saved choice.
+  (function () {
+    var mode = new URLSearchParams(location.search).get("mode") || localStorage.getItem("dikgale_mode") || "";
+    if (mode === "dark" || mode === "light") document.documentElement.setAttribute("data-theme-mode", mode);
+  })();
+</script>
+</head>
+<body>
+<!-- Sticky Top Navigation Bar -->
+<header class="strip">
+  <a class="strip-brand" href="./" title="Back to the start page">
+    <span class="strip-logo" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg></span>
+    <span class="strip-title">Limpopo Projects Ledger</span>
+    <span class="strip-sub">Government projects in Limpopo Province</span>
+  </a>
+  <div class="strip-controls">
+    <div class="nav-tabs" role="tablist" aria-label="Views">
+      <button type="button" id="tabExplorer" class="nav-tab active" role="tab" aria-selected="true" aria-controls="viewExplorer">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zm0 0v14m6-12v14"/></svg> Map &amp; projects
+      </button>
+      <button type="button" id="tabAnalytics" class="nav-tab" role="tab" aria-selected="false" aria-controls="areas">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg> Money by cluster
+      </button>
+    </div>
+    <div class="strip-actions">
+      <button type="button" id="modeToggle" class="mode-btn" title="Toggle dark / light mode" aria-label="Toggle dark mode">
+        <span id="modeIcon" class="mode-icon"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Header / Hero section with compact toggle option -->
+<section class="mast" id="masthead">
+  <div class="mast-content">
+    <p class="kicker">Now covering Polokwane, all 45 wards · More municipalities coming</p>
+    <h1>Where the money went in Limpopo</h1>
+    <p class="dek">Municipal roads, water and halls; provincial schools, clinics and roads; national power and bulk water. Where each project is, how far it got, and whether its money grew or was cut.</p>
+  </div>
+  <div class="tally" id="tally"></div>
+</section>
+
+<!-- Cluster Analytics Section -->
+<section class="areas hidden" id="areas" aria-label="Money by cluster"></section>
+
+<!-- Main Explorer View -->
+<main id="viewExplorer">
+  <section class="mapwrap" aria-label="Project map">
+    <div class="map-toolbar">
+      <div class="map-toolbar-left">
+        <button type="button" id="fitAllBtn" class="map-ctrl-btn" title="Fit map to visible projects">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg> Show all
+        </button>
+        <button type="button" id="shade" class="map-ctrl-btn" aria-pressed="false" title="Shade wards by 2026/27 budget">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z"/></svg> Shade wards by budget
+        </button>
+      </div>
+      <div id="mapFilterPill" class="map-filter-pill hidden"></div>
+    </div>
+    <div id="map"></div>
+    <p id="mapnote" class="mapnote hidden"></p>
+    <div class="legend-wrap">
+      <button type="button" id="toggleLegend" class="legend-toggle" aria-expanded="true">
+        <span>Legend</span> <span class="legend-chevron">▾</span>
+      </button>
+      <div id="legendBody" class="legend">
+        <span><i class="sw" style="background:var(--ok)"></i>Complete</span>
+        <span><i class="sw" style="background:var(--prog)"></i>In progress</span>
+        <span><i class="sw" style="background:var(--fund)"></i>Funded</span>
+        <span><i class="sw" style="background:var(--cut)"></i>Deferred or cut</span>
+        <span><i class="swr"></i>More money added</span>
+        <span><i class="swc"></i>Budget reduced</span>
+        <span><i class="swroad"></i>Road project line</span>
+        <span><i class="swapprox"></i>Approx. village pin</span>
+        <span><i class="swinward"></i>Somewhere in the ward</span>
+        <span><i class="swward"></i>Ward boundary</span>
+      </div>
+    </div>
+    <div id="shadeLegend" class="legend shadeleg hidden"></div>
+  </section>
+
+  <section class="side" id="sidePanel">
+    <div class="side-header">
+      <h3 class="sect">The projects</h3>
+      <span id="headerProjectCount" class="count-badge"></span>
+    </div>
+
+    <!-- Enhanced search input with keyboard shortcut & clear button -->
+    <div class="search-box">
+      <svg class="i search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input type="search" id="q" class="search" placeholder="Search project, village, ward or contractor" aria-label="Search projects" autocomplete="off">
+      <button type="button" id="clearSearch" class="search-clear hidden" aria-label="Clear search" title="Clear search">✕</button>
+      <span class="search-kbd" title="Press / to search">/</span>
+    </div>
+
+    <!-- Status filter chips with count badges -->
+    <div class="filters" id="statusChips" aria-label="Filter by status"></div>
+
+    <!-- Dropdown filters -->
+    <div class="row filter-grid">
+      <div class="select-wrapper">
+        <select id="sector" aria-label="Filter by sector"></select>
+      </div>
+      <div class="select-wrapper hidden" id="clusterWrapper">
+        <select id="cluster" aria-label="Filter by cluster"></select>
+      </div>
+      <div class="select-wrapper">
+        <select id="ward" aria-label="Filter by ward"></select>
+      </div>
+      <div class="select-wrapper">
+        <select id="level" aria-label="Filter by level of government"></select>
+      </div>
+      <div class="select-wrapper">
+        <select id="money" aria-label="Filter by budget change">
+          <option value="all">Any budget change</option>
+          <option value="more">More money added</option>
+          <option value="new">Added mid-year</option>
+          <option value="cut">Budget reduced</option>
+          <option value="same">Unchanged</option>
+        </select>
+      </div>
+      <div class="select-wrapper hidden" id="contractorWrapper">
+        <select id="contractor" aria-label="Filter by contractor"></select>
+      </div>
+    </div>
+
+    <!-- Active filter tags row -->
+    <div id="activeFilters" class="active-filters hidden"></div>
+
+    <!-- Toolbar -->
+    <div class="toolbar">
+      <span id="count" class="count" aria-live="polite"></span>
+      <div class="toolbar-right">
+        <select id="sort" class="sort-select" aria-label="Sort the list"></select>
+        <button type="button" id="clear" class="linkbtn hidden">Clear filters</button>
+        <button type="button" id="csv" class="chip dl-chip">Download CSV</button>
+      </div>
+    </div>
+
+    <div id="notice" class="notice hidden"></div>
+
+    <!-- Detail Panel with backdrop overlay -->
+    <div id="detailBackdrop" class="detail-backdrop"></div>
+    <article class="detail" id="detail" aria-live="polite"></article>
+
+    <!-- Projects List -->
+    <ul class="list" id="list"></ul>
+  </section>
+</main>
+
+<!-- Mobile Navigation Bar -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+  <button type="button" class="mobile-nav-btn active" data-view="map">
+    <span class="m-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zm0 0v14m6-12v14"/></svg></span>
+    <span class="m-label">Map</span>
+  </button>
+  <button type="button" class="mobile-nav-btn" data-view="list">
+    <span class="m-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg></span>
+    <span class="m-label">Projects</span>
+    <span id="mobileCountBadge" class="m-badge"></span>
+  </button>
+  <button type="button" class="mobile-nav-btn" data-view="analytics">
+    <span class="m-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg></span>
+    <span class="m-label">By cluster</span>
+  </button>
+</nav>
+
+<footer class="foot">
+  Sources: Polokwane Municipality budgets, IDPs, SDBIPs and performance reports, Limpopo Treasury (EPRE), Roads Agency Limpopo, Capricorn District Municipality, DBE school register, Municipal Demarcation Board, Census 2011. Each project lists its own sources. Approximate pins show the village, not the site. Road lines © OpenStreetMap contributors (ODbL).
+</footer>
+
+<script src="data/projects.js?v=e264cb50"></script>
+<script src="data/wards.js?v=e264cb50"></script>
+<script src="config.js" onerror="window.MAP_CONFIG = window.MAP_CONFIG || {}"></script>
+<script src="shared.js?v=e264cb50"></script>
+<script src="app.js?v=e264cb50"></script>
+</body>
+</html>

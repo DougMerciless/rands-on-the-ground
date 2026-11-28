@@ -32,12 +32,15 @@ cd dikgale-map
 python3 -m http.server 9090
 ```
 
-Then open http://localhost:9090.
+Then open http://localhost:9090 (landing page) or http://localhost:9090/map.html (the map).
 
 ## Project layout
 
 ```
-index.html              page structure
+index.html              landing page: search, headline figures, municipalities (old ?p= links forward to map.html)
+map.html                the map and project list
+shared.js               labels, budget years and money rules used by both pages
+landing.js              landing page search and figures
 config.example.js       template for config.js (API key, map ID, map type)
 style.css               styles (light and dark mode)
 app.js                  map, filters, list and detail panel
