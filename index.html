@@ -15,10 +15,10 @@
 <meta name="description" content="Government projects in Limpopo, starting with all 45 wards of Polokwane: what was budgeted, what was added or cut, how far it got and who built it.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rands on the Ground">
-<meta property="og:title" content="Where the money went in Limpopo">
-<meta property="og:description" content="Government projects in Limpopo, starting with all 45 wards of Polokwane: what was budgeted, what was added or cut, how far it got and who built it.">
-<meta property="og:url" content="https://dougmerciless.github.io/dikgale-map/">
-<meta property="og:image" content="https://dougmerciless.github.io/dikgale-map/og.jpg">
+<meta property="og:title" content="Ever wondered where your rands went?">
+<meta property="og:description" content="Wonder no more. Every government project near you: what was budgeted, what was added or cut, how far it got and who is responsible. Starting with Polokwane.">
+<meta property="og:url" content="https://dougmerciless.github.io/rands-on-the-ground/">
+<meta property="og:image" content="https://dougmerciless.github.io/rands-on-the-ground/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Map of project pins in Polokwane's 45 wards, next to the title Where the money went in Limpopo">
@@ -27,7 +27,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M16 6a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Inter+Tight:wght@500..800&display=swap">
-<link rel="stylesheet" href="style.css?v=03ea5cae">
+<link rel="stylesheet" href="style.css?v=092cf11f">
 <script>
   (function () {
     var mode = new URLSearchParams(location.search).get("mode") || localStorage.getItem("dikgale_mode") || "";
@@ -49,9 +49,9 @@
 
 <main class="land">
   <section class="land-hero">
-    <p class="kicker">Limpopo · Now covering Polokwane</p>
-    <h1>Where the money went in Limpopo</h1>
-    <p class="land-dek">Look up government projects near you: what was budgeted, whether money was added or cut, how far each one got, and who is responsible.</p>
+    <p class="kicker">Rands on the Ground · Limpopo</p>
+    <h1>Ever wondered where your rands went?</h1>
+    <p class="land-dek"><b>Wonder no more.</b> Look up the road, clinic or water scheme near you: what was budgeted, whether the money grew or shrank, how far it got, and who is responsible. No 1,500-page budget required.</p>
 
     <form class="land-search" id="landSearch" role="search" autocomplete="off">
       <label for="landQ" class="sr-only">Search for a village, ward or project</label>
@@ -60,22 +60,22 @@
       <button type="submit">Search</button>
       <ul id="landSuggest" class="land-suggest hidden" role="listbox"></ul>
     </form>
-    <p class="land-try">Try: <a href="map.html?q=Mankweng">Mankweng</a> <a href="map.html?ward=32">Ward 32</a> <a href="map.html?cluster=Sebayeng%2FDikgale">Sebayeng/Dikgale</a> <a href="map.html?q=Seshego">Seshego</a></p>
+    <p class="land-try">Start with: <a href="map.html?q=Mankweng">Mankweng</a> <a href="map.html?ward=32">Ward 32</a> <a href="map.html?cluster=Sebayeng%2FDikgale">Sebayeng/Dikgale</a> <a href="map.html?q=Seshego">Seshego</a></p>
   </section>
 
   <section class="land-stats" id="landStats" aria-label="Headline figures"></section>
 
   <section class="land-sect" aria-labelledby="muniHead">
-    <h2 id="muniHead">Municipalities</h2>
+    <h2 id="muniHead">Where we've looked so far</h2>
     <div id="landMunis"></div>
   </section>
 
   <section class="land-sect land-how" aria-labelledby="howHead">
-    <h2 id="howHead">How to read it</h2>
+    <h2 id="howHead">How to read it (no accounting degree needed)</h2>
     <ul>
       <li><span class="land-dots"><i style="background:var(--ok)"></i><i style="background:var(--prog)"></i><i style="background:var(--fund)"></i><i style="background:var(--cut)"></i></span><span><b>Colours show status:</b> complete, in progress, funded or planned, and deferred or cut.</span></li>
-      <li><span class="land-ring"></span><span><b>A red ring</b> means the project got more money at the mid-year budget adjustment. A dashed ring means it was cut.</span></li>
-      <li><span class="land-doc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7"/></svg></span><span><b>Every figure has a source.</b> Each project links the budget documents, reports and pages it comes from. Amounts are rands excluding VAT.</span></li>
+      <li><span class="land-ring"></span><span><b>A red ring</b> means the project got a top-up at the mid-year budget adjustment. A dashed ring means it got the chop.</span></li>
+      <li><span class="land-doc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7"/></svg></span><span><b>Every figure has a receipt.</b> Each project links the budget documents, reports and page numbers it comes from, so you don't have to take our word for it. Amounts are rands excluding VAT.</span></li>
     </ul>
   </section>
 
@@ -83,11 +83,11 @@
 </main>
 
 <footer class="foot">
-  Built from public documents: municipal budgets, IDPs, SDBIPs, performance and annual reports, Limpopo provincial budget estimates, Roads Agency Limpopo, Capricorn District Municipality and the IEC. Spot an error? <a href="https://github.com/DougMerciless/dikgale-map/issues" target="_blank" rel="noopener">Report it on GitHub</a>.
+  Built from public documents: municipal budgets, IDPs, SDBIPs, performance and annual reports, Limpopo provincial budget estimates, Roads Agency Limpopo, Capricorn District Municipality and the IEC. Spot something we got wrong? <a href="https://github.com/DougMerciless/rands-on-the-ground/issues" target="_blank" rel="noopener">Report it on GitHub</a>.
 </footer>
 
-<script src="data/projects.js?v=03ea5cae"></script>
-<script src="shared.js?v=03ea5cae"></script>
-<script src="landing.js?v=03ea5cae"></script>
+<script src="data/projects.js?v=092cf11f"></script>
+<script src="shared.js?v=092cf11f"></script>
+<script src="landing.js?v=092cf11f"></script>
 </body>
 </html>

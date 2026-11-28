@@ -28,7 +28,7 @@ Without a key, the page uses a free map instead: [Leaflet](https://leafletjs.com
 You can open `index.html` directly: the data is also in `data/projects.js`, so it works from `file://`. Google Maps may refuse a `file://` page if your key has referrer restrictions, so a local server is still the most reliable way:
 
 ```bash
-cd dikgale-map
+cd rands-on-the-ground
 python3 -m http.server 9090
 ```
 

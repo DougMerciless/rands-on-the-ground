@@ -1,6 +1,6 @@
 # How the map works, where the data comes from, and when we update it
 
-Live site: https://dougmerciless.github.io/dikgale-map/
+Live site: https://dougmerciless.github.io/rands-on-the-ground/
 
 This page is for people who want to understand, check or help with the map. For column definitions and URL parameters, see the [README](../README.md).
 
@@ -145,7 +145,7 @@ Rules for the data:
 
 ## How you can help
 
-- **Report an error:** open an issue on [GitHub](https://github.com/DougMerciless/dikgale-map/issues) with the project name, what is wrong, and a source (document and page, or a photo of the site).
+- **Report an error:** open an issue on [GitHub](https://github.com/DougMerciless/rands-on-the-ground/issues) with the project name, what is wrong, and a source (document and page, or a photo of the site).
 - **Send a document:** if you find a newer budget, report or bid list, send the link.
 - **Locate a project:** a GPS point or a photo of a project site moves a ward or village pin to the real site.
 - **Do an update run:** follow the steps above and open a pull request.

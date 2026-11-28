@@ -28,10 +28,10 @@ function renderStats() {
   const stat = (href, big, small, cls = "") =>
     `<a class="land-stat ${cls}" href="${href}"><b>${big}</b><span>${small}</span></a>`;
   $("landStats").innerHTML =
-    stat(mapLink(), projects.length, "projects on the map") +
-    stat(mapLink({ sort: "budget" }), fmt(total), `budgeted for ${FY}`) +
-    stat(mapLink({ money: "more" }), "▲ " + more, `got more money mid-${CHANGE_FY}`, "more") +
-    stat(mapLink({ money: "cut" }), "▼ " + cut, `cut mid-${CHANGE_FY}, ${fmt(cutSum)} in total`, "cut");
+    stat(mapLink(), projects.length, "projects we're keeping an eye on") +
+    stat(mapLink({ sort: "budget" }), fmt(total), `promised for ${FY}`) +
+    stat(mapLink({ money: "more" }), "▲ " + more, `got a top-up mid-${CHANGE_FY}`, "more") +
+    stat(mapLink({ money: "cut" }), "▼ " + cut, `got the chop mid-${CHANGE_FY}: ${fmt(cutSum)} gone`, "cut");
 }
 
 // ---------- municipalities ----------
@@ -47,7 +47,7 @@ function renderMunis() {
       <span class="land-go" aria-hidden="true">→</span>
     </a>`).join("") + `
     <details class="land-coming">
-      <summary>${nComing} more Limpopo municipalities are coming</summary>
+      <summary>${nComing} more Limpopo municipalities are next in the queue</summary>
       ${coming.map(([d, ms]) => `<p><b>${d}</b> ${ms.join(" · ")}</p>`).join("")}
     </details>`;
 }
@@ -56,8 +56,8 @@ function renderMunis() {
 function renderUpdated() {
   const last = projects.map((p) => p.lastSeen || "").sort().at(-1);
   const month = last ? new Date(last + "-01T00:00:00").toLocaleDateString("en-ZA", { month: "long", year: "numeric" }) : "";
-  $("landUpdated").innerHTML = `<p>${month ? `The newest document in the data is from <b>${month}</b>. ` : ""}New documents are checked every week.
-    <a href="https://github.com/DougMerciless/dikgale-map/blob/main/docs/how-it-works.md" target="_blank" rel="noopener">How the map works and where the data comes from</a>.</p>`;
+  $("landUpdated").innerHTML = `<p>${month ? `The newest document in here is from <b>${month}</b>. ` : ""}We check for new budgets and reports every week, so you don't have to.
+    <a href="https://github.com/DougMerciless/rands-on-the-ground/blob/main/docs/how-it-works.md" target="_blank" rel="noopener">How the map works and where the data comes from</a>.</p>`;
 }
 
 // ---------- search with suggestions ----------
