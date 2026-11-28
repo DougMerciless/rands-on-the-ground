@@ -1,4 +1,4 @@
-// Limpopo projects map & ledger — Buttery Smooth Modern Explorer.
+// Rands on the Ground: projects map — Buttery Smooth Modern Explorer.
 // Reads data/projects.js (built from the CSVs by tools/build_data.py). Needs shared.js first.
 
 const ALL_WARDS = (window.WARDS?.features || []).map((f) => f.properties.ward).sort((a, b) => a - b);
