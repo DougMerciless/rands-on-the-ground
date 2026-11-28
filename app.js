@@ -653,6 +653,25 @@ function responsible(p) {
   </section>`;
 }
 
+// ---------- money spent and stated delays ----------
+function spendingBlock(p) {
+  if (!hasDetails()) return "";
+  const byDate = {};
+  for (const r of p.spending || []) (byDate[r.date] ||= []).push(r);
+  const dates = Object.keys(byDate).sort().reverse();
+  const spent = dates.slice(0, 2).map((d) => {
+    const rs = byDate[d];
+    const s = rs.reduce((t, r) => t + (r.spent || 0), 0), b = rs.reduce((t, r) => t + (r.budget || 0), 0);
+    const pctTxt = b > 0 ? ` (${Math.round(100 * s / b)}%)` : "";
+    return `<li><b>${fmt(s)}</b> spent${b > 0 ? ` of ${fmt(b)}${pctTxt}` : ""} by ${fmtDate(d)}
+      ${srcLink(rs[0].source, rs[0].url, rs[0].page)}</li>`;
+  });
+  const delays = (p.delays || []).map((d) => `<li><span class="delay-period">${esc(d.period)}</span> ${esc(d.reason_as_stated)}
+      ${srcLink(d.source_label, d.source_url, d.page)}</li>`);
+  return (spent.length ? `<div class="spent"><h4>Money spent</h4><ul>${spent.join("")}</ul></div>` : "") +
+    (delays.length ? `<div class="delay"><h4>Behind target</h4><p class="hint">In the municipality's own words.</p><ul>${delays.join("")}</ul></div>` : "");
+}
+
 // Budget history and source links are in data/details.js, loaded after the map
 // so the first view comes up sooner. projects.json already has them.
 let detailsPromise = null;
@@ -723,6 +742,7 @@ function renderDetail() {
       ${deltaText(m) ? `<div class="delta ${m.kind}"><b>${deltaText(m)}</b><span>change at mid-year adjustment</span></div>` : ""}</div>` : ""}
     ${p.dataIssue ? `<p class="issue"><b>Figures disputed:</b> ${esc(p.dataIssue)}</p>` : ""}
     ${pct(p.progress) != null ? `<div class="prog"><div class="bar"><i style="width:${pct(p.progress)}%;background:var(${pct(p.progress) >= 100 ? "--ok" : "--prog"})"></i></div><span>${esc(p.progress)} complete${p.due ? ", due " + esc(p.due) : ""}</span></div>` : ""}
+    ${spendingBlock(p)}
     ${responsible(p)}
     <dl class="kv">
       ${p.level ? `<dt>Government</dt><dd>${LEVELS[p.level]}</dd>` : ""}

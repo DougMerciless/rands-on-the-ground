@@ -504,6 +504,15 @@ h1 { font-family: var(--head); font-weight: 800; font-size: clamp(22px, 2.4vw, 3
 .btn.alt { background: transparent; color: var(--ink); border-color: var(--line); }
 .btn.alt:hover { border-color: var(--ink); color: var(--ink); }
 
+/* Money spent and stated delays */
+.spent, .delay { margin: 14px 0 4px; }
+.spent h4, .delay h4 { margin: 0 0 6px; font: 700 11px var(--serif); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.spent ul, .delay ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font: 14px/1.45 var(--serif); }
+.spent .resp-src, .delay .resp-src { display: block; }
+.delay { padding: 10px 12px; border-left: 4px solid var(--prog); border-radius: var(--radius-xs); background: color-mix(in srgb, var(--prog) 9%, transparent); }
+.delay .hint { margin: -2px 0 6px; font-size: 12px; }
+.delay-period { font-weight: 700; margin-right: 4px; }
+
 /* Who's responsible */
 .resp { margin: 16px 0 6px; padding: 14px 16px 12px; border: 1px solid var(--line); border-radius: var(--radius-md); background: color-mix(in srgb, var(--grid) 55%, var(--panel)); }
 .resp h3 { margin: 0 0 10px; font: 800 16px var(--head); letter-spacing: -.01em; }
