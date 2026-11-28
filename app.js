@@ -649,7 +649,7 @@ function responsible(p) {
     <div class="resp-block"><h4>Awarded to</h4>${awardHtml}</div>
     <div class="resp-block"><h4>Implemented by</h4><p class="resp-impl">${esc(p.implementer || "Not stated")}</p>${offHtml}</div>
     ${cllrHtml ? `<div class="resp-block"><h4>Ward councillor${shown.length > 1 ? "s" : ""}</h4>${cllrHtml}</div>` : ""}
-    <p class="resp-foot">Companies as named in the award documents. People are public office holders, named in their official role${checked ? `, checked ${fmtDate(checked)}` : ""}. Something wrong? <a href="https://github.com/DougMerciless/dikgale-map/issues" target="_blank" rel="noopener">Report it</a>.</p>
+    <p class="resp-foot">Companies as named in the award documents. People are public office holders, named in their official role${checked ? `, checked ${fmtDate(checked)}` : ""}. Something wrong? <a href="https://github.com/DougMerciless/rands-on-the-ground/issues" target="_blank" rel="noopener">Report it</a>.</p>
   </section>`;
 }
 
