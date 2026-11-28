@@ -6,7 +6,7 @@ This page is for people who want to understand, check or help with the map. For 
 
 ## What the map is
 
-The map shows government projects across all 45 wards of Polokwane Municipality. For each project it shows status, budget per year, budget changes and contractor. All data is collected by hand from public documents. **Nothing updates automatically.**
+The map shows government projects in Limpopo. It covers all 45 wards of Polokwane Municipality so far; other Limpopo municipalities come next. For each project it shows status, budget per year, budget changes and contractor. All data is collected by hand from public documents. **Nothing updates automatically.**
 
 | Measure | Value (20 October 2026) |
 | --- | --- |

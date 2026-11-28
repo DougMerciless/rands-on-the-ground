@@ -1,4 +1,4 @@
-// Polokwane projects map & ledger — Buttery Smooth Modern Explorer.
+// Limpopo projects map & ledger — Buttery Smooth Modern Explorer.
 // Reads data/projects.json (built from the CSVs by tools/build_data.py).
 
 const STATUS = {
