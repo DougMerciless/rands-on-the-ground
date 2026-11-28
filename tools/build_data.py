@@ -139,7 +139,7 @@ def place_ward_pins(projects, wards):
 def stamp_versions():
     """Add ?v=<hash> to the files the pages load, so browsers fetch a new copy
     after each change instead of mixing a cached app.js with new data."""
-    files = ["style.css", "shared.js", "app.js", "landing.js", "data/projects.js", "data/wards.js"]
+    files = ["style.css", "shared.js", "app.js", "landing.js", "answers.js", "data/projects.js", "data/wards.js"]
     digest = hashlib.sha1(b"".join((ROOT / f).read_bytes() for f in files)).hexdigest()[:8]
     for page in ("index.html", "map.html"):
         path = ROOT / page
