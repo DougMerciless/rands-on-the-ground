@@ -12,6 +12,8 @@ data/wards.geojson     ward boundaries (Municipal Demarcation Board, 2020/21 war
 data/clusters.csv      optional: Polokwane's clusters and their wards (cluster,wards,source)
 data/contracts.csv     optional: who each project was awarded to, one row per award, with source and page
 data/councillors.csv   optional: ward councillor per ward, with source
+data/spending.csv      optional: money spent to a date per project (period_end, spent, budget), with source
+data/delay_reasons.csv optional: why a project is behind target, as the publisher states it
 data/officials.csv     optional: public office holders accountable per implementer (and department), with source
 
 A project with no lat/lon and no route, in exactly one ward, gets a "ward" pin:
@@ -302,6 +304,39 @@ def main():
         for p in projects.values():
             p["contracts"].sort(key=lambda c: c["date"], reverse=True)
 
+    # Money actually spent to a date, per project (several rows for one date are
+    # separate funding lines and are added together on the page).
+    for p in projects.values():
+        p["spending"], p["delays"] = [], []
+    sp = DATA / "spending.csv"
+    if sp.exists():
+        with open(sp, newline="", encoding="utf-8") as f:
+            for i, row in enumerate(csv.DictReader(f), start=2):
+                where = f"spending.csv line {i}"
+                pid = (row.get("project_id") or "").strip()
+                if pid not in projects:
+                    sys.exit(f"{where}: unknown project_id {pid!r}")
+                projects[pid]["spending"].append({
+                    "date": (row.get("period_end") or "").strip(),
+                    "spent": num(row.get("spent"), "spent", where),
+                    "budget": num(row.get("budget"), "budget", where),
+                    "vat": (row.get("vat") or "").strip(),
+                    "source": (row.get("source_label") or "").strip(),
+                    "url": (row.get("source_url") or "").strip(),
+                    "page": (row.get("page") or "").strip(),
+                })
+    # Why a project is behind target, in the publisher's own words.
+    dl = DATA / "delay_reasons.csv"
+    if dl.exists():
+        with open(dl, newline="", encoding="utf-8") as f:
+            for i, row in enumerate(csv.DictReader(f), start=2):
+                where = f"delay_reasons.csv line {i}"
+                pid = (row.get("project_id") or "").strip()
+                if pid not in projects:
+                    sys.exit(f"{where}: unknown project_id {pid!r}")
+                projects[pid]["delays"].append({k: (row.get(k) or "").strip() for k in
+                                                ("period", "reason_as_stated", "category", "source_label", "source_url", "page")})
+
     # Who is accountable: ward councillors and office holders, by role.
     people = {"councillors": {}, "officials": []}
     cpath_people = DATA / "councillors.csv"
@@ -353,7 +388,7 @@ def main():
     # source links. These are most of the data and only the detail panel uses
     # them, so they go in data/details.js, which app.js loads after the map.
     # Both are scripts, so index.html also works when opened from file://.
-    DETAIL_KEYS = ("history", "sources", "contracts")
+    DETAIL_KEYS = ("history", "sources", "contracts", "spending", "delays")
     slim = [{k: v for k, v in p.items() if k not in DETAIL_KEYS}
             | {"lastSeen": max((h["date"] for h in p["history"]), default="")} for p in projects.values()]
     details = {p["id"]: {k: p[k] for k in DETAIL_KEYS} for p in projects.values()}
