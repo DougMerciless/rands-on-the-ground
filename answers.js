@@ -125,7 +125,7 @@ const Answers = (() => {
     if (stalled.length) out.push(`<b>Deferred or cut:</b> ${stalled.slice(0, 5).map(projLink).join(", ")}${stalled.length > 5 ? ` and ${stalled.length - 5} more` : ""}.`);
     const disputed = L.filter((p) => p.dataIssue);
     if (disputed.length) out.push(`<b>Figures that don't add up</b> between documents: ${disputed.slice(0, 4).map(projLink).join(", ")}${disputed.length > 4 ? ` and ${disputed.length - 4} more` : ""}.`);
-    out.push(`<i>What the documents can't tell us:</i> whether the work on site matches what was paid for. If you live nearby, <a href="https://github.com/DougMerciless/rands-on-the-ground/issues" target="_blank" rel="noopener">tell us what you see</a>.`);
+    out.push(`<i>What the documents can't tell us:</i> whether the work on site matches what was paid for. If you live nearby, <a href="about.html#corrections">tell us what you see</a>.`);
     return { lead, body: out, sources };
   }
 
