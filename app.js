@@ -666,10 +666,19 @@ function spendingBlock(p) {
     return `<li><b>${fmt(s)}</b> spent${b > 0 ? ` of ${fmt(b)}${pctTxt}` : ""} by ${fmtDate(d)}
       ${srcLink(rs[0].source, rs[0].url, rs[0].page)}</li>`;
   });
-  const delays = (p.delays || []).map((d) => `<li><span class="delay-period">${esc(d.period)}</span> ${esc(d.reason_as_stated)}
-      ${srcLink(d.source_label, d.source_url, d.page)}</li>`);
-  return (spent.length ? `<div class="spent"><h4>Money spent</h4><ul>${spent.join("")}</ul></div>` : "") +
-    (delays.length ? `<div class="delay"><h4>Behind target</h4><p class="hint">In the municipality's own words.</p><ul>${delays.join("")}</ul></div>` : "");
+  const all = (p.delays || []).slice().sort((a, b) => b.period.localeCompare(a.period));
+  const item = (d) => `<li><span class="delay-period">${esc(d.period)}</span> ${esc(d.reason_as_stated)}
+      ${srcLink(d.source_label, d.source_url, d.page)}</li>`;
+  const delayHtml = all.length ? `<div class="delay"><h4>Behind target${all.length > 1 ? ` in ${all.length} reports` : ""}</h4>
+      <p class="hint">In the municipality's own words, newest first.</p><ul>${all.slice(0, 3).map(item).join("")}</ul>
+      ${all.length > 3 ? `<details class="more-reasons"><summary>${all.length - 3} earlier</summary><ul>${all.slice(3).map(item).join("")}</ul></details>` : ""}</div>` : "";
+  const br = (p.budgetReasons || []).map((r) => {
+    const amt = r.change != null ? `${r.change > 0 ? "+" : ""}${fmt(r.change)}` : "";
+    return `<li><span class="delay-period">${esc(r.fy)}${amt ? " · " + amt : ""}</span> ${esc(r.reason_as_stated)}
+      ${srcLink(r.source_label, r.source_url, r.page)}</li>`;
+  });
+  const brHtml = br.length ? `<div class="spent"><h4>Why the budget changed</h4><ul>${br.join("")}</ul></div>` : "";
+  return (spent.length ? `<div class="spent"><h4>Money spent</h4><ul>${spent.join("")}</ul></div>` : "") + delayHtml + brHtml;
 }
 
 // Budget history and source links are in data/details.js, loaded after the map

@@ -13,6 +13,7 @@ data/clusters.csv      optional: Polokwane's clusters and their wards (cluster,w
 data/contracts.csv     optional: who each project was awarded to, one row per award, with source and page
 data/councillors.csv   optional: ward councillor per ward, with source
 data/spending.csv      optional: money spent to a date per project (period_end, spent, budget), with source
+data/budget_change_reasons.csv optional: why a budget went up, down or moved, as stated
 data/delay_reasons.csv optional: why a project is behind target, as the publisher states it
 data/officials.csv     optional: public office holders accountable per implementer (and department), with source
 
@@ -337,6 +338,22 @@ def main():
                 projects[pid]["delays"].append({k: (row.get(k) or "").strip() for k in
                                                 ("period", "reason_as_stated", "category", "source_label", "source_url", "page")})
 
+    # Why a project's budget went up, down or moved, as the documents state it.
+    for p in projects.values():
+        p["budgetReasons"] = []
+    br = DATA / "budget_change_reasons.csv"
+    if br.exists():
+        with open(br, newline="", encoding="utf-8") as f:
+            for i, row in enumerate(csv.DictReader(f), start=2):
+                where = f"budget_change_reasons.csv line {i}"
+                pid = (row.get("project_id") or "").strip()
+                if pid not in projects:
+                    sys.exit(f"{where}: unknown project_id {pid!r}")
+                rec = {k: (row.get(k) or "").strip() for k in
+                       ("fy", "direction", "reason_as_stated", "category", "source_label", "source_url", "page")}
+                rec["change"] = num(row.get("amount_change"), "amount_change", where)
+                projects[pid]["budgetReasons"].append(rec)
+
     # Who is accountable: ward councillors and office holders, by role.
     people = {"councillors": {}, "officials": []}
     cpath_people = DATA / "councillors.csv"
@@ -388,7 +405,7 @@ def main():
     # source links. These are most of the data and only the detail panel uses
     # them, so they go in data/details.js, which app.js loads after the map.
     # Both are scripts, so index.html also works when opened from file://.
-    DETAIL_KEYS = ("history", "sources", "contracts", "spending", "delays")
+    DETAIL_KEYS = ("history", "sources", "contracts", "spending", "delays", "budgetReasons")
     slim = [{k: v for k, v in p.items() if k not in DETAIL_KEYS}
             | {"lastSeen": max((h["date"] for h in p["history"]), default="")} for p in projects.values()]
     details = {p["id"]: {k: p[k] for k in DETAIL_KEYS} for p in projects.values()}
