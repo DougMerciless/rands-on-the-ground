@@ -141,7 +141,7 @@ def stamp_versions():
     after each change instead of mixing a cached app.js with new data."""
     files = ["style.css", "shared.js", "app.js", "landing.js", "answers.js", "data/projects.js", "data/wards.js"]
     digest = hashlib.sha1(b"".join((ROOT / f).read_bytes() for f in files)).hexdigest()[:8]
-    for page in ("index.html", "map.html"):
+    for page in ("index.html", "map.html", "about.html"):
         path = ROOT / page
         html = path.read_text(encoding="utf-8")
         for f in files:
