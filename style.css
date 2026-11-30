@@ -756,3 +756,20 @@ a.strip-brand { color: inherit; text-decoration: none; }
 .about p { font: 15.5px/1.6 var(--serif); margin: 0 0 12px; }
 .about-list { margin: 0; padding-left: 20px; display: grid; gap: 10px; font: 15.5px/1.6 var(--serif); }
 .about a { color: var(--fund); }
+
+/* Touch screens: tap targets at least 44 px tall (WCAG 2.5.5 / platform guidance). */
+@media (pointer: coarse) {
+  .chip, .map-ctrl-btn, .nav-tab, .land-maplink, .mode-btn, .linkbtn, .detail-back-btn, .legend-toggle,
+  .select-wrapper select, .sort-select, .active-pill, .land-try a, .land-coming summary { min-height: 44px; }
+  .chip, .map-ctrl-btn, .land-maplink, .detail-back-btn { padding-top: 8px; padding-bottom: 8px; }
+  .mode-btn { min-width: 44px; height: 44px; }
+  .detail .close { min-width: 44px; min-height: 44px; }
+  .land-try a { display: inline-flex; align-items: center; padding: 0 6px; }
+  .land-coming summary { display: flex; align-items: center; }
+  .strip-brand { min-height: 44px; }
+  .linkbtn.firm, .resp-src, .ans-body a, .src a { display: inline-block; padding: 8px 0; }
+  .leaflet-bar a, .leaflet-touch .leaflet-bar a { width: 44px !important; height: 44px !important; line-height: 44px !important; font-size: 20px !important; }
+  .leaflet-control-layers label { padding: 8px 4px; }
+  .leaflet-control-layers-selector { width: 18px; height: 18px; }
+  .search-clear { min-width: 44px; min-height: 44px; }
+}

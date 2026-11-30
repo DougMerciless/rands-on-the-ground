@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dougmerciless.github.io/rands-on-the-ground/sitemap.xml
