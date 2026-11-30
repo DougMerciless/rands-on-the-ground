@@ -773,3 +773,7 @@ a.strip-brand { color: inherit; text-decoration: none; }
   .leaflet-control-layers-selector { width: 18px; height: 18px; }
   .search-clear { min-width: 44px; min-height: 44px; }
 }
+
+.more-reasons { margin-top: 6px; font: 13.5px/1.45 var(--serif); }
+.more-reasons summary { cursor: pointer; color: var(--fund); font-weight: 600; }
+.more-reasons ul { margin-top: 6px; }

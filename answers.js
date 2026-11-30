@@ -12,6 +12,7 @@ const Answers = (() => {
   // Question types, checked in this order. The first match wins.
   const INTENTS = [
     ["value", /\b(well spent|good use|value for money|worth it|wasted?|wasting|money (going|gone)|where (did|does|is) (the |our |my )?(money|rands?)|where.*rands? went)\b/],
+    ["why_changed", /\b(why .*(more money|extra money|top.?up|increase|cut|reduced|less money|budget (go|went|was) (up|down))|more money|top.?ups?|budget (increase|cut)s?)\b/],
     ["late", /\b(late|delay(ed|s)?|behind|on time|stuck|slow|stalled|why (is|are)|not (done|finished|complete))\b/],
     ["who_built", /\b(who (built|is building|builds|got the (tender|contract))|contractor|awarded|tender|company|companies|consultant)\b/],
     ["who_resp", /\b(councillor|councilor|who is responsible|responsible|accountable|mayor|manager|mec|who (do|can) i (contact|ask|complain))\b/],
@@ -28,7 +29,8 @@ const Answers = (() => {
     "not done finished complete completed built building build builds got get tender tenders contract contracts contractor contractors " +
     "awarded company companies consultant responsible accountable councillor councilor mayor manager mec contact ask complain can i we " +
     "my our your their there it its this that these those any all show list tell me us please project projects past last year years " +
-    "this current so far now ever over area village town place municipality local our").split(" "));
+    "this current so far now ever over area village town place municipality local our why cut cuts reduced " +
+    "increase increased extra more less need needed needs top up topup topups went go goes moved").split(" "));
   const GENERIC = new Set("road roads water scheme rws clinic clinics school schools bridge bridges street streets".split(" "));
 
   let indexed = null;
@@ -119,9 +121,11 @@ const Answers = (() => {
       sources.push(src(last.items[0].src.source, last.items[0].src.url));
     }
     if (done.length) out.push(`<b>Finished:</b> ${done.slice(0, 6).map(projLink).join(", ")}${done.length > 6 ? ` and ${done.length - 6} more` : ""}.`);
-    const flags = [];
-    for (const p of L) for (const d of p.delays || []) { flags.push(`${projLink(p)}: ${esc(d.reason_as_stated)}`); sources.push(src(d.source_label, d.source_url, d.page)); }
-    if (flags.length) out.push(`<b>Behind target, in the municipality's own words:</b><br>${flags.slice(0, 4).join("<br>")}`);
+    const behind = L.filter((p) => (p.delays || []).length).sort((a, b) => b.delays.length - a.delays.length);
+    if (behind.length) {
+      out.push(`<b>Behind target</b> in at least one report: ${behind.length} project${behind.length > 1 ? "s" : ""}. Most often: ${behind.slice(0, 4).map((p) => `${projLink(p)} (${p.delays.length} report${p.delays.length > 1 ? "s" : ""}, ${esc(topCategory(p.delays))})`).join(", ")}.`);
+      for (const p of behind.slice(0, 2)) { const d = newest(p.delays); sources.push(src(d.source_label, d.source_url, d.page)); }
+    }
     if (stalled.length) out.push(`<b>Deferred or cut:</b> ${stalled.slice(0, 5).map(projLink).join(", ")}${stalled.length > 5 ? ` and ${stalled.length - 5} more` : ""}.`);
     const disputed = L.filter((p) => p.dataIssue);
     if (disputed.length) out.push(`<b>Figures that don't add up</b> between documents: ${disputed.slice(0, 4).map(projLink).join(", ")}${disputed.length > 4 ? ` and ${disputed.length - 4} more` : ""}.`);
@@ -155,8 +159,17 @@ const Answers = (() => {
 
   function late(s) {
     const body = [], sources = [];
-    const withReason = s.list.filter((p) => (p.delays || []).length);
-    for (const p of withReason) for (const d of p.delays) { body.push(`${projLink(p)}: ${esc(d.reason_as_stated)}`); sources.push(src(d.source_label, d.source_url, d.page)); }
+    const withReason = s.list.filter((p) => (p.delays || []).length).sort((a, b) => b.delays.length - a.delays.length);
+    for (const p of withReason.slice(0, 6)) {
+      const d = newest(p.delays);
+      body.push(`${projLink(p)}, behind in ${p.delays.length} report${p.delays.length > 1 ? "s" : ""}. Latest (${esc(d.period)}): ${esc(d.reason_as_stated)}`);
+      sources.push(src(d.source_label, d.source_url, d.page));
+    }
+    if (withReason.length > 6) body.push(`<i>and ${withReason.length - 6} more; open them on the map.</i>`);
+    const cats = {};
+    for (const p of withReason) for (const d of p.delays) cats[d.category] = (cats[d.category] || 0) + 1;
+    const top = Object.entries(cats).filter(([c]) => c !== "none stated" && c !== "other").sort((a, b) => b[1] - a[1]).slice(0, 3);
+    if (top.length) body.unshift(`<b>Most common stated reasons:</b> ${top.map(([c, n]) => `${esc(c)} (${n})`).join(", ")}${cats["none stated"] ? `; no reason given ${cats["none stated"]} times` : ""}.`);
     const today = new Date().toISOString().slice(0, 7);
     const overdue = s.list.filter((p) => p.due && p.due < today && p.status !== "complete");
     if (overdue.length) body.push(`<b>Past their planned finish date:</b> ${overdue.map((p) => `${projLink(p)} (due ${esc(p.due)})`).join(", ")}.`);
@@ -202,7 +215,30 @@ const Answers = (() => {
     return { lead: `${s.list.length} projects in ${esc(s.label)}:`, body, sources: [] };
   }
 
-  const RUN = { value, late, who_built: whoBuilt, who_resp: whoResp, spent, budget, list };
+  function whyChanged(s) {
+    const body = [], sources = [];
+    const rows = s.list.flatMap((p) => (p.budgetReasons || []).map((r) => ({ ...r, p })))
+      .sort((a, b) => Math.abs(b.change || 0) - Math.abs(a.change || 0));
+    for (const r of rows.slice(0, 6)) {
+      body.push(`${projLink(r.p)} ${r.change != null ? `<b>${r.change > 0 ? "+" : ""}${fmt(r.change)}</b> ` : ""}(${esc(r.fy)}): ${esc(r.reason_as_stated)}`);
+      sources.push(src(r.source_label, r.source_url, r.page));
+    }
+    const changed = s.list.filter((p) => { const m = moneyChange(p); return m.kind === "more" || m.kind === "new" || m.kind === "cut"; });
+    const explained = new Set(rows.map((r) => r.p.id));
+    const silent = changed.filter((p) => !explained.has(p.id));
+    if (silent.length) body.push(`<b>No reason published</b> for ${silent.length} other budget change${silent.length > 1 ? "s" : ""} in ${esc(s.label)}, e.g. ${silent.slice(0, 3).map((p) => `${projLink(p)} (${deltaText(moneyChange(p))})`).join(", ")}.`);
+    return {
+      lead: rows.length ? `Why budgets in ${esc(s.label)} went up, down or moved, as the documents state it:` : `The documents give no reason for budget changes in ${esc(s.label)}.`,
+      body, sources,
+    };
+  }
+  function topCategory(ds) {
+    const c = {}; for (const d of ds) if (d.category !== "none stated") c[d.category] = (c[d.category] || 0) + 1;
+    return Object.entries(c).sort((a, b) => b[1] - a[1])[0]?.[0] || "no reason given";
+  }
+  const newest = (ds) => ds.slice().sort((a, b) => b.period.localeCompare(a.period))[0];
+
+  const RUN = { value, late, who_built: whoBuilt, who_resp: whoResp, spent, budget, list, why_changed: whyChanged };
 
   function isQuestion(q) {
     const t = q.trim().toLowerCase();
