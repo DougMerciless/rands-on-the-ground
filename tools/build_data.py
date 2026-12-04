@@ -6,7 +6,9 @@ Edit the CSVs in a spreadsheet, then run:
 
 data/municipalities.csv  one row per municipality: code (MDB, e.g. LIM354), name, district,
                          status (live or coming), fy and change_fy for live ones
-data/wards/<code>.geojson  ward boundaries per municipality (property "ward" = ward number)
+data/wards/<code>.geojson  ward boundaries the budget documents use, per municipality (property "ward")
+data/wards/<code>.2026.geojson  optional: the newer boundaries councillors were elected on (Nov 2026);
+                         each project's councillor is found from these by location
 data/projects.csv      one row per project; `municipality` = code from municipalities.csv
 data/budget_lines.csv  one row per year or funding source, linked by project_id
 data/history.csv       optional: what each budget or plan document said, over time
@@ -157,6 +159,30 @@ def stamp_versions():
         path.write_text(html, encoding="utf-8")
 
 
+def ward_overlaps(old, new, steps=30, min_share=0.05):
+    """For each ward in `old`, the wards in `new` that cover at least `min_share`
+    of it, largest first. Estimated from a grid of points inside the old ward."""
+    out = {}
+    for f in old["features"]:
+        g = f["geometry"]
+        polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+        outer = max((p[0] for p in polys), key=len)
+        xs, ys = [x for x, _ in outer], [y for _, y in outer]
+        counts, total = {}, 0
+        for i in range(steps):
+            for j in range(steps):
+                x = min(xs) + (max(xs) - min(xs)) * (i + 0.5) / steps
+                y = min(ys) + (max(ys) - min(ys)) * (j + 0.5) / steps
+                if ward_at(old, y, x) != f["properties"]["ward"]:
+                    continue
+                total += 1
+                w = ward_at(new, y, x)
+                if w is not None:
+                    counts[w] = counts.get(w, 0) + 1
+        out[f["properties"]["ward"]] = [w for w, n in sorted(counts.items(), key=lambda kv: -kv[1]) if total and n / total >= min_share]
+    return out
+
+
 def load_munis():
     munis = {}
     with open(DATA / "municipalities.csv", newline="", encoding="utf-8") as f:
@@ -173,6 +199,11 @@ def load_munis():
                 if not wpath.exists():
                     sys.exit(f"municipalities.csv line {i}: a live municipality needs {wpath.relative_to(ROOT)}")
                 m["wards"] = json.loads(wpath.read_text(encoding="utf-8"))
+                # Councillors are elected on the newest ward boundaries, which can differ
+                # from the ones the budget documents still use (wards were redrawn for
+                # the November 2026 elections).
+                cpath2 = DATA / "wards" / f"{m['code']}.2026.geojson"
+                m["cwards"] = json.loads(cpath2.read_text(encoding="utf-8")) if cpath2.exists() else m["wards"]
             munis[m["code"]] = m
     return munis
 
@@ -419,6 +450,26 @@ def main():
                 rec["sectors"] = [x.strip() for x in rec["sectors"].split(";") if x.strip()]
                 officials.append(rec)
 
+    # Councillor wards: the newest-boundary wards each project is in. A pin on the
+    # site or village gives one ward; a project known only by its (old) ward
+    # number gets every new ward that covers part of that old ward.
+    for code, m in live.items():
+        same = m["cwards"] is m["wards"]
+        overlaps = None if same else ward_overlaps(m["wards"], m["cwards"])
+        for p in projects.values():
+            if p["muni"] != code:
+                continue
+            listed = [w for w in parse_wards(p["ward"]) if 1 <= w <= len(m["wards"]["features"])]
+            if same:
+                p["cWards"] = sorted(set(listed) | ({p["mapWard"]} if p["mapWard"] else set()))
+            elif p["lat"] is not None and p["pin"] in ("site", "village", "route"):
+                w = ward_at(m["cwards"], p["lat"], p["lon"])
+                p["cWards"] = [w] if w else []
+            else:
+                olds = listed or ([p["mapWard"]] if p["mapWard"] else [])
+                p["cWards"] = list(dict.fromkeys(w for o in olds[:6] for w in overlaps.get(o, [])))
+        m["redrawn"] = not same
+
     # Clusters: each project gets the clusters its wards (or its pin's ward) fall in.
     clusters = {code: [] for code in live}
     cpath = DATA / "clusters.csv"
@@ -463,7 +514,7 @@ def main():
             wards_js = "window.WARDS = " + js(m["wards"]) + ";\n"
             (DATA / "m" / f"{code}.wards.js").write_text(wards_js, encoding="utf-8")
             meta = {"code": code, "name": m["name"], "district": m["district"], "fy": m["fy"], "changeFy": m["change_fy"],
-                    "wards": len(m["wards"]["features"])}
+                    "wards": len(m["wards"]["features"]), "wardsRedrawn": m["redrawn"]}
             slim = [{k: v for k, v in p.items() if k not in DETAIL_KEYS}
                     | {"lastSeen": max((h["date"] for h in p["history"]), default="")} for p in mine]
             data_js = (f"window.MUNI_DATA = window.MUNI_DATA || {{}};\n"

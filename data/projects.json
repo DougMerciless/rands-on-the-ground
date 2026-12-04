@@ -467,6 +467,9 @@
         "change": 5000000
       }
     ],
+    "cWards": [
+      32
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -883,6 +886,14 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      32,
+      33,
+      24,
+      29,
+      30,
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -1148,6 +1159,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -1416,6 +1430,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      32
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -1683,6 +1700,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      30
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -1963,6 +1983,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -2284,6 +2307,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      33
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -2378,6 +2404,9 @@
         "change": 1080000
       }
     ],
+    "cWards": [
+      33
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -2432,6 +2461,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -2525,6 +2557,9 @@
         "page": "16, 22",
         "change": 540000
       }
+    ],
+    "cWards": [
+      30
     ],
     "clusters": [
       "Sebayeng/Dikgale"
@@ -2718,6 +2753,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      32
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -2980,6 +3018,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      33
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -3064,6 +3105,9 @@
         "page": "16, 22",
         "change": 680000
       }
+    ],
+    "cWards": [
+      29
     ],
     "clusters": [
       "Sebayeng/Dikgale"
@@ -3323,6 +3367,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -3426,6 +3473,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      32
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -3664,6 +3714,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Mankweng",
       "Sebayeng/Dikgale"
@@ -3922,6 +3975,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4019,6 +4075,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      32
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4226,6 +4285,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      24
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4394,6 +4456,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      33
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4504,6 +4569,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      24
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4609,6 +4677,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -4668,6 +4737,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4733,6 +4805,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      32
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -4820,6 +4895,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -4990,6 +5066,9 @@
         "change": -5000000
       }
     ],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5096,6 +5175,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      32
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5260,6 +5342,14 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      32,
+      33,
+      24,
+      29,
+      30,
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5457,6 +5547,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      24
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5627,6 +5720,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5721,6 +5817,9 @@
         "change": 680000
       }
     ],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5775,6 +5874,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -5909,6 +6011,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -6026,6 +6131,9 @@
         "change": 78261
       }
     ],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -6136,6 +6244,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      33
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -6223,6 +6334,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      24
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -6308,6 +6422,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      33
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -6375,6 +6492,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -6445,6 +6565,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      3
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -6548,6 +6671,10 @@
         "change": 680000
       }
     ],
+    "cWards": [
+      8,
+      17
+    ],
     "clusters": [
       "City"
     ]
@@ -6618,6 +6745,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      3
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -6726,6 +6856,9 @@
         "page": "131-132",
         "change": 54783
       }
+    ],
+    "cWards": [
+      45
     ],
     "clusters": [
       "Aganang"
@@ -6836,6 +6969,9 @@
         "change": 211304
       }
     ],
+    "cWards": [
+      2
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -6906,6 +7042,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -6987,6 +7126,9 @@
         "change": 680000
       }
     ],
+    "cWards": [
+      2
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -7067,6 +7209,9 @@
         "page": "16, 21",
         "change": 680000
       }
+    ],
+    "cWards": [
+      44
     ],
     "clusters": [
       "Aganang"
@@ -7165,6 +7310,9 @@
         "page": "16, 22",
         "change": 780000
       }
+    ],
+    "cWards": [
+      28
     ],
     "clusters": [
       "Mankweng"
@@ -7275,6 +7423,9 @@
         "change": 54783
       }
     ],
+    "cWards": [
+      2
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -7355,6 +7506,10 @@
         "page": "16, 22",
         "change": 680000
       }
+    ],
+    "cWards": [
+      27,
+      6
     ],
     "clusters": [
       "Mankweng"
@@ -7437,6 +7592,10 @@
         "change": 680000
       }
     ],
+    "cWards": [
+      27,
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -7517,6 +7676,9 @@
         "page": "16, 21",
         "change": 540000
       }
+    ],
+    "cWards": [
+      4
     ],
     "clusters": [
       "Molepo/Chuene/Maja"
@@ -7626,6 +7788,10 @@
         "page": "131-132",
         "change": 91304
       }
+    ],
+    "cWards": [
+      1,
+      20
     ],
     "clusters": [
       "Molepo/Chuene/Maja"
@@ -7784,6 +7950,9 @@
         "change": 104348
       }
     ],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -7893,6 +8062,9 @@
         "change": 75652
       }
     ],
+    "cWards": [
+      3
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -7973,6 +8145,9 @@
         "page": "16, 22",
         "change": 1080000
       }
+    ],
+    "cWards": [
+      7
     ],
     "clusters": [
       "Mankweng"
@@ -8083,6 +8258,9 @@
         "change": 91304
       }
     ],
+    "cWards": [
+      18
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -8164,6 +8342,9 @@
         "change": 680000
       }
     ],
+    "cWards": [
+      10
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -8234,6 +8415,10 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8,
+      17
+    ],
     "clusters": [
       "City"
     ]
@@ -8342,6 +8527,9 @@
         "page": "131-132",
         "change": 75652
       }
+    ],
+    "cWards": [
+      44
     ],
     "clusters": [
       "Aganang"
@@ -8452,6 +8640,10 @@
         "change": 75652
       }
     ],
+    "cWards": [
+      5,
+      3
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -8532,6 +8724,9 @@
         "page": "16, 21",
         "change": 540000
       }
+    ],
+    "cWards": [
+      34
     ],
     "clusters": [
       "Mankweng"
@@ -8813,6 +9008,11 @@
         "change": 15500000
       }
     ],
+    "cWards": [
+      8,
+      17,
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -9086,6 +9286,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -9228,6 +9431,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -9322,6 +9526,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -9416,6 +9621,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      45
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -9680,6 +9888,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
@@ -9843,6 +10054,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -9911,6 +10123,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -10009,6 +10224,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      26
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -10131,6 +10349,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -10240,6 +10461,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -10439,6 +10661,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -10640,6 +10865,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -10786,6 +11014,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -11124,6 +11353,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      8
+    ],
     "clusters": [
       "City"
     ]
@@ -11279,6 +11511,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      21
+    ],
     "clusters": [
       "City"
     ]
@@ -11388,6 +11623,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -11464,6 +11702,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -11587,6 +11828,11 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -11720,6 +11966,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -11866,6 +12115,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -12024,6 +12274,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -12186,6 +12439,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -12282,6 +12538,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -12448,6 +12705,11 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -12590,6 +12852,11 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -12708,6 +12975,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -12852,6 +13120,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -13094,6 +13363,10 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      8,
+      17
+    ],
     "clusters": [
       "City"
     ]
@@ -13413,6 +13686,11 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -13559,6 +13837,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -13636,6 +13915,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -13773,6 +14055,11 @@
         "change": -1500000
       }
     ],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -13891,6 +14178,11 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -14000,6 +14292,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -14284,6 +14579,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -14486,6 +14784,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      20
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -14663,6 +14964,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -14868,6 +15170,11 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -15085,6 +15392,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -15163,6 +15471,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -15355,6 +15664,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -15534,6 +15844,7 @@
         "change": -2000000
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -15628,6 +15939,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -15947,6 +16261,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
@@ -16082,6 +16399,10 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      20
+    ],
     "clusters": [
       "City"
     ]
@@ -16226,6 +16547,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -16369,6 +16693,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -16517,6 +16844,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -16685,6 +17013,11 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -17053,6 +17386,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -17156,6 +17492,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -17224,6 +17561,11 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      11,
+      12,
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -17294,6 +17636,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -17532,6 +17877,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -17717,6 +18065,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -17924,6 +18275,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -18078,6 +18430,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -18431,6 +18786,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -18616,6 +18974,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -18773,6 +19132,10 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8,
+      17
+    ],
     "clusters": [
       "City"
     ]
@@ -18910,6 +19273,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -19043,6 +19407,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
@@ -19139,6 +19506,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -19235,6 +19603,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -19383,6 +19752,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -19533,6 +19905,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -19683,6 +20058,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -19753,6 +20131,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -19821,6 +20200,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -19895,6 +20275,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -20093,6 +20476,10 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -20215,6 +20602,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -20337,6 +20727,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -20459,6 +20852,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -20661,6 +21057,9 @@
         "change": 2000000
       }
     ],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -20759,6 +21158,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -21032,6 +21432,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -21141,6 +21542,10 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -21503,6 +21908,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -21787,6 +22195,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -22014,6 +22423,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -22149,6 +22561,10 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8,
+      17
+    ],
     "clusters": [
       "City"
     ]
@@ -22225,6 +22641,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -22395,6 +22812,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -22475,6 +22895,9 @@
         "page": "16, 25",
         "change": 100000
       }
+    ],
+    "cWards": [
+      23
     ],
     "clusters": [
       "City"
@@ -22678,6 +23101,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -22811,6 +23235,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -22887,6 +23314,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -22979,6 +23407,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -23213,6 +23642,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
@@ -23359,6 +23791,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      35
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -23462,6 +23897,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -23676,6 +24112,10 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      20
+    ],
     "clusters": [
       "City"
     ]
@@ -23860,6 +24300,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
@@ -24125,6 +24568,10 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -24254,6 +24701,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      8
+    ],
     "clusters": [
       "City"
     ]
@@ -24385,6 +24835,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -24524,6 +24975,7 @@
         "change": -800000
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -24752,6 +25204,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -24947,6 +25402,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      41
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -25095,6 +25553,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -25165,6 +25626,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -25348,6 +25810,7 @@
         "change": -2000000
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -25508,6 +25971,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -25639,6 +26105,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -25768,6 +26235,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -25836,6 +26304,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -25891,6 +26360,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -26089,6 +26559,7 @@
         "change": 658336
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -26272,6 +26743,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      21
+    ],
     "clusters": [
       "City"
     ]
@@ -26424,6 +26898,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8
+    ],
     "clusters": [
       "City"
     ]
@@ -26656,6 +27133,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -26810,6 +27290,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
@@ -26923,6 +27406,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      10
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -27086,6 +27572,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -27223,6 +27712,9 @@
         "page": "16, 21",
         "change": 5546234
       }
+    ],
+    "cWards": [
+      39
     ],
     "clusters": [
       "City"
@@ -27469,6 +27961,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
@@ -27562,6 +28057,9 @@
         "page": "17, 21",
         "change": 6333409
       }
+    ],
+    "cWards": [
+      20
     ],
     "clusters": [
       "City"
@@ -27851,6 +28349,9 @@
         "change": 260870
       }
     ],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -27992,6 +28493,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -28139,6 +28641,10 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -28252,6 +28758,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      45
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -28454,6 +28963,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      26
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -28575,6 +29087,9 @@
         "page": "131-132",
         "change": 456522
       }
+    ],
+    "cWards": [
+      39
     ],
     "clusters": [
       "City"
@@ -28798,6 +29313,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -28866,6 +29382,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -28936,6 +29455,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -28986,6 +29508,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -29115,6 +29638,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -29211,6 +29735,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      5
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -29460,6 +29987,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -29694,6 +30222,9 @@
         "change": 1434783
       }
     ],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -29872,6 +30403,9 @@
         "change": 5521217
       }
     ],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -30029,6 +30563,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -30395,6 +30932,9 @@
         "change": 396975
       }
     ],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -30620,6 +31160,9 @@
         "change": 12500000
       }
     ],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -30759,6 +31302,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      8
+    ],
     "clusters": [
       "City"
     ]
@@ -30870,6 +31416,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8
+    ],
     "clusters": [
       "City"
     ]
@@ -30981,6 +31530,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -31051,6 +31603,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -31121,6 +31676,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -31321,6 +31879,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      34
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -31447,6 +32008,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      35
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -31655,6 +32219,10 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      27,
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -31803,6 +32371,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -31908,6 +32479,9 @@
         "page": "17, 22",
         "change": 800000
       }
+    ],
+    "cWards": [
+      22
     ],
     "clusters": [
       "City"
@@ -32071,6 +32645,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -32233,6 +32810,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -32395,6 +32975,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -32504,6 +33087,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -32613,6 +33199,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -32840,6 +33429,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -32934,6 +33526,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -33189,6 +33784,10 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -33282,6 +33881,9 @@
         "page": "17, 21",
         "change": 3663433
       }
+    ],
+    "cWards": [
+      19
     ],
     "clusters": [
       "City"
@@ -33396,6 +33998,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      2
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -33517,6 +34122,9 @@
         "page": "131-132",
         "change": 1125000
       }
+    ],
+    "cWards": [
+      23
     ],
     "clusters": [
       "City"
@@ -33653,6 +34261,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -33764,6 +34375,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
@@ -33862,6 +34476,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      18
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -33939,6 +34556,7 @@
         "change": 3043478
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -34016,6 +34634,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      30
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -34238,6 +34859,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -34317,6 +34941,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -34612,6 +35239,9 @@
         "change": -1000000
       }
     ],
+    "cWards": [
+      26
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -34760,6 +35390,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -34906,6 +35539,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -35062,6 +35696,9 @@
         "change": 3869309
       }
     ],
+    "cWards": [
+      21
+    ],
     "clusters": [
       "City"
     ]
@@ -35210,6 +35847,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -35330,6 +35968,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      38
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -35470,6 +36111,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -35623,6 +36265,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -35899,6 +36544,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -36052,6 +36698,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -36176,6 +36825,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -36351,6 +37001,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -36499,6 +37152,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -36573,6 +37227,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -36683,6 +37340,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      20
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -36777,6 +37437,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -36888,6 +37551,10 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      20
+    ],
     "clusters": [
       "City"
     ]
@@ -37162,6 +37829,9 @@
         "change": 260870
       }
     ],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -37363,6 +38033,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -37519,6 +38192,7 @@
         "change": -2000000
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -37587,6 +38261,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -37727,6 +38404,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -37835,6 +38515,9 @@
         "page": "131-132",
         "change": -4000000
       }
+    ],
+    "cWards": [
+      18
     ],
     "clusters": [
       "Moletjie"
@@ -38009,6 +38692,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      16
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -38109,6 +38795,7 @@
         "change": 1778174
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -38253,6 +38940,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -38477,6 +39165,11 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -38717,6 +39410,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -38955,6 +39651,10 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      37,
+      10
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -39051,6 +39751,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -39244,6 +39947,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      11
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -39498,6 +40204,10 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      37,
+      10
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -39727,6 +40437,10 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -39793,6 +40507,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      20
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -39962,6 +40679,9 @@
         "page": "131-132",
         "change": 195492
       }
+    ],
+    "cWards": [
+      39
     ],
     "clusters": [
       "City"
@@ -40163,6 +40883,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -40460,6 +41181,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -40572,6 +41294,10 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      37,
+      10
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -40655,6 +41381,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -40749,6 +41478,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -40937,6 +41669,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      27
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -41048,6 +41783,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -41169,6 +41907,9 @@
         "page": "131-132",
         "change": 391304
       }
+    ],
+    "cWards": [
+      39
     ],
     "clusters": [
       "City"
@@ -41373,6 +42114,9 @@
         "change": -1000000
       }
     ],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -41466,6 +42210,9 @@
         "page": "6, 8, 22",
         "change": 14347826
       }
+    ],
+    "cWards": [
+      8
     ],
     "clusters": [
       "City"
@@ -41647,6 +42394,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -41727,6 +42477,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -41930,6 +42683,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -42337,6 +43091,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -42487,6 +43244,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -42675,6 +43435,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -42939,6 +43700,11 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      11,
+      12,
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -43020,6 +43786,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -43184,6 +43951,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -43414,6 +44184,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -43684,6 +44457,10 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      1,
+      20
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -43782,6 +44559,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -43939,6 +44717,11 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -44065,6 +44848,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -44155,6 +44939,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -44559,6 +45344,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -44858,6 +45646,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -45177,6 +45968,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -45389,6 +46183,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -45463,6 +46258,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -45554,6 +46350,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -45731,6 +46530,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -45904,6 +46706,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -46384,6 +47187,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -46517,6 +47323,7 @@
         "change": -2000000
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -46614,6 +47421,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -46747,6 +47555,10 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8,
+      17
+    ],
     "clusters": [
       "City"
     ]
@@ -46858,6 +47670,10 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8,
+      17
+    ],
     "clusters": [
       "City"
     ]
@@ -46928,6 +47744,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8
+    ],
     "clusters": [
       "City"
     ]
@@ -47121,6 +47940,9 @@
         "change": -1000000
       }
     ],
+    "cWards": [
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -47201,6 +48023,9 @@
         "page": "16, 21",
         "change": 319343
       }
+    ],
+    "cWards": [
+      14
     ],
     "clusters": [
       "Seshego"
@@ -47313,6 +48138,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -47422,6 +48250,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -47693,6 +48522,11 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      20,
+      6,
+      23
+    ],
     "clusters": [
       "Mankweng",
       "City"
@@ -47807,6 +48641,10 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      38,
+      36
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -48084,6 +48922,9 @@
         "change": 800000
       }
     ],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -48296,6 +49137,10 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      27,
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -48428,6 +49273,9 @@
         "page": "131-132",
         "change": -1500000
       }
+    ],
+    "cWards": [
+      25
     ],
     "clusters": [
       "Mankweng"
@@ -48641,6 +49489,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      26
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -48864,6 +49715,7 @@
         "change": 8695652
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -49201,6 +50053,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -49394,6 +50249,10 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      20
+    ],
     "clusters": [
       "City"
     ]
@@ -49540,6 +50399,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -49830,6 +50690,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -50086,6 +50947,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -50344,6 +51208,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -50466,6 +51333,10 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      20
+    ],
     "clusters": [
       "City"
     ]
@@ -50542,6 +51413,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -50714,6 +51586,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -50784,6 +51659,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      45
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -50930,6 +51808,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -51139,6 +52020,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -51215,6 +52099,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -51398,6 +52283,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -51474,6 +52362,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      9
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -51741,6 +52632,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -51924,6 +52816,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -52157,6 +53052,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -52423,6 +53321,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      41
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -52560,6 +53461,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -52760,6 +53664,9 @@
         "change": 3108898
       }
     ],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -52873,6 +53780,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      45
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -52993,6 +53903,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -53184,6 +54095,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      45
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -53304,6 +54218,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      35
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -53487,6 +54404,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      45
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -53753,6 +54673,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -54053,6 +54976,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -54241,6 +55165,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -54385,6 +55312,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -54575,6 +55505,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -54738,6 +55671,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -54995,6 +55931,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      9
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -55313,6 +56252,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -55623,6 +56565,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -55797,6 +56742,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -56099,6 +57047,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -56357,6 +57308,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      1
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -56728,6 +57682,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      1
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -56860,6 +57817,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -56972,6 +57930,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -57288,6 +58247,7 @@
         "change": 11000000
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -57391,6 +58351,10 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      5,
+      3
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -57461,6 +58425,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -57767,6 +58732,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      18
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -58048,6 +59016,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -58350,6 +59321,9 @@
         "page": "131-132",
         "change": -2137325
       }
+    ],
+    "cWards": [
+      5
     ],
     "clusters": [
       "Molepo/Chuene/Maja"
@@ -58666,6 +59640,10 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      27,
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -58762,6 +59740,10 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      27,
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -59071,6 +60053,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -59453,6 +60438,9 @@
         "change": 2000000
       }
     ],
+    "cWards": [
+      3
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -59648,6 +60636,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -59991,6 +60982,9 @@
         "change": 5000000
       }
     ],
+    "cWards": [
+      36
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -60273,6 +61267,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      35
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -60539,6 +61536,9 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      41
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -60814,6 +61814,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      9
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -61165,6 +62168,9 @@
         "change": 2000000
       }
     ],
+    "cWards": [
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -61473,6 +62479,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      10
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -61610,6 +62619,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -61875,6 +62885,7 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -62178,6 +63189,7 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -62285,6 +63297,10 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -62411,6 +63427,11 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      11,
+      12,
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -62630,6 +63651,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -62847,6 +63871,9 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -62979,6 +64006,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      36
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -63111,6 +64141,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      41
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -63249,6 +64282,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      9
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -63383,6 +64419,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -63521,6 +64560,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -63659,6 +64701,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -63760,6 +64805,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      36
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -63904,6 +64952,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      5
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -64042,6 +65093,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      11
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -64176,6 +65230,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      41
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -64277,6 +65334,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -64409,6 +65469,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      10
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -64510,6 +65573,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -64642,6 +65708,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -64780,6 +65849,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -64912,6 +65984,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -65044,6 +66119,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -65176,6 +66254,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      5
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -65320,6 +66401,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -65458,6 +66542,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -65598,6 +66685,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -65659,6 +66749,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      11
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -65720,6 +66813,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      16
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -65781,6 +66877,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -65842,6 +66941,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      36
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -65903,6 +67005,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      36
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -65964,6 +67069,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      33
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -66025,6 +67133,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      41
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -66086,6 +67197,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      7
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -66147,6 +67261,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      16
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -66208,6 +67325,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      16
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -66269,6 +67389,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
@@ -66330,6 +67453,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      38
+    ],
     "clusters": [
       "Moletjie"
     ]
@@ -66387,6 +67513,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -66446,6 +67573,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -66586,6 +67716,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -66726,6 +67859,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
@@ -66823,6 +67959,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
@@ -66880,6 +68019,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
@@ -66974,6 +68116,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
@@ -67108,6 +68253,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -67202,6 +68350,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -67296,6 +68447,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -67375,6 +68527,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -67505,6 +68658,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -67630,6 +68784,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
@@ -67727,6 +68884,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -67824,6 +68984,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -67964,6 +69127,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -68125,6 +69291,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -68230,6 +69399,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -68357,6 +69529,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      20
+    ],
     "clusters": [
       "City"
     ]
@@ -68595,6 +69770,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
@@ -68709,6 +69887,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -68892,6 +70073,9 @@
         "change": -135000000
       }
     ],
+    "cWards": [
+      21
+    ],
     "clusters": [
       "City"
     ]
@@ -68995,6 +70179,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      21
+    ],
     "clusters": [
       "City"
     ]
@@ -69141,6 +70328,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
@@ -69257,6 +70447,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -69413,6 +70606,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -69514,6 +70708,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
@@ -69648,6 +70845,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -69780,6 +70978,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -69875,6 +71074,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      20
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -70015,6 +71217,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      41
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -70149,6 +71354,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -70277,6 +71485,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -70417,6 +71628,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -70557,6 +71771,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -70685,6 +71902,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -70819,6 +72039,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -70880,6 +72103,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -71006,6 +72230,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -71149,6 +72374,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -71277,6 +72505,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      20
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -71405,6 +72636,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -71605,6 +72839,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -71733,6 +72970,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
@@ -71861,6 +73101,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -71989,6 +73232,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -72130,6 +73376,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -72226,6 +73475,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -72333,6 +73583,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -72442,6 +73695,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -72551,6 +73807,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      34
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -72664,6 +73923,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -72773,6 +74035,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
@@ -72895,6 +74160,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -72996,6 +74262,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -73103,6 +74370,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -73151,6 +74419,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -73203,6 +74472,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -73251,6 +74521,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -73299,6 +74570,7 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
@@ -73351,6 +74623,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      34
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -73405,6 +74680,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
@@ -73459,6 +74737,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      15
+    ],
     "clusters": [
       "Moletjie"
     ]

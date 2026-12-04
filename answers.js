@@ -57,7 +57,7 @@ const Answers = (() => {
       // Ward numbers repeat between municipalities: ask which one.
       if (codes.length > 1) return { ambiguousWard: w, codes };
       return { label: "ward " + w + (muniLabel ? ", " + muniLabel : codes.length && liveMunis().length > 1 ? ", " + muniOf(codes[0]).name : ""),
-        link: withM({ ward: w }, codes[0]), list, wards: [w], muni: codes[0] || "" };
+        link: withM({ ward: w }, codes[0]), list, wards: [w], muni: codes[0] || "", askedWard: w };
     }
     const nq = norm(q);
     for (const c of window.CLUSTERS || []) {
@@ -218,7 +218,10 @@ const Answers = (() => {
     const people = (window.PEOPLE_BY_MUNI || {})[s.muni] || window.PEOPLE || { councillors: {}, officials: [] };
     const muniName = (muniOf(s.muni) || {}).name || "Polokwane";
     const body = [], sources = [];
-    const wards = s.wards.filter((w) => people.councillors[String(w)]).sort((a, b) => a - b).slice(0, 8);
+    // "Councillor for ward 30" means today's ward 30. Otherwise use the wards the
+    // projects are in on the boundaries councillors were elected on.
+    const want = s.askedWard ? [s.askedWard] : [...new Set(s.list.flatMap((p) => p.cWards || [...projectWards(p)]))];
+    const wards = want.filter((w) => people.councillors[String(w)]).sort((a, b) => a - b).slice(0, 8);
     for (const w of wards) { const c = people.councillors[String(w)]; body.push(`<b>Ward ${w} councillor:</b> ${esc(c.councillor)}${c.party ? ` (${esc(c.party)})` : ""}`); sources.push(src(c.source_label, c.source_url)); }
     const roles = people.officials.filter((o) => o.implementer === muniName + " Municipality" && /mayor|municipal manager/i.test(o.role));
     for (const o of roles) { body.push(`<b>${esc(o.role)}:</b> ${esc(o.name)}`); sources.push(src(o.source_label, o.source_url)); }
@@ -282,6 +285,9 @@ const Answers = (() => {
     if (!s) return { html: `<p class="ans-lead">Which area do you mean? Add a village, area or ward, for example: <i>"Is money well spent in Mankweng?"</i> or <i>"Which projects are late in ward 32?"</i></p>` };
     if (!s.list.length) return { html: `<p class="ans-lead">We couldn't find projects for "${esc(s.label)}". Try another spelling, a nearby village or the ward number.</p>` };
     const r = RUN[intent](s);
+    // Ward numbers in the documents are the ones from before the November 2026 redraw.
+    if (s.askedWard && intent !== "who_resp" && (muniOf(s.muni) || {}).wardsRedrawn !== false)
+      r.body.push("<i>Ward numbers follow the budget documents, which still use the wards drawn before the November 2026 elections.</i>");
     const seen = new Set();
     const srcs = r.sources.filter((x) => x && !seen.has(x.url + x.label) && seen.add(x.url + x.label)).slice(0, 6);
     const mapHref = "map.html?" + new URLSearchParams(s.link);
