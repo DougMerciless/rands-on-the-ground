@@ -25,7 +25,7 @@ Without a key, the page uses a free map instead: [Leaflet](https://leafletjs.com
 
 ## Run it locally
 
-You can open `index.html` directly: the data is also in `data/projects.js`, so it works from `file://`. Google Maps may refuse a `file://` page if your key has referrer restrictions, so a local server is still the most reliable way:
+You can open `index.html` directly: the data files are scripts (`data/munis.js`, `data/m/*.js`), so it works from `file://`. Google Maps may refuse a `file://` page if your key has referrer restrictions, so a local server is still the most reliable way:
 
 ```bash
 cd rands-on-the-ground
@@ -47,17 +47,29 @@ style.css               styles (light and dark mode)
 app.js                  map, filters, list and detail panel
 data/projects.csv       one row per project (edit this)
 data/budget_lines.csv   one row per budget year or funding source (edit this)
-data/projects.json      generated data file
-data/projects.js        the same data as a script, so the page works from file:// (without history and sources)
-data/details.js         budget history and source links per project; the page loads it after the map (generated)
+data/municipalities.csv Limpopo's 22 local municipalities: code (MDB, e.g. LIM354), name, district, live/coming, budget years
+data/projects.json      every project in one file (generated)
+data/munis.js           list of municipalities and which projects each has; every page loads it (generated)
+data/m/<code>.js        one municipality's projects, as a script (generated)
+data/m/<code>.wards.js  its ward boundaries (generated)
+data/m/<code>.details.js its history, sources, awards, spending, reasons and people; loaded when needed (generated)
 data/history.csv        what each budget or plan document said about each project, over time (optional)
 data/routes.geojson     road lines for road projects, from OpenStreetMap (optional)
-data/wards.geojson      boundaries of all 45 Polokwane wards (Municipal Demarcation Board, 2020/21 wards)
-data/clusters.csv       Polokwane's clusters and the wards in each (cluster,wards,source)
-data/wards.js           the same boundaries as a script (generated)
+data/wards/<code>.geojson ward boundaries per municipality (Municipal Demarcation Board; property "ward")
+data/clusters.csv       each municipality's clusters and the wards in each (municipality,cluster,wards,source)
 data/excluded.csv       projects checked and left out, with the reason (not shown on the map)
-tools/build_data.py     builds projects.json from the two CSVs
+tools/build_data.py     checks the CSVs and builds every generated data file
 ```
+
+## Add a municipality
+
+1. In `data/municipalities.csv`, set its `status` to `live` and fill in `fy` (the budget year the totals show) and `change_fy` (the year whose adjustments budget gives "added" and "cut").
+2. Add its ward boundaries as `data/wards/<code>.geojson`, one feature per ward with a `ward` number property (Municipal Demarcation Board data).
+3. Add its projects to `data/projects.csv` with its code in the `municipality` column. Project ids must be unique across all municipalities, so start them with a short prefix (for example `lnm-` for Lepelle-Nkumpi).
+4. Optional: its clusters in `data/clusters.csv` and councillors in `data/councillors.csv`, both with the `municipality` column.
+5. Run `python3 tools/build_data.py`. The landing page, search, answers and the map switcher pick it up.
+
+The map shows one municipality at a time: `map.html?m=LIM354`. Links without `m` open the municipality of the linked project, or the default one.
 
 ## Add or change projects
 

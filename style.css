@@ -777,3 +777,7 @@ a.strip-brand { color: inherit; text-decoration: none; }
 .more-reasons { margin-top: 6px; font: 13.5px/1.45 var(--serif); }
 .more-reasons summary { cursor: pointer; color: var(--fund); font-weight: 600; }
 .more-reasons ul { margin-top: 6px; }
+
+/* Municipality switcher in the map header */
+.muni-switch { border: 1px solid var(--line); background: var(--panel); border-radius: var(--radius-full); padding: 6px 12px; font: 600 13px var(--serif); cursor: pointer; }
+@media (pointer: coarse) { .muni-switch { min-height: 44px; } }

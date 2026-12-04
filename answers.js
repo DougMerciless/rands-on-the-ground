@@ -42,34 +42,50 @@ const Answers = (() => {
   }
 
   // Find the place the question is about: a ward, a cluster, or village/project words.
-  function scope(q, projects) {
+  const liveMunis = () => (window.MUNIS || []).filter((m) => m.status === "live");
+  const muniOf = (code) => liveMunis().find((m) => m.code === code);
+  // The one municipality all these projects are in, or "" when they span several.
+  const commonMuni = (list) => { const c = [...new Set(list.map((p) => p.muni))]; return c.length === 1 ? c[0] : ""; };
+  const withM = (link, code) => (code ? { m: code, ...link } : link);
+
+  function scope(q, projects, muniLabel) {
     const ward = q.match(/\bward\s*(\d{1,2})\b/i);
     if (ward) {
       const w = +ward[1];
-      return { label: "ward " + w, link: { ward: w }, list: projects.filter((p) => projectWards(p).has(w)), wards: [w] };
+      const list = projects.filter((p) => projectWards(p).has(w));
+      const codes = [...new Set(list.map((p) => p.muni))];
+      // Ward numbers repeat between municipalities: ask which one.
+      if (codes.length > 1) return { ambiguousWard: w, codes };
+      return { label: "ward " + w + (muniLabel ? ", " + muniLabel : codes.length && liveMunis().length > 1 ? ", " + muniOf(codes[0]).name : ""),
+        link: withM({ ward: w }, codes[0]), list, wards: [w], muni: codes[0] || "" };
     }
     const nq = norm(q);
     for (const c of window.CLUSTERS || []) {
       if (nq.includes(norm(c.name))) {
-        return { label: c.name, link: { cluster: c.name }, list: projects.filter((p) => (p.clusters || []).includes(c.name)), wards: c.wards };
+        const list = projects.filter((p) => (!c.muni || p.muni === c.muni) && (p.clusters || []).includes(c.name));
+        return { label: c.name, link: withM({ cluster: c.name }, c.muni), list, wards: c.wards, muni: c.muni || commonMuni(list) };
       }
     }
     const tokens = nq.trim().split(" ").filter((t) => t.length > 2 && !STOP.has(t));
     const place = tokens.filter((t) => !GENERIC.has(t));
     const use = place.length ? place : tokens;
-    // No place named: answer for everything on the map.
-    if (!use.length) return { label: "Polokwane (all projects)", link: {}, list: projects, wards: [] };
+    // No place named: answer for everything (in the named municipality, if any).
+    if (!use.length) {
+      const code = commonMuni(projects);
+      return { label: muniLabel || (code ? muniOf(code).name : "all the municipalities on this site"), link: withM({}, code), list: projects, wards: [], muni: code };
+    }
     const idx = index(projects);
     let list = idx.filter((e) => use.every((t) => e.hay.includes(" " + t))).map((e) => e.p);
     if (!list.length) {
       const longest = use.slice().sort((a, b) => b.length - a.length)[0];
       list = idx.filter((e) => e.hay.includes(" " + longest)).map((e) => e.p);
     }
-    if (!list.length) return { label: use.join(" "), list: [], link: { q: use.join(" ") }, wards: [] };
+    if (!list.length) return { label: use.join(" "), list: [], link: { q: use.join(" ") }, wards: [], muni: "" };
     const words = q.replace(/[?.!,]/g, " ").split(/\s+/).filter((w) => use.includes(norm(w).trim()));
     const label = words.length ? words.map((w) => w[0].toUpperCase() + w.slice(1)).join(" ") : use.join(" ");
     const wards = [...new Set(list.flatMap((p) => [...projectWards(p)]))];
-    return { label, link: { q: use.join(" ") }, list, wards };
+    const code = commonMuni(list);
+    return { label, link: withM({ q: use.join(" ") }, code), list, wards, muni: code };
   }
 
   // ---------- facts about a set of projects ----------
@@ -96,7 +112,7 @@ const Answers = (() => {
     return Math.min(1, Math.max(0, (d - start) / (365 * 864e5)));
   }
   const pct = (a, b) => (b > 0 ? Math.round((100 * a) / b) : null);
-  const projLink = (p) => `<a href="map.html?p=${encodeURIComponent(p.id)}">${esc(p.short || p.name)}</a>`;
+  const projLink = (p) => `<a href="map.html?${p.muni ? "m=" + p.muni + "&" : ""}p=${encodeURIComponent(p.id)}">${esc(p.short || p.name)}</a>`;
   const src = (label, url, page) => (url ? { label: label + (page ? ", p." + page : ""), url } : null);
 
   // ---------- answers ----------
@@ -199,11 +215,12 @@ const Answers = (() => {
   }
 
   function whoResp(s) {
-    const people = window.PEOPLE || { councillors: {}, officials: [] };
+    const people = (window.PEOPLE_BY_MUNI || {})[s.muni] || window.PEOPLE || { councillors: {}, officials: [] };
+    const muniName = (muniOf(s.muni) || {}).name || "Polokwane";
     const body = [], sources = [];
     const wards = s.wards.filter((w) => people.councillors[String(w)]).sort((a, b) => a - b).slice(0, 8);
     for (const w of wards) { const c = people.councillors[String(w)]; body.push(`<b>Ward ${w} councillor:</b> ${esc(c.councillor)}${c.party ? ` (${esc(c.party)})` : ""}`); sources.push(src(c.source_label, c.source_url)); }
-    const roles = people.officials.filter((o) => o.implementer === "Polokwane Municipality" && /mayor|municipal manager/i.test(o.role));
+    const roles = people.officials.filter((o) => o.implementer === muniName + " Municipality" && /mayor|municipal manager/i.test(o.role));
     for (const o of roles) { body.push(`<b>${esc(o.role)}:</b> ${esc(o.name)}`); sources.push(src(o.source_label, o.source_url)); }
     return { lead: `Who answers for projects in ${esc(s.label)}. Each project's page also names the department head responsible.`, body, sources };
   }
@@ -249,7 +266,19 @@ const Answers = (() => {
   function answer(q, projects) {
     const t = q.trim().toLowerCase();
     const intent = (INTENTS.find(([, re]) => re.test(t)) || ["value"])[0];
-    const s = scope(q, projects);
+    // A municipality named in the question limits the answer to it.
+    let named = null, rest = q;
+    for (const m of liveMunis()) {
+      const re = new RegExp("\\b" + m.name.replace(/[-\s]+/g, "[-\\s]+") + "(\\s+(local\\s+)?municipality)?\\b", "i");
+      if (re.test(rest)) { named = m; rest = rest.replace(re, " "); }
+    }
+    const pool = named ? projects.filter((p) => p.muni === named.code) : projects;
+    const s = scope(rest, pool, named ? named.name : "");
+    if (s && s.ambiguousWard) {
+      const opts = s.codes.map((c) => { const m = muniOf(c); const qq = q.replace(/\?\s*$/, "") + " in " + m.name + "?";
+        return `<a href="?ask=${encodeURIComponent(qq)}">${esc(m.name)}</a>`; }).join(" or ");
+      return { html: `<p class="ans-lead">There is a ward ${s.ambiguousWard} in more than one municipality. Which one: ${opts}?</p>` };
+    }
     if (!s) return { html: `<p class="ans-lead">Which area do you mean? Add a village, area or ward, for example: <i>"Is money well spent in Mankweng?"</i> or <i>"Which projects are late in ward 32?"</i></p>` };
     if (!s.list.length) return { html: `<p class="ans-lead">We couldn't find projects for "${esc(s.label)}". Try another spelling, a nearby village or the ward number.</p>` };
     const r = RUN[intent](s);

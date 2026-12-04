@@ -803,6 +803,7 @@ function readUrl() {
 function writeUrl() {
   const u = new URLSearchParams(location.search);
   const set = (k, v) => (v ? u.set(k, v) : u.delete(k));
+  set("m", window.MUNI_CODE || "");
   set("p", state.selected);
   set("q", state.q);
   set("status", [...state.status].join(","));
@@ -816,6 +817,7 @@ function writeUrl() {
 
 function projectUrl(id) {
   const u = new URLSearchParams();
+  if (window.MUNI_CODE) u.set("m", window.MUNI_CODE);
   u.set("p", id);
   return location.origin + location.pathname + "?" + u;
 }
@@ -1316,7 +1318,25 @@ async function initBackend() {
   }
 }
 
+// ---------- municipality: name in the header, switcher when there are several ----------
+function initMuni() {
+  const m = window.MUNI;
+  if (!m) return;
+  if ($("muniName")) $("muniName").textContent = `${m.name} · ${m.district} District`;
+  if ($("muniKicker")) $("muniKicker").textContent = `${m.name} · all ${m.wards} wards`;
+  document.title = `${m.name} · Rands on the Ground`;
+  const live = (window.MUNIS || []).filter((x) => x.status === "live");
+  if (live.length < 2) return;
+  const sel = document.createElement("select");
+  sel.className = "muni-switch";
+  sel.setAttribute("aria-label", "Choose a municipality");
+  sel.innerHTML = live.map((x) => `<option value="${x.code}" ${x.code === m.code ? "selected" : ""}>${esc(x.name)}</option>`).join("");
+  sel.onchange = () => { location.href = "map.html?m=" + sel.value; };
+  document.querySelector(".strip-controls")?.prepend(sel);
+}
+
 // ---------- boot ----------
+initMuni();
 initNavigation();
 initMode();
 
