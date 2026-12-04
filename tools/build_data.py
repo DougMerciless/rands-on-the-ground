@@ -1,17 +1,19 @@
 #!/usr/bin/env python3
-"""Build data/projects.json from the two CSV files.
+"""Build the site's data files from the CSV files.
 
 Edit the CSVs in a spreadsheet, then run:
     python3 tools/build_data.py
 
-data/projects.csv      one row per project
+data/municipalities.csv  one row per municipality: code (MDB, e.g. LIM354), name, district,
+                         status (live or coming), fy and change_fy for live ones
+data/wards/<code>.geojson  ward boundaries per municipality (property "ward" = ward number)
+data/projects.csv      one row per project; `municipality` = code from municipalities.csv
 data/budget_lines.csv  one row per year or funding source, linked by project_id
 data/history.csv       optional: what each budget or plan document said, over time
 data/routes.geojson    optional: road lines, one feature per project (properties.project_id)
-data/wards.geojson     ward boundaries (Municipal Demarcation Board, 2020/21 wards)
-data/clusters.csv      optional: Polokwane's clusters and their wards (cluster,wards,source)
+data/clusters.csv      optional: each municipality's clusters (areas) and their wards (municipality,cluster,wards,source)
 data/contracts.csv     optional: who each project was awarded to, one row per award, with source and page
-data/councillors.csv   optional: ward councillor per ward, with source
+data/councillors.csv   optional: ward councillor per municipality and ward, with source
 data/spending.csv      optional: money spent to a date per project (period_end, spent, budget), with source
 data/budget_change_reasons.csv optional: why a budget went up, down or moved, as stated
 data/delay_reasons.csv optional: why a project is behind target, as the publisher states it
@@ -21,6 +23,11 @@ A project with no lat/lon and no route, in exactly one ward, gets a "ward" pin:
 a point inside that ward. Pins in the same ward are spread out so they don't stack.
 
 Amounts are rands excluding VAT. Leave `adjusted` empty for planned years.
+
+Output: data/munis.js (the list of municipalities, loaded by every page) and, per
+live municipality, data/m/<code>.js (projects), data/m/<code>.wards.js (boundaries)
+and data/m/<code>.details.js (history, sources, awards, spending, reasons, people).
+data/projects.json holds every project, for anyone who wants the whole dataset.
 """
 import csv
 import hashlib
@@ -140,7 +147,7 @@ def place_ward_pins(projects, wards):
 def stamp_versions():
     """Add ?v=<hash> to the files the pages load, so browsers fetch a new copy
     after each change instead of mixing a cached app.js with new data."""
-    files = ["style.css", "shared.js", "app.js", "landing.js", "answers.js", "data/projects.js", "data/wards.js"]
+    files = ["style.css", "shared.js", "app.js", "landing.js", "answers.js", "data/munis.js"]
     digest = hashlib.sha1(b"".join((ROOT / f).read_bytes() for f in files)).hexdigest()[:8]
     for page in ("index.html", "map.html", "about.html"):
         path = ROOT / page
@@ -150,8 +157,29 @@ def stamp_versions():
         path.write_text(html, encoding="utf-8")
 
 
+def load_munis():
+    munis = {}
+    with open(DATA / "municipalities.csv", newline="", encoding="utf-8") as f:
+        for i, row in enumerate(csv.DictReader(f), start=2):
+            m = {k: (row.get(k) or "").strip() for k in ("code", "name", "district", "status", "fy", "change_fy", "website")}
+            if not re.fullmatch(r"[A-Z]{2,3}\d{3}", m["code"]):
+                sys.exit(f"municipalities.csv line {i}: code must look like LIM354, got {m['code']!r}")
+            if m["status"] not in ("live", "coming"):
+                sys.exit(f"municipalities.csv line {i}: status must be live or coming")
+            if m["status"] == "live":
+                if not (m["fy"] and m["change_fy"]):
+                    sys.exit(f"municipalities.csv line {i}: a live municipality needs fy and change_fy")
+                wpath = DATA / "wards" / f"{m['code']}.geojson"
+                if not wpath.exists():
+                    sys.exit(f"municipalities.csv line {i}: a live municipality needs {wpath.relative_to(ROOT)}")
+                m["wards"] = json.loads(wpath.read_text(encoding="utf-8"))
+            munis[m["code"]] = m
+    return munis
+
+
 def main():
-    wards = json.loads((DATA / "wards.geojson").read_text(encoding="utf-8"))
+    munis = load_munis()
+    live = {c: m for c, m in munis.items() if m["status"] == "live"}
     projects = {}
     with open(DATA / "projects.csv", newline="", encoding="utf-8") as f:
         for i, row in enumerate(csv.DictReader(f), start=2):
@@ -174,8 +202,13 @@ def main():
             pin = (row.get("pin") or "").strip()
             if pin and pin not in PINS:
                 sys.exit(f"{where}: pin must be one of {sorted(PINS)} or empty, got {pin!r}")
+            mc = (row.get("municipality") or "").strip()
+            if mc not in live:
+                sys.exit(f"{where}: municipality must be a live code from municipalities.csv, got {mc!r}")
+            wards = live[mc]["wards"]
             projects[pid] = {
                 "id": pid,
+                "muni": mc,
                 "name": row["name"].strip(),
                 "short": (row.get("short") or "").strip(),
                 "sector": (row.get("sector") or "Other").strip(),
@@ -238,10 +271,11 @@ def main():
             if p["lat"] is None:
                 # No pin given: put it on the middle of the longest line.
                 y, x = max(route, key=len)[len(max(route, key=len)) // 2]
-                p["lat"], p["lon"], p["mapWard"] = y, x, ward_at(wards, y, x)
+                p["lat"], p["lon"], p["mapWard"] = y, x, ward_at(live[p["muni"]]["wards"], y, x)
             p["pin"] = "route"
 
-    place_ward_pins(projects, wards)
+    for code, m in live.items():
+        place_ward_pins({k: p for k, p in projects.items() if p["muni"] == code}, m["wards"])
 
     hist = DATA / "history.csv"
     if hist.exists():
@@ -355,16 +389,20 @@ def main():
                 projects[pid]["budgetReasons"].append(rec)
 
     # Who is accountable: ward councillors and office holders, by role.
-    people = {"councillors": {}, "officials": []}
+    councillors = {code: {} for code in live}
+    officials = []
     cpath_people = DATA / "councillors.csv"
     if cpath_people.exists():
         with open(cpath_people, newline="", encoding="utf-8") as f:
             for i, row in enumerate(csv.DictReader(f), start=2):
                 where = f"councillors.csv line {i}"
                 w = (row.get("ward") or "").strip()
+                mc = (row.get("municipality") or "").strip()
+                if mc not in live:
+                    sys.exit(f"{where}: municipality must be a live code, got {mc!r}")
                 if not w.isdigit() or not (row.get("councillor") or "").strip() or not (row.get("source_url") or "").strip():
                     sys.exit(f"{where}: needs a ward number, a councillor and a source_url")
-                people["councillors"][w] = {k: (row.get(k) or "").strip() for k in
+                councillors[mc][w] = {k: (row.get(k) or "").strip() for k in
                                             ("councillor", "party", "term", "source_label", "source_url", "checked")}
     opath = DATA / "officials.csv"
     if opath.exists():
@@ -379,46 +417,69 @@ def main():
                 if rec["implementer"] not in implementers:
                     print(f"warning: {where}: no project has implementer {rec['implementer']!r}")
                 rec["sectors"] = [x.strip() for x in rec["sectors"].split(";") if x.strip()]
-                people["officials"].append(rec)
+                officials.append(rec)
 
     # Clusters: each project gets the clusters its wards (or its pin's ward) fall in.
-    clusters = []
+    clusters = {code: [] for code in live}
     cpath = DATA / "clusters.csv"
     if cpath.exists():
         with open(cpath, newline="", encoding="utf-8") as f:
             for i, row in enumerate(csv.DictReader(f), start=2):
                 name = (row.get("cluster") or "").strip()
+                mc = (row.get("municipality") or "").strip()
                 wards_in = parse_wards(row.get("wards"))
-                if not name or not wards_in:
-                    sys.exit(f"clusters.csv line {i}: needs a cluster name and its wards")
-                clusters.append({"name": name, "wards": sorted(wards_in), "source": (row.get("source") or "").strip()})
+                if mc not in live or not name or not wards_in:
+                    sys.exit(f"clusters.csv line {i}: needs a live municipality code, a cluster name and its wards")
+                clusters[mc].append({"name": name, "wards": sorted(wards_in), "source": (row.get("source") or "").strip()})
     for p in projects.values():
         ws = parse_wards(p["ward"]) | ({p["mapWard"]} if p["mapWard"] else set())
-        p["clusters"] = [c["name"] for c in clusters if ws & set(c["wards"])]
-
-    (DATA / "wards.js").write_text("window.WARDS = " + json.dumps(wards, separators=(",", ":")) + ";\n", encoding="utf-8")
+        p["clusters"] = [c["name"] for c in clusters[p["muni"]] if ws & set(c["wards"])]
 
     out = DATA / "projects.json"
-    text = json.dumps(list(projects.values()), indent=2, ensure_ascii=False)
-    out.write_text(text, encoding="utf-8")
-    # The page loads data/projects.js first, without the budget history and
-    # source links. These are most of the data and only the detail panel uses
-    # them, so they go in data/details.js, which app.js loads after the map.
-    # Both are scripts, so index.html also works when opened from file://.
+    out.write_text(json.dumps(list(projects.values()), indent=2, ensure_ascii=False), encoding="utf-8")
+
+    # Per municipality: projects (loaded with the page), boundaries, and details
+    # (history, sources, awards, spending, reasons, people; loaded when needed).
+    # They are scripts, so the pages also work when opened from file://.
+    # Each file registers itself under its code, so a page can load several.
     DETAIL_KEYS = ("history", "sources", "contracts", "spending", "delays", "budgetReasons")
-    slim = [{k: v for k, v in p.items() if k not in DETAIL_KEYS}
-            | {"lastSeen": max((h["date"] for h in p["history"]), default="")} for p in projects.values()]
-    details = {p["id"]: {k: p[k] for k in DETAIL_KEYS} for p in projects.values()}
-    details_js = ("window.DETAILS = " + json.dumps(details, separators=(",", ":"), ensure_ascii=False) + ";\n"
-                  "window.PEOPLE = " + json.dumps(people, separators=(",", ":"), ensure_ascii=False) + ";\n")
-    (DATA / "details.js").write_text(details_js, encoding="utf-8")
-    details_url = "data/details.js?v=" + hashlib.sha1(details_js.encode("utf-8")).hexdigest()[:8]
-    compact = json.dumps(slim, separators=(",", ":"), ensure_ascii=False)
-    (DATA / "projects.js").write_text(
-        f"window.PROJECTS = {compact};\nwindow.CLUSTERS = {json.dumps(clusters, ensure_ascii=False)};\n"
-        f"window.DETAILS_URL = {json.dumps(details_url)};\n", encoding="utf-8")
+    js = lambda v: json.dumps(v, separators=(",", ":"), ensure_ascii=False)
+    digest = lambda text: hashlib.sha1(text.encode("utf-8")).hexdigest()[:8]
+    for old in (DATA / "m").glob("*.js"):
+        old.unlink()
+    (DATA / "m").mkdir(exist_ok=True)
+    index, project_muni = [], {}
+    for code, m in munis.items():
+        entry = {k: m[k] for k in ("code", "name", "district", "status", "website")}
+        if m["status"] == "live":
+            mine = [p for p in projects.values() if p["muni"] == code]
+            implementers = {p["implementer"] for p in mine}
+            people = {"councillors": councillors[code], "officials": [o for o in officials if o["implementer"] in implementers]}
+            details_js = (f"window.MUNI_DETAILS = window.MUNI_DETAILS || {{}};\n"
+                          f"window.MUNI_DETAILS[{js(code)}] = {{details: {js({p['id']: {k: p[k] for k in DETAIL_KEYS} for p in mine})}, "
+                          f"people: {js(people)}}};\n"
+                          f"window.DETAILS = window.MUNI_DETAILS[{js(code)}].details;\nwindow.PEOPLE = window.MUNI_DETAILS[{js(code)}].people;\n")
+            (DATA / "m" / f"{code}.details.js").write_text(details_js, encoding="utf-8")
+            wards_js = "window.WARDS = " + js(m["wards"]) + ";\n"
+            (DATA / "m" / f"{code}.wards.js").write_text(wards_js, encoding="utf-8")
+            meta = {"code": code, "name": m["name"], "district": m["district"], "fy": m["fy"], "changeFy": m["change_fy"],
+                    "wards": len(m["wards"]["features"])}
+            slim = [{k: v for k, v in p.items() if k not in DETAIL_KEYS}
+                    | {"lastSeen": max((h["date"] for h in p["history"]), default="")} for p in mine]
+            data_js = (f"window.MUNI_DATA = window.MUNI_DATA || {{}};\n"
+                       f"window.MUNI_DATA[{js(code)}] = {{muni: {js(meta)}, projects: {js(slim)}, clusters: {js(clusters[code])}, "
+                       f"detailsUrl: {js(f'data/m/{code}.details.js?v=' + digest(details_js))}}};\n")
+            (DATA / "m" / f"{code}.js").write_text(data_js, encoding="utf-8")
+            entry |= {"fy": m["fy"], "changeFy": m["change_fy"], "projects": len(mine), "wards": meta["wards"],
+                      "dataUrl": f"data/m/{code}.js?v={digest(data_js)}", "wardsUrl": f"data/m/{code}.wards.js?v={digest(wards_js)}"}
+            project_muni[code] = [p["id"] for p in mine]
+        index.append(entry)
+    (DATA / "munis.js").write_text(
+        f"window.MUNIS = {js(index)};\nwindow.DEFAULT_MUNI = {js(next(iter(live)))};\nwindow.PROJECT_MUNI = {js(project_muni)};\n",
+        encoding="utf-8")
     stamp_versions()
-    print(f"Wrote {len(projects)} projects to {out.relative_to(ROOT)}, data/projects.js and data/details.js")
+    print(f"Wrote {len(projects)} projects in {len(live)} live municipalit{'y' if len(live) == 1 else 'ies'} "
+          f"to data/munis.js, data/m/ and {out.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
