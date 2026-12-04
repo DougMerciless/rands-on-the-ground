@@ -1,20 +1,18 @@
 // Landing page: one search box that jumps into the map, the headline figures,
-// and the list of municipalities. Reads data/projects.js; money rules come from shared.js.
+// and the list of municipalities. Reads every live municipality's data/m/<code>.js
+// (combined into window.PROJECTS and window.CLUSTERS by index.html); money rules come from shared.js.
 
 const projects = window.PROJECTS || [];
 const clusters = window.CLUSTERS || [];
 const $ = (id) => document.getElementById(id);
 const mapLink = (params) => "map.html" + (params ? "?" + new URLSearchParams(params) : "");
 
-// Limpopo's 22 local municipalities by district. Only those with data link to the map.
-const LIVE = { Polokwane: projects.length };
-const DISTRICTS = [
-  ["Capricorn", ["Polokwane", "Blouberg", "Molemole", "Lepelle-Nkumpi"]],
-  ["Vhembe", ["Thulamela", "Makhado", "Musina", "Collins Chabane"]],
-  ["Mopani", ["Greater Tzaneen", "Greater Giyani", "Greater Letaba", "Ba-Phalaborwa", "Maruleng"]],
-  ["Sekhukhune", ["Fetakgomo Tubatse", "Elias Motsoaledi", "Ephraim Mogale", "Makhuduthamaga"]],
-  ["Waterberg", ["Mogalakwena", "Lephalale", "Bela-Bela", "Modimolle-Mookgophong", "Thabazimbi"]],
-];
+// Limpopo's local municipalities (data/municipalities.csv). Only live ones link to the map.
+const MUNIS = window.MUNIS || [];
+const LIVE = MUNIS.filter((m) => m.status === "live");
+const muniName = (code) => (MUNIS.find((m) => m.code === code) || {}).name || code;
+const severalLive = LIVE.length > 1;
+const DISTRICTS = [...new Set(MUNIS.map((m) => m.district))].map((d) => [d, MUNIS.filter((m) => m.district === d)]);
 
 // ---------- headline figures ----------
 function renderStats() {
@@ -36,16 +34,19 @@ function renderStats() {
 
 // ---------- municipalities ----------
 function renderMunis() {
-  const live = DISTRICTS.flatMap(([d, ms]) => ms.filter((m) => LIVE[m]).map((m) => [d, m]));
-  const coming = DISTRICTS.map(([d, ms]) => [d, ms.filter((m) => !LIVE[m])]).filter(([, ms]) => ms.length);
+  const coming = DISTRICTS.map(([d, ms]) => [d, ms.filter((m) => m.status !== "live").map((m) => m.name)]).filter(([, ms]) => ms.length);
   const nComing = coming.reduce((n, [, ms]) => n + ms.length, 0);
-  const total = projects.reduce((t, p) => t + yearBudget(p, FY), 0);
-  $("landMunis").innerHTML = live.map(([d, m]) => `
-    <a class="land-muni" href="map.html">
-      <span><b>${m}</b><small>${d} District · ${clusters.length ? clusters.length + " clusters · " : ""}45 wards</small></span>
-      <span class="land-muni-fig"><b>${LIVE[m]}</b><small>projects · ${fmt(total)} in ${FY}</small></span>
+  $("landMunis").innerHTML = LIVE.map((m) => {
+    const mine = projects.filter((p) => p.muni === m.code);
+    const total = mine.reduce((t, p) => t + yearBudget(p, m.fy), 0);
+    const nClusters = clusters.filter((c) => c.muni === m.code).length;
+    return `
+    <a class="land-muni" href="${mapLink({ m: m.code })}">
+      <span><b>${esc(m.name)}</b><small>${esc(m.district)} District · ${nClusters ? nClusters + " clusters · " : ""}${m.wards} wards</small></span>
+      <span class="land-muni-fig"><b>${mine.length}</b><small>projects · ${fmt(total)} in ${esc(m.fy)}</small></span>
       <span class="land-go" aria-hidden="true">→</span>
-    </a>`).join("") + `
+    </a>`;
+  }).join("") + `
     <details class="land-coming">
       <summary>${nComing} more Limpopo municipalities are next in the queue</summary>
       ${coming.map(([d, ms]) => `<p><b>${d}</b> ${ms.join(" · ")}</p>`).join("")}
@@ -63,15 +64,21 @@ function renderUpdated() {
 // ---------- search with suggestions ----------
 function buildIndex() {
   const out = [];
+  // Ward numbers repeat between municipalities, so a ward is "municipality + number".
   const wardCount = {};
-  for (const p of projects) for (const w of projectWards(p)) wardCount[w] = (wardCount[w] || 0) + 1;
-  for (const w of Object.keys(wardCount).map(Number).sort((a, b) => a - b)) {
-    const c = clusters.find((x) => x.wards.includes(w));
-    out.push({ kind: "Ward", label: "Ward " + w, meta: `${wardCount[w]} projects${c ? " · " + c.name : ""}`, href: mapLink({ ward: w }), key: "ward " + w });
+  for (const p of projects) for (const w of projectWards(p)) { const k = p.muni + ":" + w; wardCount[k] = (wardCount[k] || 0) + 1; }
+  for (const k of Object.keys(wardCount).sort((a, b) => a.localeCompare(b, "en", { numeric: true }))) {
+    const [code, w] = [k.split(":")[0], +k.split(":")[1]];
+    const c = clusters.find((x) => x.muni === code && x.wards.includes(w));
+    const where = [severalLive ? muniName(code) : "", c ? c.name : ""].filter(Boolean).join(" · ");
+    out.push({ kind: "Ward", label: "Ward " + w, meta: `${wardCount[k]} projects${where ? " · " + where : ""}`, href: mapLink({ m: code, ward: w }), key: "ward " + w });
   }
   for (const c of clusters) {
-    const n = projects.filter((p) => (p.clusters || []).includes(c.name)).length;
-    out.push({ kind: "Area", label: c.name, meta: `${n} projects · wards ${c.wards.join(", ")}`, href: mapLink({ cluster: c.name }), key: c.name.toLowerCase() });
+    const n = projects.filter((p) => p.muni === c.muni && (p.clusters || []).includes(c.name)).length;
+    out.push({ kind: "Area", label: c.name, meta: `${n} projects${severalLive ? " · " + muniName(c.muni) : ""} · wards ${c.wards.join(", ")}`, href: mapLink({ m: c.muni, cluster: c.name }), key: c.name.toLowerCase() });
+  }
+  if (severalLive) for (const m of LIVE) {
+    out.push({ kind: "Area", label: m.name, meta: `${m.projects} projects · ${m.district} District`, href: mapLink({ m: m.code }), key: m.name.toLowerCase() });
   }
   const villages = {};
   for (const p of projects) {
@@ -138,13 +145,18 @@ function initSearch() {
 // Spending, delays, awards and people are in data/details.js: load it on the first question.
 let details = null;
 function loadDetails() {
-  details ||= new Promise((resolve, reject) => {
+  // One details file per live municipality; people (councillors) are per municipality too.
+  details ||= Promise.all(LIVE.map((m) => new Promise((resolve, reject) => {
     const s = document.createElement("script");
-    s.src = window.DETAILS_URL || "data/details.js";
-    s.onload = () => { for (const p of projects) Object.assign(p, window.DETAILS?.[p.id] || {}); resolve(); };
-    s.onerror = () => { details = null; reject(new Error("could not load data/details.js")); };
+    s.src = window.MUNI_DATA[m.code].detailsUrl;
+    s.onload = () => resolve(m.code);
+    s.onerror = () => reject(new Error("could not load the details for " + m.name));
     document.head.appendChild(s);
-  });
+  }))).then(() => {
+    const D = window.MUNI_DETAILS || {};
+    for (const p of projects) Object.assign(p, D[p.muni]?.details?.[p.id] || {});
+    window.PEOPLE_BY_MUNI = Object.fromEntries(Object.entries(D).map(([code, d]) => [code, d.people]));
+  }).catch((e) => { details = null; throw e; });
   return details;
 }
 async function ask(q) {

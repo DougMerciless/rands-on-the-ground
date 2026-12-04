@@ -30,7 +30,7 @@ publisher websites (PDF, DOCX, XLSX)
 sources/  (local copies + extracted text, not in git)
         |  read by hand, record figures with page references
         v
-data/*.csv  ------------------->  tools/build_data.py  ---> data/projects.json, projects.js, details.js
+data/*.csv  ------------------->  tools/build_data.py  ---> data/munis.js, data/m/<code>.js (+ .wards.js, .details.js), data/projects.json
 (projects, budget_lines,          (checks every row,
  history, routes, wards)           pins vs ward boundaries)
         |
@@ -44,8 +44,9 @@ git push  --->  GitHub Pages  --->  live site
 | `data/budget_lines.csv` | One row per project, financial year and funding source: original and adjusted budget, rands excluding VAT |
 | `data/history.csv` | What each document said about each project over time: amount, VAT basis, progress, page reference |
 | `data/routes.geojson` | Road lines for road projects, from OpenStreetMap |
-| `data/wards.geojson` | Ward boundaries, Municipal Demarcation Board 2020/21 wards |
-| `data/clusters.csv` | The 7 clusters and their wards (Final IDP 2026/31 p.101) |
+| `data/municipalities.csv` | Limpopo's 22 local municipalities, which are live, and their budget years |
+| `data/wards/<code>.geojson` | Ward boundaries per municipality, Municipal Demarcation Board |
+| `data/clusters.csv` | Each municipality's clusters and their wards (Polokwane: Final IDP 2026/31 p.101) |
 | `data/excluded.csv` | Projects that were checked and left out, with the reason |
 | `data/staging/` | Large imports waiting for review. Not in git, not published |
 | `tools/build_data.py` | Checks the CSVs and builds the data files; stops on bad rows; warns when a pin falls outside its ward |

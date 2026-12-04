@@ -14,8 +14,10 @@ const LEVELS = { municipal: "Municipal", district: "District", provincial: "Prov
 // FY: the budget year the totals, ward shading and cluster table show.
 // CHANGE_FY: the year whose mid-year adjustments budget gives "added" and "cut".
 // Move CHANGE_FY on once that year's adjustments budget is in the data.
-const FY = "2026/27";
-const CHANGE_FY = "2025/26";
+// Set per municipality in data/municipalities.csv (window.MUNI comes from its data file).
+// The landing page shows several municipalities and uses the first live one's years.
+const FY = window.MUNI?.fy || (window.MUNIS || []).find((m) => m.status === "live")?.fy || "2026/27";
+const CHANGE_FY = window.MUNI?.changeFy || (window.MUNIS || []).find((m) => m.status === "live")?.changeFy || "2025/26";
 
 // ---------- helpers ----------
 function fmt(n) {

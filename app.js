@@ -635,7 +635,11 @@ function responsible(p) {
         ${srcLink(o.source_label, o.source_url)}</li>`).join("")}</ul>`
     : "";
 
-  const wards = [...new Set([...parseWards(p.ward), ...(p.mapWard ? [p.mapWard] : [])])].sort((a, b) => a - b);
+  // Councillors are found by location on the wards they were elected on (p.cWards,
+  // from the build); the ward numbers in the documents can be the older ones.
+  const oldWards = [...new Set([...parseWards(p.ward), ...(p.mapWard ? [p.mapWard] : [])])].sort((a, b) => a - b);
+  const wards = p.cWards ? p.cWards : oldWards;
+  const redrawn = window.MUNI?.wardsRedrawn && wards.join() !== oldWards.join();
   const cllr = wards.map((w) => [w, people.councillors[String(w)]]).filter(([, c]) => c);
   const shown = cllr.slice(0, 6);
   const cllrHtml = shown.length
@@ -648,7 +652,8 @@ function responsible(p) {
     <h3>Who's responsible</h3>
     <div class="resp-block"><h4>Awarded to</h4>${awardHtml}</div>
     <div class="resp-block"><h4>Implemented by</h4><p class="resp-impl">${esc(p.implementer || "Not stated")}</p>${offHtml}</div>
-    ${cllrHtml ? `<div class="resp-block"><h4>Ward councillor${shown.length > 1 ? "s" : ""}</h4>${cllrHtml}</div>` : ""}
+    ${cllrHtml ? `<div class="resp-block"><h4>Ward councillor${shown.length > 1 ? "s" : ""}</h4>${cllrHtml}
+      ${redrawn ? `<p class="resp-meta">Wards were redrawn for the 4 November 2026 elections. The documents place this project in old ward ${esc(oldWards.join(", ") || p.ward)}; ${shown.length > 1 ? "these councillors represent" : "this councillor represents"} the new ward${shown.length > 1 ? "s" : ""} covering it.</p>` : ""}</div>` : ""}
     <p class="resp-foot">Companies as named in the award documents. People are public office holders, named in their official role${checked ? `, checked ${fmtDate(checked)}` : ""}. Something wrong? <a href="about.html#corrections">Tell us</a>.</p>
   </section>`;
 }
@@ -803,6 +808,7 @@ function readUrl() {
 function writeUrl() {
   const u = new URLSearchParams(location.search);
   const set = (k, v) => (v ? u.set(k, v) : u.delete(k));
+  set("m", window.MUNI_CODE || "");
   set("p", state.selected);
   set("q", state.q);
   set("status", [...state.status].join(","));
@@ -816,6 +822,7 @@ function writeUrl() {
 
 function projectUrl(id) {
   const u = new URLSearchParams();
+  if (window.MUNI_CODE) u.set("m", window.MUNI_CODE);
   u.set("p", id);
   return location.origin + location.pathname + "?" + u;
 }
@@ -1316,7 +1323,25 @@ async function initBackend() {
   }
 }
 
+// ---------- municipality: name in the header, switcher when there are several ----------
+function initMuni() {
+  const m = window.MUNI;
+  if (!m) return;
+  if ($("muniName")) $("muniName").textContent = `${m.name} · ${m.district} District`;
+  if ($("muniKicker")) $("muniKicker").textContent = `${m.name} · all ${m.wards} wards`;
+  document.title = `${m.name} · Rands on the Ground`;
+  const live = (window.MUNIS || []).filter((x) => x.status === "live");
+  if (live.length < 2) return;
+  const sel = document.createElement("select");
+  sel.className = "muni-switch";
+  sel.setAttribute("aria-label", "Choose a municipality");
+  sel.innerHTML = live.map((x) => `<option value="${x.code}" ${x.code === m.code ? "selected" : ""}>${esc(x.name)}</option>`).join("");
+  sel.onchange = () => { location.href = "map.html?m=" + sel.value; };
+  document.querySelector(".strip-controls")?.prepend(sel);
+}
+
 // ---------- boot ----------
+initMuni();
 initNavigation();
 initMode();
 

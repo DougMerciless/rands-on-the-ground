@@ -7,7 +7,7 @@
 <script>
   // Old shared links (?p=..., ?ward=... and so on) were for the map: send them there.
   (function () {
-    var keys = ["p", "q", "status", "sector", "ward", "level", "money", "cluster", "contractor", "sort", "shade", "theme", "view"];
+    var keys = ["m", "p", "q", "status", "sector", "ward", "level", "money", "cluster", "contractor", "sort", "shade", "theme", "view"];
     var u = new URLSearchParams(location.search);
     if (keys.some(function (k) { return u.has(k); })) location.replace("map.html" + location.search + location.hash);
   })();
@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="canonical" href="https://dougmerciless.github.io/rands-on-the-ground/">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Inter+Tight:wght@500..800&display=swap">
-<link rel="stylesheet" href="style.css?v=2ed67a09">
+<link rel="stylesheet" href="style.css?v=6786c0f8">
 <script>
   (function () {
     var mode = new URLSearchParams(location.search).get("mode") || localStorage.getItem("dikgale_mode") || "";
@@ -88,9 +88,25 @@
   Built from public documents: municipal budgets, IDPs, SDBIPs, performance and annual reports, Limpopo provincial budget estimates, Roads Agency Limpopo, Capricorn District Municipality and the IEC. <a href="about.html">About this site</a> · Spot something we got wrong? <a href="about.html#corrections">Tell us</a>.
 </footer>
 
-<script src="data/projects.js?v=2ed67a09"></script>
-<script src="shared.js?v=2ed67a09"></script>
-<script src="answers.js?v=2ed67a09"></script>
-<script src="landing.js?v=2ed67a09"></script>
+<script src="data/munis.js?v=6786c0f8"></script>
+<script>
+  // The landing page searches every live municipality, so it loads all of them.
+  (function () {
+    for (var i = 0; i < MUNIS.length; i++) if (MUNIS[i].status === "live") document.write('<script src="' + MUNIS[i].dataUrl + '"><\/script>');
+  })();
+</script>
+<script>
+  (function () {
+    var P = [], C = [];
+    for (var code in window.MUNI_DATA) {
+      P = P.concat(MUNI_DATA[code].projects);
+      C = C.concat(MUNI_DATA[code].clusters.map(function (c) { return Object.assign({ muni: code }, c); }));
+    }
+    window.PROJECTS = P; window.CLUSTERS = C;
+  })();
+</script>
+<script src="shared.js?v=6786c0f8"></script>
+<script src="answers.js?v=6786c0f8"></script>
+<script src="landing.js?v=6786c0f8"></script>
 </body>
 </html>

@@ -1,6 +1,7 @@
 [
   {
     "id": "rws-sebayeng-dikgale",
+    "muni": "LIM354",
     "name": "Sebayeng/Dikgale Regional Water Scheme",
     "short": "Sebayeng/Dikgale RWS",
     "sector": "Water",
@@ -466,12 +467,16 @@
         "change": 5000000
       }
     ],
+    "cWards": [
+      32
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "sport-complex-sebayeng-dikgale",
+    "muni": "LIM354",
     "name": "Construction of Sebayeng/Dikgale Sport Complex",
     "short": "Sport complex",
     "sector": "Sport",
@@ -881,12 +886,21 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      32,
+      33,
+      24,
+      29,
+      30,
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "paving-dikgale-moshate",
+    "muni": "LIM354",
     "name": "Paving of internal street in Ga-Dikgale Moshate",
     "short": "Moshate paving",
     "sector": "Roads",
@@ -1145,12 +1159,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "paving-solomondale-d3997",
+    "muni": "LIM354",
     "name": "Paving of internal street from Solomondale to D3997",
     "short": "Solomondale paving",
     "sector": "Roads",
@@ -1412,12 +1430,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      32
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "road-tshware-mamotshwa",
+    "muni": "LIM354",
     "name": "Upgrading of arterial road in Tshware from taxi rank via Tshware village to Mamotshwa clinic",
     "short": "Tshware road",
     "sector": "Roads",
@@ -1678,12 +1700,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      30
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "road-sekoala-mehlakong",
+    "muni": "LIM354",
     "name": "Paving of Sekoala Primary School road to Mehlakong",
     "short": "Sekoala road",
     "sector": "Roads",
@@ -1957,12 +1983,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "road-titibe-makgoba",
+    "muni": "LIM354",
     "name": "Upgrading of road from Titibe to Marobala and Makgoba",
     "short": "Titibe–Marobala–Makgoba road",
     "sector": "Roads",
@@ -2277,12 +2307,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      33
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "bridge-titibe-mogabane",
+    "muni": "LIM354",
     "name": "Construction of low-level bridge linking Titibe and Mogabane",
     "short": "Titibe bridge",
     "sector": "Bridges",
@@ -2370,12 +2404,16 @@
         "change": 1080000
       }
     ],
+    "cWards": [
+      33
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "housing-ntsima",
+    "muni": "LIM354",
     "name": "House built and handed over at Ntsima village",
     "short": "Ntsima house",
     "sector": "Housing",
@@ -2423,12 +2461,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "bridge-ga-mailula",
+    "muni": "LIM354",
     "name": "Construction of low-level bridge in Ga-Mailula",
     "short": "Ga-Mailula bridge",
     "sector": "Bridges",
@@ -2516,12 +2558,16 @@
         "change": 540000
       }
     ],
+    "cWards": [
+      30
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "water-sebayeng-diepriver",
+    "muni": "LIM354",
     "name": "Polokwane Bulk Water Supply (Sebayeng Diepriver wellfields)",
     "short": "Diepriver wellfields",
     "sector": "Water",
@@ -2707,12 +2753,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      32
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "road-ga-makgoba-access",
+    "muni": "LIM354",
     "name": "Upgrading of access road in Ga-Makgoba",
     "short": "Ga-Makgoba road",
     "sector": "Roads",
@@ -2968,12 +3018,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      33
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "bridge-segopye-mahlohlo",
+    "muni": "LIM354",
     "name": "Construction of low-level bridge linking Segopye and Mahlohlo",
     "short": "Segopye bridge",
     "sector": "Bridges",
@@ -3052,12 +3106,16 @@
         "change": 680000
       }
     ],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "centre-segopje-mobile",
+    "muni": "LIM354",
     "name": "Construction of Segopje Mobile Service Centre",
     "short": "Segopje service centre",
     "sector": "Community services",
@@ -3309,12 +3367,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "library-dikgale",
+    "muni": "LIM354",
     "name": "Construction of library facility for Dikgale",
     "short": "Dikgale library",
     "sector": "Community services",
@@ -3411,12 +3473,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      32
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "prov-ral-d844-mankweng-sebayeng",
+    "muni": "LIM354",
     "name": "RAL/T1134 Preventative maintenance of road D844 from Mankweng to Sebayeng",
     "short": "D844 maintenance",
     "sector": "Roads",
@@ -3648,6 +3714,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Mankweng",
       "Sebayeng/Dikgale"
@@ -3655,6 +3724,7 @@
   },
   {
     "id": "prov-ral-d3997-sebayeng-gamoswedi",
+    "muni": "LIM354",
     "name": "RAL/T1009B Preventative maintenance of road D3997 from Sebayeng (D844) to Ga-Moswedi (D617)",
     "short": "D3997 maintenance",
     "sector": "Roads",
@@ -3905,12 +3975,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "prov-ral-d3959-dikgale-regravel",
+    "muni": "LIM354",
     "name": "RAL/T1344 Regravelling of road D3959 in Ga-Dikgale",
     "short": "D3959 regravelling",
     "sector": "Roads",
@@ -4001,12 +4075,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      32
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "prov-ral-d3339-makotopong-mothiba",
+    "muni": "LIM354",
     "name": "RAL/T1145 Preventative maintenance of roads D3339, D3989 and D3959 from Makotopong to Ga-Mothiba",
     "short": "Makotopong–Mothiba roads",
     "sector": "Roads",
@@ -4207,12 +4285,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      24
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "prov-edu-maboyane-primary",
+    "muni": "LIM354",
     "name": "Maboyane Primary School upgrading and additions",
     "short": "Maboyane Primary",
     "sector": "Education",
@@ -4374,12 +4456,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      33
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "prov-edu-ngwanalaka-secondary",
+    "muni": "LIM354",
     "name": "Ngwanalaka Secondary School infrastructure project",
     "short": "Ngwanalaka Secondary",
     "sector": "Education",
@@ -4483,12 +4569,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      24
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "prov-lnw-ebenezer-bulk",
+    "muni": "LIM354",
     "name": "Olifantspoort/Ebenezer bulk water supply scheme refurbishment (phase 1)",
     "short": "Ebenezer bulk water",
     "sector": "Water",
@@ -4587,10 +4677,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-eskom-segopye-ext",
+    "muni": "LIM354",
     "name": "Eskom electrification of Segopye Extension",
     "short": "Segopye Ext electrification",
     "sector": "Electricity",
@@ -4645,12 +4737,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "prov-eskom-sebayeng",
+    "muni": "LIM354",
     "name": "Eskom electrification of Sebayeng",
     "short": "Sebayeng electrification",
     "sector": "Electricity",
@@ -4709,12 +4805,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      32
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "prov-cdm-makgoba-biodigesters",
+    "muni": "LIM354",
     "name": "Pilot renewable energy bio-digesters at Ga-Makgoba",
     "short": "Ga-Makgoba bio-digesters",
     "sector": "Energy",
@@ -4795,10 +4895,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-thlatlaganya-paving",
+    "muni": "LIM354",
     "name": "Paving of internal street in Thlatlaganya access road in Ga-Makgoba (phase 2)",
     "short": "Thlatlaganya paving",
     "sector": "Roads",
@@ -4964,12 +5066,16 @@
         "change": -5000000
       }
     ],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "road-solomondale-rehab",
+    "muni": "LIM354",
     "name": "Rehabilitation of internal street in Solomondale",
     "short": "Solomondale street rehab",
     "sector": "Roads",
@@ -5069,12 +5175,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      32
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "sanitation-sebayeng-dikgale-vip",
+    "muni": "LIM354",
     "name": "Sebayeng/Dikgale Rural Sanitation (VIP toilets)",
     "short": "Rural sanitation VIPs",
     "sector": "Sanitation",
@@ -5232,12 +5342,21 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      32,
+      33,
+      24,
+      29,
+      30,
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "road-matsiokwane-ngwanalaka",
+    "muni": "LIM354",
     "name": "Paving of road from Matsiokwane Village to Ngwanalaka crossing at Mafiane",
     "short": "Matsiokwane–Ngwanalaka road",
     "sector": "Roads",
@@ -5428,12 +5547,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      24
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "paving-madiga",
+    "muni": "LIM354",
     "name": "Paving of internal street at Madiga",
     "short": "Madiga paving",
     "sector": "Roads",
@@ -5597,12 +5720,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "bridge-sencherere",
+    "muni": "LIM354",
     "name": "Construction of low-level bridge in Mankweng Sencherere",
     "short": "Sencherere bridge",
     "sector": "Bridges",
@@ -5690,12 +5817,16 @@
         "change": 680000
       }
     ],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "prov-eskom-madiga-ext",
+    "muni": "LIM354",
     "name": "Eskom electrification of Madiga Extension",
     "short": "Madiga Ext electrification",
     "sector": "Electricity",
@@ -5743,12 +5874,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "road-mamotintane-hospital",
+    "muni": "LIM354",
     "name": "Completion of Hospital Road in Mamotintane Village",
     "short": "Mamotintane hospital road",
     "sector": "Roads",
@@ -5876,12 +6011,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "bridge-thabang-ngaleng",
+    "muni": "LIM354",
     "name": "Construction of low-level bridge at Thabang Village near Ngaleng",
     "short": "Thabang bridge",
     "sector": "Bridges",
@@ -5992,12 +6131,16 @@
         "change": 78261
       }
     ],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "waste-dikgale-transfer-ramp",
+    "muni": "LIM354",
     "name": "Construction of ramp at Dikgale transfer station",
     "short": "Dikgale transfer station ramp",
     "sector": "Waste",
@@ -6101,12 +6244,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      33
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "waste-makotopong-transfer-electrification",
+    "muni": "LIM354",
     "name": "Makotopong transfer station electrification",
     "short": "Makotopong transfer station power",
     "sector": "Waste",
@@ -6187,12 +6334,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      24
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "road-d3997-mokgopo-makalanyane",
+    "muni": "LIM354",
     "name": "Upgrading of arterial road D3997 from GaMokgopo to Ga Makalanyane",
     "short": "D3997 Mokgopo road",
     "sector": "Roads",
@@ -6271,12 +6422,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      33
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "prov-dikgale-traditional-council-office",
+    "muni": "LIM354",
     "name": "Dikgale Traditional Council office",
     "short": "Dikgale TC office",
     "sector": "Community services",
@@ -6337,12 +6492,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      29
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "bridge-completion-makatjane",
+    "muni": "LIM354",
     "name": "Completion low level bridge at Makatjane",
     "short": "",
     "sector": "Bridges",
@@ -6406,12 +6565,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      3
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "bridge-ext-44",
+    "muni": "LIM354",
     "name": "Construction of Low level bridge in Ext 44",
     "short": "",
     "sector": "Bridges",
@@ -6508,12 +6671,17 @@
         "change": 680000
       }
     ],
+    "cWards": [
+      8,
+      17
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "bridge-ga-mogano",
+    "muni": "LIM354",
     "name": "Construction of Low level Bridge Ga Mogano",
     "short": "",
     "sector": "Bridges",
@@ -6577,12 +6745,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      3
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "bridge-kgabo-park",
+    "muni": "LIM354",
     "name": "Construction of Low level Bridge Kgabo Park",
     "short": "",
     "sector": "Bridges",
@@ -6685,12 +6857,16 @@
         "change": 54783
       }
     ],
+    "cWards": [
+      45
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "bridge-koppermyn-thabang",
+    "muni": "LIM354",
     "name": "Construction of Low level Bridge Koppermyn Thabang",
     "short": "",
     "sector": "Bridges",
@@ -6793,12 +6969,16 @@
         "change": 211304
       }
     ],
+    "cWards": [
+      2
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "bridge-leeukuil-plote",
+    "muni": "LIM354",
     "name": "Construction of Low level Bridge Leeukuil plote",
     "short": "",
     "sector": "Bridges",
@@ -6862,12 +7042,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "bridge-linking-koppermyn-schoe",
+    "muni": "LIM354",
     "name": "Construction of Low level bridge linking Koppermyn and Schoe",
     "short": "",
     "sector": "Bridges",
@@ -6942,12 +7126,16 @@
         "change": 680000
       }
     ],
+    "cWards": [
+      2
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "bridge-linking-matlala-juno",
+    "muni": "LIM354",
     "name": "Construction of low level bridge linking Matlala and Juno",
     "short": "",
     "sector": "Bridges",
@@ -7022,12 +7210,16 @@
         "change": 680000
       }
     ],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "bridge-linking-segwashi-maribe",
+    "muni": "LIM354",
     "name": "Construction of Low level bridge linking Segwashi and Maribe",
     "short": "",
     "sector": "Bridges",
@@ -7119,12 +7311,16 @@
         "change": 780000
       }
     ],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "bridge-maja-moshate-mphakanyane",
+    "muni": "LIM354",
     "name": "Construction of Low level Bridge Maja Moshate Mphakanyane",
     "short": "",
     "sector": "Bridges",
@@ -7227,12 +7423,16 @@
         "change": 54783
       }
     ],
+    "cWards": [
+      2
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "bridge-makanye-thoka",
+    "muni": "LIM354",
     "name": "Construction of low level bridge Makanye/ Thoka",
     "short": "",
     "sector": "Bridges",
@@ -7307,12 +7507,17 @@
         "change": 680000
       }
     ],
+    "cWards": [
+      27,
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "bridge-maremadi-park",
+    "muni": "LIM354",
     "name": "Construction of Low level bridge in Maremadi Park",
     "short": "",
     "sector": "Bridges",
@@ -7387,12 +7592,17 @@
         "change": 680000
       }
     ],
+    "cWards": [
+      27,
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "bridge-maripathekong",
+    "muni": "LIM354",
     "name": "Construction of Low level bridge Maripathekong",
     "short": "",
     "sector": "Bridges",
@@ -7467,12 +7677,16 @@
         "change": 540000
       }
     ],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "bridge-masesha",
+    "muni": "LIM354",
     "name": "Construction of Low level Bridge Masesha",
     "short": "",
     "sector": "Bridges",
@@ -7575,12 +7789,17 @@
         "change": 91304
       }
     ],
+    "cWards": [
+      1,
+      20
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "bridge-mentz-shiloane",
+    "muni": "LIM354",
     "name": "Construction of Low level Bridge Mentz Shiloane",
     "short": "",
     "sector": "Bridges",
@@ -7731,12 +7950,16 @@
         "change": 104348
       }
     ],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "bridge-mmaphakane-maripathekong",
+    "muni": "LIM354",
     "name": "Construction of Low level Bridge Mmaphakane Maripathekong",
     "short": "",
     "sector": "Bridges",
@@ -7839,12 +8062,16 @@
         "change": 75652
       }
     ],
+    "cWards": [
+      3
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "bridge-mothapo-tjatjaneng",
+    "muni": "LIM354",
     "name": "Construction of Low level bridge Mothapo to Tjatjaneng",
     "short": "",
     "sector": "Bridges",
@@ -7919,12 +8146,16 @@
         "change": 1080000
       }
     ],
+    "cWards": [
+      7
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "bridge-motinti",
+    "muni": "LIM354",
     "name": "Construction of Low level Bridge Motinti",
     "short": "",
     "sector": "Bridges",
@@ -8027,12 +8258,16 @@
         "change": 91304
       }
     ],
+    "cWards": [
+      18
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "bridge-peter-nchabeleng-mabotja",
+    "muni": "LIM354",
     "name": "Construction of Low level bridge Peter Nchabeleng & Mabotja",
     "short": "",
     "sector": "Bridges",
@@ -8107,12 +8342,16 @@
         "change": 680000
       }
     ],
+    "cWards": [
+      10
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "bridge-pietersburg-ext-40-44",
+    "muni": "LIM354",
     "name": "Construction of Low level Bridge Pietersburg Ext 40 and 44",
     "short": "",
     "sector": "Bridges",
@@ -8176,12 +8415,17 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8,
+      17
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "bridge-ramalapa",
+    "muni": "LIM354",
     "name": "Construction of Low level Bridge Ramalapa",
     "short": "",
     "sector": "Bridges",
@@ -8284,12 +8528,16 @@
         "change": 75652
       }
     ],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "bridge-sebati",
+    "muni": "LIM354",
     "name": "Construction of Low level Bridge Sebati",
     "short": "",
     "sector": "Bridges",
@@ -8392,12 +8640,17 @@
         "change": 75652
       }
     ],
+    "cWards": [
+      5,
+      3
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "bridge-spitzkop",
+    "muni": "LIM354",
     "name": "Construction of Low level bridge in Spitzkop",
     "short": "",
     "sector": "Bridges",
@@ -8472,12 +8725,16 @@
         "change": 540000
       }
     ],
+    "cWards": [
+      34
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "bridge-widening-sandriver-trunk",
+    "muni": "LIM354",
     "name": "Widening of Sandriver bridge trunk",
     "short": "",
     "sector": "Bridges",
@@ -8751,12 +9008,18 @@
         "change": 15500000
       }
     ],
+    "cWards": [
+      8,
+      17,
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "cemetery-development-heroes-acre-silicon",
+    "muni": "LIM354",
     "name": "Development of Heroes Acre in Silicon Cemetery",
     "short": "",
     "sector": "Cemeteries",
@@ -9023,12 +9286,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "cemetery-purchase-land-mankweng",
+    "muni": "LIM354",
     "name": "Purchase of land for New Mankweng Cemetery",
     "short": "",
     "sector": "Cemeteries",
@@ -9164,10 +9431,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "centre-aganang-cluster-offices-mohlonong",
+    "muni": "LIM354",
     "name": "Refurbishment Aganang Cluster offices: Mohlonong",
     "short": "",
     "sector": "Community services",
@@ -9257,10 +9526,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "centre-aganang-hall",
+    "muni": "LIM354",
     "name": "Refurbishment of Aganang Municipal Hall",
     "short": "",
     "sector": "Community services",
@@ -9350,12 +9621,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      45
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "centre-civic",
+    "muni": "LIM354",
     "name": "Civic Centre refurbishment",
     "short": "",
     "sector": "Community services",
@@ -9613,12 +9888,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "centre-control",
+    "muni": "LIM354",
     "name": "Upgrading of Control Centre",
     "short": "",
     "sector": "Community services",
@@ -9775,10 +10054,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "centre-itsoseng",
+    "muni": "LIM354",
     "name": "Refurbishment of Itsoseng Centre",
     "short": "",
     "sector": "Community services",
@@ -9842,12 +10123,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "centre-mankweng-community-hall",
+    "muni": "LIM354",
     "name": "Rehabilitation of Mankweng Community Hall",
     "short": "",
     "sector": "Community services",
@@ -9939,12 +10224,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      26
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "mankweng-thusong-centre",
+    "muni": "LIM354",
     "name": "Construction of Mankweng Thusong Service Centre",
     "short": "",
     "sector": "Community services",
@@ -10060,12 +10349,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "centre-mobile-service-sites-rampheri-village",
+    "muni": "LIM354",
     "name": "Mobile service sites at Rampheri village",
     "short": "",
     "sector": "Community services",
@@ -10168,10 +10461,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "centre-nirvana-hall",
+    "muni": "LIM354",
     "name": "Refurbishment of Nirvana Hall",
     "short": "",
     "sector": "Community services",
@@ -10366,12 +10661,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "centre-westernburg-hall",
+    "muni": "LIM354",
     "name": "Refurbishment of Westernburg Hall",
     "short": "",
     "sector": "Community services",
@@ -10566,12 +10865,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-30-highmast-lights",
+    "muni": "LIM354",
     "name": "Installation of 30 highmast lights",
     "short": "",
     "sector": "Electricity",
@@ -10711,10 +11014,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "elec-66kv-line-between-alpha-matlala",
+    "muni": "LIM354",
     "name": "Construction of 66kV line between Alpha and Matlala Substations",
     "short": "",
     "sector": "Electricity",
@@ -11048,12 +11353,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      8
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-bakone-iota-66kv-double-circuit",
+    "muni": "LIM354",
     "name": "Installation of New Bakone to IOTA 66KV double circuit GOAT line",
     "short": "",
     "sector": "Electricity",
@@ -11202,12 +11511,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      21
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-design-66kv-line-between-matlala",
+    "muni": "LIM354",
     "name": "Design of 66kV line between Matlala and Sigma Substations",
     "short": "",
     "sector": "Electricity",
@@ -11310,12 +11623,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "elec-design-dendron-66-11kv-substation",
+    "muni": "LIM354",
     "name": "Design of Dendron 66/11kV Substation",
     "short": "",
     "sector": "Electricity",
@@ -11385,12 +11702,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "elec-designs-electrification-urban-households-extensions",
+    "muni": "LIM354",
     "name": "Designs for Electrification of Urban Households in Extensions 78 and 133",
     "short": "",
     "sector": "Electricity",
@@ -11507,12 +11828,18 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "elec-early-warning-online-remote-monitored",
+    "muni": "LIM354",
     "name": "Installation of early warning online remote monitored security system",
     "short": "",
     "sector": "Electricity",
@@ -11639,12 +11966,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-electricity-prepaid-meters",
+    "muni": "LIM354",
     "name": "Electricity Prepaid Meters",
     "short": "",
     "sector": "Electricity",
@@ -11784,10 +12115,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "elec-electrification-urban-household-seshego-zone",
+    "muni": "LIM354",
     "name": "Electrification of Urban household's in Seshego Zone 8 Extension 133 (Phase 5)",
     "short": "",
     "sector": "Electricity",
@@ -11941,12 +12274,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "elec-electrification-urban-household-seshego-zone-2",
+    "muni": "LIM354",
     "name": "Electrification of Urban household's in Seshego Zone 8 Extension 133 (Phase 4)",
     "short": "",
     "sector": "Electricity",
@@ -12102,12 +12439,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "elec-electrification-urban-household-seshego-zone-3",
+    "muni": "LIM354",
     "name": "Electrification of Urban household's in Seshego Zone 78 Extension",
     "short": "",
     "sector": "Electricity",
@@ -12197,10 +12538,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "elec-electrification-urban-households-inep-top",
+    "muni": "LIM354",
     "name": "Electrification of Urban Households (INEP top up)",
     "short": "",
     "sector": "Electricity",
@@ -12362,12 +12705,18 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "elec-electrification-urban-households-seshego-zone",
+    "muni": "LIM354",
     "name": "Electrification of Urban Households in Seshego Zone 8 Extension 133",
     "short": "",
     "sector": "Electricity",
@@ -12503,12 +12852,18 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "elec-mandela-seshego-retrofitting-grid-powered",
+    "muni": "LIM354",
     "name": "Mandela Road to Seshego Retrofitting of grid-powered streetlight fittings with Solar fittings at various streets",
     "short": "",
     "sector": "Electricity",
@@ -12620,10 +12975,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "elec-massive-roll-out-streetlights",
+    "muni": "LIM354",
     "name": "Massive roll-out of streetlights",
     "short": "",
     "sector": "Electricity",
@@ -12763,10 +13120,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "elec-matlala-66-11kv-distribution-substation",
+    "muni": "LIM354",
     "name": "Construction of Matlala 66/11kV Distribution Substation",
     "short": "",
     "sector": "Electricity",
@@ -13004,12 +13363,17 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      8,
+      17
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-medium-voltage-radial-feeders",
+    "muni": "LIM354",
     "name": "Upgrading of medium voltage radial feeders",
     "short": "",
     "sector": "Electricity",
@@ -13322,12 +13686,18 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "elec-medium-voltage-switchgear",
+    "muni": "LIM354",
     "name": "Refurbishment of medium voltage switchgear",
     "short": "",
     "sector": "Electricity",
@@ -13467,10 +13837,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "elec-movement-grid-powered-high-mast",
+    "muni": "LIM354",
     "name": "Movement of grid-powered high mast lights from Rural Clusters to Extension 78",
     "short": "",
     "sector": "Electricity",
@@ -13543,12 +13915,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-movement-grid-powered-high-mast-2",
+    "muni": "LIM354",
     "name": "Movement of grid-powered high mast lights from Rural Clusters to Extension 78 and Seshego Zone 8",
     "short": "",
     "sector": "Electricity",
@@ -13679,12 +14055,18 @@
         "change": -1500000
       }
     ],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "elec-peter-mokaba-precinct-area-retrofitting",
+    "muni": "LIM354",
     "name": "Peter Mokaba Precinct Area Retrofitting of grid-powered streetlight fittings with Solar fittings along the Nelson",
     "short": "",
     "sector": "Electricity",
@@ -13796,12 +14178,18 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "elec-peter-mokaba-solar-panel",
+    "muni": "LIM354",
     "name": "Construction of Peter Mokaba Solar Panel",
     "short": "",
     "sector": "Electricity",
@@ -13904,12 +14292,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-power-protection-relays-substations",
+    "muni": "LIM354",
     "name": "Upgrading of power system protection relays at substations",
     "short": "",
     "sector": "Electricity",
@@ -14187,12 +14579,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-provision-engineering-services-bakone-malapa",
+    "muni": "LIM354",
     "name": "Provision of engineering services for Bakone Malapa",
     "short": "",
     "sector": "Electricity",
@@ -14388,12 +14784,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      20
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "elec-replacement-11kv-oil-switchgears-latest",
+    "muni": "LIM354",
     "name": "Replacement of 11kV oil switchgears with latest technology switchgear",
     "short": "",
     "sector": "Electricity",
@@ -14564,10 +14964,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "elec-replacement-20mva-power-transformer-sigma",
+    "muni": "LIM354",
     "name": "Replacement of 20MVA power transformer at Sigma Substation",
     "short": "",
     "sector": "Electricity",
@@ -14768,12 +15170,18 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "elec-replacement-conventional-meter-boxes-protective",
+    "muni": "LIM354",
     "name": "Replacement of conventional meter boxes with protective enclosures",
     "short": "",
     "sector": "Electricity",
@@ -14984,10 +15392,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "elec-replacement-fences-around-11kv-switching",
+    "muni": "LIM354",
     "name": "Replacement of fences around 11kV Switching Stations",
     "short": "",
     "sector": "Electricity",
@@ -15061,10 +15471,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "elec-replacement-fences-around-66kv-substations",
+    "muni": "LIM354",
     "name": "Replacement of fences around 66kV Substations",
     "short": "",
     "sector": "Electricity",
@@ -15252,10 +15664,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "elec-retrofit-existing-grid-powered-high",
+    "muni": "LIM354",
     "name": "Retrofit existing grid-powered high mast lights with solar-powered lights in Rural Clusters",
     "short": "",
     "sector": "Electricity",
@@ -15430,10 +15844,12 @@
         "change": -2000000
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "elec-retrofit-high-mast-lights-solar",
+    "muni": "LIM354",
     "name": "Retrofit high mast lights with solar lights at Westenburg (Grand Canyon Street)",
     "short": "",
     "sector": "Electricity",
@@ -15523,12 +15939,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-retrofit-streetlights-solar-powered-light",
+    "muni": "LIM354",
     "name": "Retrofit streetlights with solar powered light fittings along the CBD streets",
     "short": "",
     "sector": "Electricity",
@@ -15841,12 +16261,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-retrofitting-grid-powered-streetlight-fittings",
+    "muni": "LIM354",
     "name": "Retrofitting of grid-powered streetlight fittings with Solar fittings along the New",
     "short": "",
     "sector": "Electricity",
@@ -15975,12 +16399,17 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      20
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-retrofitting-streetlights-solar-powered-light",
+    "muni": "LIM354",
     "name": "Retrofitting streetlights with solar powered light fittings along the Dendron Road",
     "short": "",
     "sector": "Electricity",
@@ -16118,12 +16547,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-scada",
+    "muni": "LIM354",
     "name": "Upgrading of SCADA System",
     "short": "",
     "sector": "Electricity",
@@ -16260,12 +16693,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-solar-high-mast-lights-city",
+    "muni": "LIM354",
     "name": "Installation of solar high mast lights (City Entrances)",
     "short": "",
     "sector": "Electricity",
@@ -16407,10 +16844,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "elec-solar-high-mast-lights-extension",
+    "muni": "LIM354",
     "name": "Solar high mast lights at Extension 78 and Seshego Zone 8 Extension",
     "short": "",
     "sector": "Electricity",
@@ -16574,12 +17013,18 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "elec-solar-high-mast-lights-rural",
+    "muni": "LIM354",
     "name": "Installation of solar high mast lights in Rural Clusters",
     "short": "",
     "sector": "Electricity",
@@ -16941,12 +17386,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-solar-high-mast-lights-seshego",
+    "muni": "LIM354",
     "name": "Installation of solar high mast lights in Seshego Cluster",
     "short": "",
     "sector": "Electricity",
@@ -17043,10 +17492,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "elec-traffic-lights-gilead-mohlala-intersection",
+    "muni": "LIM354",
     "name": "Installation of Traffic lights at Gilead road and Mohlala intersection",
     "short": "",
     "sector": "Electricity",
@@ -17110,12 +17561,18 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      11,
+      12,
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "elec-traffic-lights-penina-park-r37",
+    "muni": "LIM354",
     "name": "Installation of Traffic lights at Penina Park R37 next to Sasol garage",
     "short": "",
     "sector": "Electricity",
@@ -17179,12 +17636,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "elec-x108-design-implementation-engineering-services",
+    "muni": "LIM354",
     "name": "Polokwane X108 Design, and implementation of internal engineering services Electricity",
     "short": "",
     "sector": "Electricity",
@@ -17416,12 +17877,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "housing-ext-72-stands",
+    "muni": "LIM354",
     "name": "Installation of Roads at ext 72 Stands",
     "short": "",
     "sector": "Housing",
@@ -17600,12 +18065,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "housing-land-acquisition",
+    "muni": "LIM354",
     "name": "Land acquisition",
     "short": "",
     "sector": "Housing",
@@ -17806,10 +18275,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "housing-streetscape-design-access-pedestrian-walkways",
+    "muni": "LIM354",
     "name": "Streetscape design and construction of access streets and pedestrian walkways within x108, east of",
     "short": "",
     "sector": "Housing",
@@ -17959,12 +18430,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "housing-township-establishment-eco-estate-game",
+    "muni": "LIM354",
     "name": "Township Establishment for the Eco estate at Game Reserve",
     "short": "",
     "sector": "Housing",
@@ -18311,12 +18786,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "housing-township-establishment-farm-portions",
+    "muni": "LIM354",
     "name": "Township establishment on various municipal farm portions",
     "short": "",
     "sector": "Housing",
@@ -18495,10 +18974,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "library-sda1",
+    "muni": "LIM354",
     "name": "Construction of new Municipal library SDA1",
     "short": "",
     "sector": "Libraries",
@@ -18651,12 +19132,17 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8,
+      17
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "library-seshego",
+    "muni": "LIM354",
     "name": "Upgrading of Seshego Library",
     "short": "",
     "sector": "Libraries",
@@ -18787,10 +19273,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "building-african-market",
+    "muni": "LIM354",
     "name": "Refurbishment of African Market Building",
     "short": "",
     "sector": "Municipal buildings",
@@ -18919,12 +19407,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "building-council-chamber",
+    "muni": "LIM354",
     "name": "Refurbishment of New Council Chamber",
     "short": "",
     "sector": "Municipal buildings",
@@ -19014,10 +19506,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "building-fencing-mankweng-unit-c-offices",
+    "muni": "LIM354",
     "name": "Fencing of Mankweng Unit C Municipal Offices",
     "short": "",
     "sector": "Municipal buildings",
@@ -19109,10 +19603,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "building-fencing-offices-seshego-zone-1",
+    "muni": "LIM354",
     "name": "Fencing of Municipal Offices at Seshego Zone 1",
     "short": "",
     "sector": "Municipal buildings",
@@ -19256,12 +19752,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "building-fencing-offices-seshego-zone-3",
+    "muni": "LIM354",
     "name": "Fencing of Municipal Offices at Seshego Zone 3",
     "short": "",
     "sector": "Municipal buildings",
@@ -19405,12 +19905,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "building-fencing-offices-seshego-zone-8",
+    "muni": "LIM354",
     "name": "Fencing of Municipal Offices at Seshego Zone 8",
     "short": "",
     "sector": "Municipal buildings",
@@ -19554,12 +20058,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "building-fire-offices-ladanna",
+    "muni": "LIM354",
     "name": "Refurbishment of Fire Offices Ladanna",
     "short": "",
     "sector": "Municipal buildings",
@@ -19623,10 +20131,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "building-mankweng-fire-station",
+    "muni": "LIM354",
     "name": "Refurbishment of Mankweng Fire station",
     "short": "",
     "sector": "Municipal buildings",
@@ -19690,10 +20200,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "building-mankweng-unit-c-offices",
+    "muni": "LIM354",
     "name": "Mankweng Unit C Municipal Offices",
     "short": "",
     "sector": "Municipal buildings",
@@ -19763,12 +20275,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "building-provision-disability-access-buildings",
+    "muni": "LIM354",
     "name": "Provision of Disability access in all Municipal Buildings",
     "short": "",
     "sector": "Municipal buildings",
@@ -19960,12 +20476,17 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "building-renovation-offices-seshego-zone-1",
+    "muni": "LIM354",
     "name": "Renovation of Municipal offices at Seshego Zone 1",
     "short": "",
     "sector": "Municipal buildings",
@@ -20081,12 +20602,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "building-renovation-offices-seshego-zone-3",
+    "muni": "LIM354",
     "name": "Renovation of Municipal offices at Seshego Zone 3",
     "short": "",
     "sector": "Municipal buildings",
@@ -20202,12 +20727,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "building-renovation-offices-seshego-zone-8",
+    "muni": "LIM354",
     "name": "Renovation of Municipal offices at Seshego Zone 8",
     "short": "",
     "sector": "Municipal buildings",
@@ -20323,12 +20852,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "building-renovation-staff-accomodation",
+    "muni": "LIM354",
     "name": "Renovation of Municipal Staff Accomodation",
     "short": "",
     "sector": "Municipal buildings",
@@ -20524,12 +21057,16 @@
         "change": 2000000
       }
     ],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "building-revitalisation-mechanical-workshop",
+    "muni": "LIM354",
     "name": "Revitalisation of Municipal Mechanical Workshop",
     "short": "",
     "sector": "Municipal buildings",
@@ -20621,10 +21158,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "park-development-regional-parks-rural-areas",
+    "muni": "LIM354",
     "name": "Development of a regional parks In Rural Areas",
     "short": "",
     "sector": "Parks",
@@ -20893,10 +21432,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "park-fencing-outdoor-gym",
+    "muni": "LIM354",
     "name": "Fencing of Municipal Park with Outdoor Gym",
     "short": "",
     "sector": "Parks",
@@ -21001,12 +21542,17 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "park-game-reserve",
+    "muni": "LIM354",
     "name": "Refurbishment of Game Reserve facilities",
     "short": "",
     "sector": "Parks",
@@ -21362,12 +21908,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "park-greening-programme",
+    "muni": "LIM354",
     "name": "Greening programme",
     "short": "",
     "sector": "Parks",
@@ -21645,10 +22195,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "park-greening-programme-disteneng",
+    "muni": "LIM354",
     "name": "Greening Programme for Disteneng",
     "short": "",
     "sector": "Parks",
@@ -21871,12 +22423,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "park-greening-programme-sda-1",
+    "muni": "LIM354",
     "name": "Greening Programme for SDA 1",
     "short": "",
     "sector": "Parks",
@@ -22005,12 +22561,17 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8,
+      17
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "park-main-fountain-civic-centre",
+    "muni": "LIM354",
     "name": "Refurbishment of Main Water Fountain at Civic Centre Park",
     "short": "",
     "sector": "Parks",
@@ -22080,10 +22641,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "park-mankweng-unit-c",
+    "muni": "LIM354",
     "name": "Upgrading of Mankweng Unit C Park",
     "short": "",
     "sector": "Parks",
@@ -22249,12 +22812,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "park-nursery",
+    "muni": "LIM354",
     "name": "Upgrading of Municipal Nursery",
     "short": "",
     "sector": "Parks",
@@ -22329,12 +22896,16 @@
         "change": 100000
       }
     ],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "park-tom-naude",
+    "muni": "LIM354",
     "name": "Upgrading of Tom Naude Park",
     "short": "",
     "sector": "Parks",
@@ -22530,10 +23101,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "park-triangle",
+    "muni": "LIM354",
     "name": "Upgrading of Triangle Park",
     "short": "",
     "sector": "Parks",
@@ -22662,12 +23235,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "transport-bus-stops",
+    "muni": "LIM354",
     "name": "Rehabilitation of Bus Stops",
     "short": "",
     "sector": "Public transport",
@@ -22737,10 +23314,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "transport-bus-stops-2",
+    "muni": "LIM354",
     "name": "Upgrading of bus stops",
     "short": "",
     "sector": "Public transport",
@@ -22828,10 +23407,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "transport-daytime-layover",
+    "muni": "LIM354",
     "name": "Refurbishment of daytime layover facility",
     "short": "",
     "sector": "Public transport",
@@ -23061,12 +23642,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "transport-leeto-la-bus-route",
+    "muni": "LIM354",
     "name": "Rehabilitation of Leeto la Polokwane bus Route",
     "short": "",
     "sector": "Public transport",
@@ -23206,12 +23791,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      35
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "transport-non-motorised",
+    "muni": "LIM354",
     "name": "Construction of Non-Motorised Transport Facilities",
     "short": "",
     "sector": "Public transport",
@@ -23308,10 +23897,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "transport-provision-bus-stop-shelters",
+    "muni": "LIM354",
     "name": "Provision of Bus Stop Shelters",
     "short": "",
     "sector": "Public transport",
@@ -23521,12 +24112,17 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      20
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "transport-pt-indian-centre",
+    "muni": "LIM354",
     "name": "PT facilities Upgrade at Indian centre",
     "short": "",
     "sector": "Public transport",
@@ -23704,12 +24300,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "transport-transit-mall",
+    "muni": "LIM354",
     "name": "Upgrade of transit mall",
     "short": "",
     "sector": "Public transport",
@@ -23968,12 +24568,17 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "transport-upgrad-constr-trunk-route-wp1",
+    "muni": "LIM354",
     "name": "Upgrad & constr of Trunk route WP1",
     "short": "",
     "sector": "Public transport",
@@ -24096,12 +24701,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      8
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-access-feke",
+    "muni": "LIM354",
     "name": "Upgrading of Access road to Feke",
     "short": "",
     "sector": "Roads",
@@ -24226,10 +24835,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-access-ga-thaba-molepo-chuene",
+    "muni": "LIM354",
     "name": "Upgrading of access Roads from Ga Thaba in Molepo Chuene Maja cluster",
     "short": "",
     "sector": "Roads",
@@ -24364,10 +24975,12 @@
         "change": -800000
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-akl-rdp-section-sda1-luthuli",
+    "muni": "LIM354",
     "name": "Paving of AKl streets in RDP section SDA1 (Luthuli)",
     "short": "",
     "sector": "Roads",
@@ -24591,12 +25204,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-arterial-d3355-monotwane-matlala-clinic",
+    "muni": "LIM354",
     "name": "Upgrading of arterial road D3355 from Monotwane to Matlala clinic (ward 41)",
     "short": "",
     "sector": "Roads",
@@ -24785,12 +25402,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      41
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "road-arterial-d3383-setumong-mahoai-kgomo",
+    "muni": "LIM354",
     "name": "Upgrading of arterial road D3383 in Setumong via Mahoai to Kgomo school(Ward 43",
     "short": "",
     "sector": "Roads",
@@ -24932,12 +25553,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "road-arterial-d3413-ramakgaphola-gilead-d3390",
+    "muni": "LIM354",
     "name": "Upgrading of arterial road D3413 Ramakgaphola to Gilead road D3390",
     "short": "",
     "sector": "Roads",
@@ -25001,10 +25626,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-arterial-d3472-ga-setati-mashobohleng",
+    "muni": "LIM354",
     "name": "Upgrading of arterial road D3472 Ga-Setati to Mashobohleng D3332",
     "short": "",
     "sector": "Roads",
@@ -25183,10 +25810,12 @@
         "change": -2000000
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-arterial-ditshweneng-maja-moshate",
+    "muni": "LIM354",
     "name": "Upgrading of arterial road from Ditshweneng to Maja Moshate",
     "short": "",
     "sector": "Roads",
@@ -25342,12 +25971,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "road-arterial-magongwa-village-d3378-d19",
+    "muni": "LIM354",
     "name": "Upgrading of arterial road in Magongwa village from road D3378 to road D19 (ward",
     "short": "",
     "sector": "Roads",
@@ -25472,10 +26105,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-arterial-moetagare-setumong-d3382",
+    "muni": "LIM354",
     "name": "Upgrading of arterial road from Moetagare in to Setumong D3382",
     "short": "",
     "sector": "Roads",
@@ -25600,10 +26235,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-arterial-phuti-tjatjaneng",
+    "muni": "LIM354",
     "name": "Upgrading of arterial road from Phuti to Tjatjaneng",
     "short": "",
     "sector": "Roads",
@@ -25667,10 +26304,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-arterial-r37-thokgwaneng-rdp",
+    "muni": "LIM354",
     "name": "Paving of Arterial road from R37 via Thokgwaneng RDP to",
     "short": "",
     "sector": "Roads",
@@ -25721,10 +26360,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-bendor-penina-park-flora-westenburg",
+    "muni": "LIM354",
     "name": "Rehabilitation of streets in polokwane (Bendor/Penina park/flora park and Westenburg)",
     "short": "",
     "sector": "Roads",
@@ -25918,10 +26559,12 @@
         "change": 658336
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-bendor-pierre-neethling-rhodesdrift",
+    "muni": "LIM354",
     "name": "Rehabilitation of streets in Bendor (Pierre, Neethling and Rhodesdrift)",
     "short": "",
     "sector": "Roads",
@@ -26100,12 +26743,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      21
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-benharris-zebediela-d19-08",
+    "muni": "LIM354",
     "name": "Paving of streets in Benharris from Zebediela to D19(ward 08)",
     "short": "",
     "sector": "Roads",
@@ -26251,12 +26898,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-beryl-gravel-asphalt-surfacing-parallel",
+    "muni": "LIM354",
     "name": "Upgrading of Beryl road from gravel to Asphalt surfacing parallel to the railway line leading to Celtic",
     "short": "",
     "sector": "Roads",
@@ -26482,12 +27133,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-beryl-veldspaat-mangnesiet",
+    "muni": "LIM354",
     "name": "Upgrading of Beryl from Veldspaat to Mangnesiet",
     "short": "",
     "sector": "Roads",
@@ -26635,12 +27290,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-bloodriver-main-mulautsi-high-school",
+    "muni": "LIM354",
     "name": "Paving of Bloodriver main road via Mulautsi high school to agriculture houses",
     "short": "",
     "sector": "Roads",
@@ -26747,12 +27406,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      10
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "road-bok",
+    "muni": "LIM354",
     "name": "Rehabilitation of Bok street",
     "short": "",
     "sector": "Roads",
@@ -26909,12 +27572,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-bok-thabo-mbeki-deve",
+    "muni": "LIM354",
     "name": "Rehabilitation of Bok street from Thabo Mbeki street to Deve",
     "short": "",
     "sector": "Roads",
@@ -27046,12 +27713,16 @@
         "change": 5546234
       }
     ],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-boom-devenish-excelsior",
+    "muni": "LIM354",
     "name": "Rehabilitation of Boom from Devenish to Excelsior",
     "short": "",
     "sector": "Roads",
@@ -27290,12 +27961,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-boshoff-marshall-mcdonalds",
+    "muni": "LIM354",
     "name": "Rehabilitation of Boshoff from Marshall to McDonalds",
     "short": "",
     "sector": "Roads",
@@ -27383,12 +28058,16 @@
         "change": 6333409
       }
     ],
+    "cWards": [
+      20
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-burger",
+    "muni": "LIM354",
     "name": "Rehabilitation of Burger street",
     "short": "",
     "sector": "Roads",
@@ -27670,12 +28349,16 @@
         "change": 260870
       }
     ],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-bus-r71-dinokeng-between-mshongoville",
+    "muni": "LIM354",
     "name": "Upgrading of Bus road from R71 to Dinokeng between Mshongoville Gashiloane to Ma",
     "short": "",
     "sector": "Roads",
@@ -27810,10 +28493,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-campell",
+    "muni": "LIM354",
     "name": "Rehabilitation of Campell street",
     "short": "",
     "sector": "Roads",
@@ -27956,12 +28641,17 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-ceres-45",
+    "muni": "LIM354",
     "name": "Paving of internal street at Ceres(Ward 45)",
     "short": "",
     "sector": "Roads",
@@ -28068,12 +28758,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      45
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "road-city-traffic-licensing-centre",
+    "muni": "LIM354",
     "name": "Upgrading of City traffic and licensing centre",
     "short": "",
     "sector": "Roads",
@@ -28269,12 +28963,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      26
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "road-compensatie",
+    "muni": "LIM354",
     "name": "Rehabilitation of Compensatie street",
     "short": "",
     "sector": "Roads",
@@ -28390,12 +29088,16 @@
         "change": 456522
       }
     ],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-completion-links-sanral-network",
+    "muni": "LIM354",
     "name": "Completion of the links to SANRAL roads network",
     "short": "",
     "sector": "Roads",
@@ -28611,10 +29313,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-completion-malesa-motsepe",
+    "muni": "LIM354",
     "name": "Completion of Malesa to Motsepe road",
     "short": "",
     "sector": "Roads",
@@ -28678,12 +29382,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "road-completion-mamotintane",
+    "muni": "LIM354",
     "name": "Completion of Mamotintane road",
     "short": "",
     "sector": "Roads",
@@ -28747,12 +29455,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "road-d1809-gamaboi-joining-d3040-laastehoop",
+    "muni": "LIM354",
     "name": "Upgrading of D1809 from Gamaboi joining D3040 to Laastehoop",
     "short": "",
     "sector": "Roads",
@@ -28796,10 +29508,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-d3432-ga-mosi-gilead-se",
+    "muni": "LIM354",
     "name": "Upgrading of road D3432 from Ga-Mosi(Gilead road) via Se",
     "short": "",
     "sector": "Roads",
@@ -28924,10 +29638,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-d3989-ga-mamabolo-itireleng",
+    "muni": "LIM354",
     "name": "Upgrading of road D3989 Ga-mamabolo to itireleng",
     "short": "",
     "sector": "Roads",
@@ -29019,12 +29735,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      5
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "road-damaged-signage-city-cbd",
+    "muni": "LIM354",
     "name": "Refurbishment of Damaged Road signage in the City CBD",
     "short": "",
     "sector": "Roads",
@@ -29267,10 +29987,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-dendron-dr-robot-witklip-market",
+    "muni": "LIM354",
     "name": "Rehabilitation of Dendron Road from Polokwane Dr Robot to Witklip street, Market",
     "short": "",
     "sector": "Roads",
@@ -29500,12 +30222,16 @@
         "change": 1434783
       }
     ],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-dewet-outspan-diemee",
+    "muni": "LIM354",
     "name": "Rehabilitation of Dewet street from Outspan street to Diemee",
     "short": "",
     "sector": "Roads",
@@ -29677,12 +30403,16 @@
         "change": 5521217
       }
     ],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-disteneng",
+    "muni": "LIM354",
     "name": "Paving of internal street at Disteneng",
     "short": "",
     "sector": "Roads",
@@ -29833,12 +30563,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-dorp",
+    "muni": "LIM354",
     "name": "Rehabilitation of Dorp street",
     "short": "",
     "sector": "Roads",
@@ -30198,12 +30932,16 @@
         "change": 396975
       }
     ],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-dual-carriageway-access-mankweng",
+    "muni": "LIM354",
     "name": "Dual Carriageway access road to Mankweng",
     "short": "",
     "sector": "Roads",
@@ -30422,12 +31160,16 @@
         "change": 12500000
       }
     ],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "road-dwars-connecting-ext-40-78",
+    "muni": "LIM354",
     "name": "Paving of Dwars Street Connecting ext 40 and 78(Ward 08)",
     "short": "",
     "sector": "Roads",
@@ -30560,12 +31302,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      8
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-dwars-zebediela-greenside-primary-school",
+    "muni": "LIM354",
     "name": "Paving of Dwars street from Zebediela street to Greenside primary school",
     "short": "",
     "sector": "Roads",
@@ -30670,12 +31416,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-emerald",
+    "muni": "LIM354",
     "name": "Rehabilitation of Emerald street",
     "short": "",
     "sector": "Roads",
@@ -30780,12 +31530,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-extension-106-main-taxi-14",
+    "muni": "LIM354",
     "name": "Paving of Extension 106 Main Taxi road(Ward 14)",
     "short": "",
     "sector": "Roads",
@@ -30849,12 +31603,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-extension-75-14",
+    "muni": "LIM354",
     "name": "Paving of internal streets in Extension 75 (Ward 14)",
     "short": "",
     "sector": "Roads",
@@ -30918,12 +31676,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-ga-mamphaka-spitzkop-34",
+    "muni": "LIM354",
     "name": "Upgrading of road from Ga Mamphaka to Spitzkop (ward 34)",
     "short": "",
     "sector": "Roads",
@@ -31117,12 +31879,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      34
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "road-ga-rankhuwe",
+    "muni": "LIM354",
     "name": "Paving of internal street in Ga Rankhuwe)",
     "short": "",
     "sector": "Roads",
@@ -31242,12 +32008,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      35
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "road-ga-thoka-reservoir-makanye-4034",
+    "muni": "LIM354",
     "name": "Paving of road in ga Thoka from reservior to Makanye 4034(ward 27)",
     "short": "",
     "sector": "Roads",
@@ -31449,12 +32219,17 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      27,
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "road-ga-ujane-d3363-40",
+    "muni": "LIM354",
     "name": "Paving of Internal Street in Ga Ujane to D3363 (ward 40)",
     "short": "",
     "sector": "Roads",
@@ -31596,12 +32371,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "road-general-joubert-between-suid-marshal",
+    "muni": "LIM354",
     "name": "Rehabilitation of General Joubert street between Suid street and Marshal street",
     "short": "",
     "sector": "Roads",
@@ -31701,12 +32480,16 @@
         "change": 800000
       }
     ],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-gravel-tar-28th-zone-seshego",
+    "muni": "LIM354",
     "name": "Upgrading of gravel road to tar at 28th Street in Zone A Seshego",
     "short": "",
     "sector": "Roads",
@@ -31862,12 +32645,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-gravel-tar-29th-zone-seshego",
+    "muni": "LIM354",
     "name": "Upgrading of gravel road to tar at 29th Street in Zone A Seshego",
     "short": "",
     "sector": "Roads",
@@ -32023,12 +32810,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-gravel-tar-30th-zone-seshego",
+    "muni": "LIM354",
     "name": "Upgrading of gravel road to tar at 30th Street in Zone A Seshego",
     "short": "",
     "sector": "Roads",
@@ -32184,12 +32975,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-hospital-link",
+    "muni": "LIM354",
     "name": "Hospital Link Road",
     "short": "",
     "sector": "Roads",
@@ -32292,12 +33087,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-hospital-view-1-2",
+    "muni": "LIM354",
     "name": "Hospital View Roads 1 and 2",
     "short": "",
     "sector": "Roads",
@@ -32400,12 +33199,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-hospital-view-additional",
+    "muni": "LIM354",
     "name": "Hospital View Additional Roads",
     "short": "",
     "sector": "Roads",
@@ -32626,12 +33429,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-industrial-areas-opposite",
+    "muni": "LIM354",
     "name": "Rehabilitation of Internal Street at the Polokwane industrial Areas Opposite S",
     "short": "",
     "sector": "Roads",
@@ -32719,12 +33526,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-jorrisen-munnik-ave-dahl",
+    "muni": "LIM354",
     "name": "Rehabilitation of Jorrisen from Munnik ave to Dahl",
     "short": "",
     "sector": "Roads",
@@ -32973,12 +33784,17 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-kgaka-duif-uil",
+    "muni": "LIM354",
     "name": "Rehabilitation of Kgaka street Duif street and Uil street",
     "short": "",
     "sector": "Roads",
@@ -33066,12 +33882,16 @@
         "change": 3663433
       }
     ],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-kopermyn-ga-maja",
+    "muni": "LIM354",
     "name": "Paving of Kopermyn internal road Ga- Maja",
     "short": "",
     "sector": "Roads",
@@ -33178,12 +33998,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      2
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "road-ladanna",
+    "muni": "LIM354",
     "name": "Rehabilitation of roads in Ladanna",
     "short": "",
     "sector": "Roads",
@@ -33299,12 +34123,16 @@
         "change": 1125000
       }
     ],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-ladanna-annadale-pietersburg",
+    "muni": "LIM354",
     "name": "Rehabilitation of Internal streets at Ladanna (Annadale)Pietersburg street",
     "short": "",
     "sector": "Roads",
@@ -33433,12 +34261,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-landross-mare",
+    "muni": "LIM354",
     "name": "Rehabilitation of Landross Mare street",
     "short": "",
     "sector": "Roads",
@@ -33543,12 +34375,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-leokama-moshung",
+    "muni": "LIM354",
     "name": "Upgrading of road from Leokama to Moshung",
     "short": "",
     "sector": "Roads",
@@ -33640,12 +34476,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      18
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "road-linking-r101-roodepoort-kuschke-agricultural",
+    "muni": "LIM354",
     "name": "Rehabilitation of road linking R101 to Roodepoort to Kuschke Agricultural School",
     "short": "",
     "sector": "Roads",
@@ -33716,10 +34556,12 @@
         "change": 3043478
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-lonsdale-percy-clinic-flora",
+    "muni": "LIM354",
     "name": "Lonsdale to Percy Clinic via Flora upgrading of ro",
     "short": "",
     "sector": "Roads",
@@ -33792,12 +34634,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      30
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "road-mankgaile-ga-mokoatedi-d4040-until",
+    "muni": "LIM354",
     "name": "Paving of internal streets at Mankgaile, Ga-Mokoatedi to D4040 until GaRachidi",
     "short": "",
     "sector": "Roads",
@@ -34013,12 +34859,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "road-mankgaile-ga-mokoatedi-d4040-until-2",
+    "muni": "LIM354",
     "name": "Paving of internal streets at Mankgaile Ga-Mokoatedi to D4040 until GaRachidi Phase 2",
     "short": "",
     "sector": "Roads",
@@ -34091,12 +34941,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "road-mankweng-traffic-licensing-testing-centre",
+    "muni": "LIM354",
     "name": "Construction of Mankweng Traffic and Licensing Testing Centre",
     "short": "",
     "sector": "Roads",
@@ -34385,12 +35239,16 @@
         "change": -1000000
       }
     ],
+    "cWards": [
+      26
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "road-mankweng-unit-pulamadibogo-lg",
+    "muni": "LIM354",
     "name": "Paving of internal street in Mankweng Unit A to Pulamadibogo street from LG to",
     "short": "",
     "sector": "Roads",
@@ -34532,12 +35390,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "road-matobole-silicon",
+    "muni": "LIM354",
     "name": "Upgrading of road from Matobole to Silicon",
     "short": "",
     "sector": "Roads",
@@ -34677,10 +35539,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-meteor-munnik-pierre",
+    "muni": "LIM354",
     "name": "Rehabilitation of Meteor from Munnik to Pierre",
     "short": "",
     "sector": "Roads",
@@ -34832,12 +35696,16 @@
         "change": 3869309
       }
     ],
+    "cWards": [
+      21
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-mohlonong-kalkspruit",
+    "muni": "LIM354",
     "name": "Upgrading of road from Mohlonong to Kalkspruit",
     "short": "",
     "sector": "Roads",
@@ -34979,10 +35847,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-moletjie-ga-makibelo-hlahla-ring",
+    "muni": "LIM354",
     "name": "Paving of internal street in Moletjie Ga-Makibelo to Hlahla ring road(ward 38)",
     "short": "",
     "sector": "Roads",
@@ -35098,12 +35968,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      38
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "road-monyoaneng-lonsdale",
+    "muni": "LIM354",
     "name": "Upgrading of road from Monyoaneng to Lonsdale",
     "short": "",
     "sector": "Roads",
@@ -35237,10 +36111,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-mountain-view-2",
+    "muni": "LIM354",
     "name": "Paving of internal street in Mountain view (phase 2)",
     "short": "",
     "sector": "Roads",
@@ -35389,12 +36265,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "road-names-boards-city-cbd",
+    "muni": "LIM354",
     "name": "Refurbishment of Street Names Boards in the City CBD",
     "short": "",
     "sector": "Roads",
@@ -35664,10 +36544,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-nirvana-extension",
+    "muni": "LIM354",
     "name": "Upgrading of streets in Nirvana extension",
     "short": "",
     "sector": "Roads",
@@ -35816,12 +36698,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-nobody-mothapo",
+    "muni": "LIM354",
     "name": "Upgrading of road from Nobody Traffic circle to Moshate Mothapo",
     "short": "",
     "sector": "Roads",
@@ -35939,10 +36825,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-oost",
+    "muni": "LIM354",
     "name": "Rehabilitation of Oost street",
     "short": "",
     "sector": "Roads",
@@ -36113,12 +37001,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-phomolong-makgwareng",
+    "muni": "LIM354",
     "name": "Upgrading of road from Phomolong to Makgwareng",
     "short": "",
     "sector": "Roads",
@@ -36260,10 +37152,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-planning-design-public-space-nmt",
+    "muni": "LIM354",
     "name": "Planning, Design, and Construction of public space NMT, street scaping, and lighting to create",
     "short": "",
     "sector": "Roads",
@@ -36333,12 +37227,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-planning-service-dalmada",
+    "muni": "LIM354",
     "name": "Planning for construction of service road in Dalmada",
     "short": "",
     "sector": "Roads",
@@ -36442,12 +37340,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      20
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "road-ptng-nelson-mandela-rissik-sandriver",
+    "muni": "LIM354",
     "name": "PTNG Rehabilitation of Nelson Mandela Road from Rissik to Sandriver bridge",
     "short": "",
     "sector": "Roads",
@@ -36535,12 +37437,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-r71-link-n1-pass",
+    "muni": "LIM354",
     "name": "Upgrading R71 link to the N1 by- pass",
     "short": "",
     "sector": "Roads",
@@ -36645,12 +37551,17 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      20
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-rabie",
+    "muni": "LIM354",
     "name": "Rehabilitation of Rabie street",
     "short": "",
     "sector": "Roads",
@@ -36918,12 +37829,16 @@
         "change": 260870
       }
     ],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-railway",
+    "muni": "LIM354",
     "name": "Rehabilitation of Railway street",
     "short": "",
     "sector": "Roads",
@@ -37118,12 +38033,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-ralema-primary-school-krukutje-ga",
+    "muni": "LIM354",
     "name": "Upgrading of road from Ralema primary school via Krukutje Ga Mmasehla Ga legod",
     "short": "",
     "sector": "Roads",
@@ -37273,10 +38192,12 @@
         "change": -2000000
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-ridge-connecting-ivy-park-ivydale",
+    "muni": "LIM354",
     "name": "Paving of Ridge Road connecting ivy park and Ivydale",
     "short": "",
     "sector": "Roads",
@@ -37340,12 +38261,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-ring-university-toronto",
+    "muni": "LIM354",
     "name": "Paving of internal ring roads to University road in Toronto",
     "short": "",
     "sector": "Roads",
@@ -37479,12 +38404,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "road-sehwibidung-anglican-church",
+    "muni": "LIM354",
     "name": "Paving of Sehwibidung road from Anglican church",
     "short": "",
     "sector": "Roads",
@@ -37587,12 +38516,16 @@
         "change": -4000000
       }
     ],
+    "cWards": [
+      18
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "road-sengatane-d3330-chebeng-09",
+    "muni": "LIM354",
     "name": "Paving of road from Sengatane (D3330) to Chebeng (ward 09)",
     "short": "",
     "sector": "Roads",
@@ -37759,12 +38692,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      16
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "road-seshego",
+    "muni": "LIM354",
     "name": "Rehabilitation of roads in Seshego",
     "short": "",
     "sector": "Roads",
@@ -37858,10 +38795,12 @@
         "change": 1778174
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-seshego-cluster",
+    "muni": "LIM354",
     "name": "Rehabilitation of streets in Seshego Cluster",
     "short": "",
     "sector": "Roads",
@@ -38001,10 +38940,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-seshego-zone-1",
+    "muni": "LIM354",
     "name": "Paving of internal streets in Seshego Zone 1",
     "short": "",
     "sector": "Roads",
@@ -38224,12 +39165,18 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-seshego-zone-2",
+    "muni": "LIM354",
     "name": "Paving of internal streets in Seshego Zone 2",
     "short": "",
     "sector": "Roads",
@@ -38463,12 +39410,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-seshego-zone-3",
+    "muni": "LIM354",
     "name": "Paving of internal streets in Seshego Zone 3",
     "short": "",
     "sector": "Roads",
@@ -38700,12 +39651,17 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      37,
+      10
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-seshego-zone-4",
+    "muni": "LIM354",
     "name": "Paving of internal streets in Seshego Zone 4",
     "short": "",
     "sector": "Roads",
@@ -38795,12 +39751,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-seshego-zone-5",
+    "muni": "LIM354",
     "name": "Paving of internal streets in Seshego Zone 5",
     "short": "",
     "sector": "Roads",
@@ -38987,12 +39947,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      11
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-seshego-zone-6",
+    "muni": "LIM354",
     "name": "Paving of internal streets in Seshego Zone 6",
     "short": "",
     "sector": "Roads",
@@ -39240,12 +40204,17 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      37,
+      10
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-seshego-zone-8",
+    "muni": "LIM354",
     "name": "Paving of internal streets in Seshego Zone 8",
     "short": "",
     "sector": "Roads",
@@ -39468,12 +40437,17 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-showground",
+    "muni": "LIM354",
     "name": "Rehabilitation of Showground road",
     "short": "",
     "sector": "Roads",
@@ -39533,12 +40507,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      20
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "road-side-walk-city-cbd",
+    "muni": "LIM354",
     "name": "Refurbishment Side walk in the City CBD Street",
     "short": "",
     "sector": "Roads",
@@ -39702,12 +40680,16 @@
         "change": 195492
       }
     ],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-spitzkop-segwasi",
+    "muni": "LIM354",
     "name": "Upgrading of road from Spitzkop to Segwasi",
     "short": "",
     "sector": "Roads",
@@ -39901,10 +40883,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-tshebela-moshate",
+    "muni": "LIM354",
     "name": "Tarring of Road from Tshebela to Moshate Phase 1 and Phase 2",
     "short": "",
     "sector": "Roads",
@@ -40197,10 +41181,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "road-thakgalang",
+    "muni": "LIM354",
     "name": "Paving of streets in Thakgalang",
     "short": "",
     "sector": "Roads",
@@ -40308,12 +41294,17 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      37,
+      10
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "road-thlathlanganya",
+    "muni": "LIM354",
     "name": "Paving of Thlathlanganya Roads",
     "short": "",
     "sector": "Roads",
@@ -40390,12 +41381,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "road-traffic-court-ladana",
+    "muni": "LIM354",
     "name": "Construction of Municipal Traffic Court at Ladana Traffic",
     "short": "",
     "sector": "Roads",
@@ -40483,12 +41478,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-university-makanye-primary-school-07",
+    "muni": "LIM354",
     "name": "Paving of internal street from University road to Makanye primary school(Ward 07)",
     "short": "",
     "sector": "Roads",
@@ -40670,12 +41669,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      27
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "road-veldspad",
+    "muni": "LIM354",
     "name": "Rehabilitation of Veldspad Road",
     "short": "",
     "sector": "Roads",
@@ -40780,12 +41783,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-voortrekker",
+    "muni": "LIM354",
     "name": "Rehabilitation of Voortrekker Street",
     "short": "",
     "sector": "Roads",
@@ -40901,12 +41908,16 @@
         "change": 391304
       }
     ],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-westernburg-rdp-section",
+    "muni": "LIM354",
     "name": "Paving of streets in Westernburg RDP Section",
     "short": "",
     "sector": "Roads",
@@ -41103,12 +42114,16 @@
         "change": -1000000
       }
     ],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "road-zebediela-ext-44",
+    "muni": "LIM354",
     "name": "Upgrading of Zebediela road at Ext 44",
     "short": "",
     "sector": "Roads",
@@ -41196,12 +42211,16 @@
         "change": 14347826
       }
     ],
+    "cWards": [
+      8
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "sanitation-ablution-mankweng-parks-25-26",
+    "muni": "LIM354",
     "name": "Construction of Ablution Facilities at Mankweng Parks (Ward 25 and 26)",
     "short": "",
     "sector": "Sanitation",
@@ -41375,12 +42394,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "sanitation-emergency-mankweng-wwtw",
+    "muni": "LIM354",
     "name": "Emergency Rehabilitation of the Mankweng WWTW",
     "short": "",
     "sector": "Sanitation",
@@ -41454,12 +42477,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "sanitation-public-toilets",
+    "muni": "LIM354",
     "name": "Refurbishment of Municipal Public toilets",
     "short": "",
     "sector": "Sanitation",
@@ -41656,10 +42683,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "sanitation-regional-waste-treatment-plant-2b",
+    "muni": "LIM354",
     "name": "Regional Waste Water Treatment Plant Phase 2B",
     "short": "",
     "sector": "Sanitation",
@@ -42062,12 +43091,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "sanitation-regional-waste-treatment-plant-2c",
+    "muni": "LIM354",
     "name": "Regional Waste water treatment plant phase 2C",
     "short": "",
     "sector": "Sanitation",
@@ -42211,12 +43244,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "sanitation-regional-waste-treatment-plant-outfall",
+    "muni": "LIM354",
     "name": "Regional Waste Water Treatment Plant- Outfall Sewers phase 1",
     "short": "",
     "sector": "Sanitation",
@@ -42398,10 +43435,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "sanitation-seshego-wwtw-2",
+    "muni": "LIM354",
     "name": "Refurbishment of Seshego WWTW Phase 2",
     "short": "",
     "sector": "Sanitation",
@@ -42661,12 +43700,18 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      11,
+      12,
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "sanitation-waste-reclamation",
+    "muni": "LIM354",
     "name": "Waste Water Reclamation",
     "short": "",
     "sector": "Sanitation",
@@ -42741,10 +43786,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "sanitation-wwtw-2",
+    "muni": "LIM354",
     "name": "Refurbishment of Polokwane WWTW phase 2",
     "short": "",
     "sector": "Sanitation",
@@ -42904,12 +43951,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "sanitation-x108-design-implementation-engineering-services",
+    "muni": "LIM354",
     "name": "Polokwane X108 Design, and implementation of internal engineering services Sewer",
     "short": "",
     "sector": "Sanitation",
@@ -43133,12 +44184,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "sport-chuene-maja-sports-complex",
+    "muni": "LIM354",
     "name": "Chuene Maja sports complex",
     "short": "",
     "sector": "Sport",
@@ -43402,12 +44457,17 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      1,
+      20
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "sport-courts-netball-volley-ball",
+    "muni": "LIM354",
     "name": "Refurbishment of Municipal Courts (Netball and Volley ball",
     "short": "",
     "sector": "Sport",
@@ -43499,10 +44559,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "sport-eastern-pavilion-seshego-stadium",
+    "muni": "LIM354",
     "name": "Construction of New Eastern pavilion at Seshego Stadium",
     "short": "",
     "sector": "Sport",
@@ -43655,12 +44717,18 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13,
+      11,
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "sport-ext-44-78-sports-recreation",
+    "muni": "LIM354",
     "name": "EXT 44/78 Sports and Recreation Facility",
     "short": "",
     "sector": "Sport",
@@ -43780,10 +44848,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "sport-laastehoop-complex",
+    "muni": "LIM354",
     "name": "Construction of Laastehoop sport complex",
     "short": "",
     "sector": "Sport",
@@ -43869,10 +44939,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "sport-mankweng-stadium",
+    "muni": "LIM354",
     "name": "Construction of Mankweng Stadium",
     "short": "",
     "sector": "Sport",
@@ -44272,12 +45344,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "sport-mohlonong-stadium",
+    "muni": "LIM354",
     "name": "Upgrading of Mohlonong stadium",
     "short": "",
     "sector": "Sport",
@@ -44570,12 +45646,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "sport-nirvana-stadium",
+    "muni": "LIM354",
     "name": "Upgrading of Nirvana stadium",
     "short": "",
     "sector": "Sport",
@@ -44888,12 +45968,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "sport-procurement-conference-tables-chairs-peter",
+    "muni": "LIM354",
     "name": "Procurement of Conference Tables and Chairs for (Peter Mokaba Stadium) Executive lounge (1st",
     "short": "",
     "sector": "Sport",
@@ -45099,10 +46183,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "sport-refurbish-roof-walls-netball-volleyball",
+    "muni": "LIM354",
     "name": "Refurbish roof and walls at Netball and Volleyball Courts",
     "short": "",
     "sector": "Sport",
@@ -45172,10 +46258,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "sport-safe-hub",
+    "muni": "LIM354",
     "name": "Construction of Safe Hub",
     "short": "",
     "sector": "Sport",
@@ -45262,12 +46350,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      13
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "sport-seshego-swimming-pool",
+    "muni": "LIM354",
     "name": "Refurbishment of the Seshego Swimming Pool",
     "short": "",
     "sector": "Sport",
@@ -45438,12 +46530,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "showground-upgrade",
+    "muni": "LIM354",
     "name": "Upgrading of Show ground facility",
     "short": "",
     "sector": "Sport",
@@ -45610,10 +46706,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "sport-softball-stadium-city-cluster",
+    "muni": "LIM354",
     "name": "Construction of Softball stadium in City Cluster",
     "short": "",
     "sector": "Sport",
@@ -46089,12 +47187,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "sport-tibane-stadium",
+    "muni": "LIM354",
     "name": "Tibane Stadium",
     "short": "",
     "sector": "Sport",
@@ -46221,10 +47323,12 @@
         "change": -2000000
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "stormwater-canal",
+    "muni": "LIM354",
     "name": "Stormwater Canal",
     "short": "",
     "sector": "Stormwater",
@@ -46317,10 +47421,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "stormwater-canal-extension-44-1-2",
+    "muni": "LIM354",
     "name": "Construction of storm water Canal at Extension 44 - Phase 1 and Phase 2",
     "short": "",
     "sector": "Stormwater",
@@ -46449,12 +47555,17 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8,
+      17
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "stormwater-canal-extension-73",
+    "muni": "LIM354",
     "name": "Construction of storm water Canal at Extension 73",
     "short": "",
     "sector": "Stormwater",
@@ -46559,12 +47670,17 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8,
+      17
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "stormwater-canal-extension-78",
+    "muni": "LIM354",
     "name": "Construction of storm water Canal at Extension 78",
     "short": "",
     "sector": "Stormwater",
@@ -46628,12 +47744,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      8
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "stormwater-channel-thutu-seshego-zone-4",
+    "muni": "LIM354",
     "name": "Upgrading of Storm water Channel at Thutu Street at Seshego zone 4",
     "short": "",
     "sector": "Stormwater",
@@ -46820,12 +47940,16 @@
         "change": -1000000
       }
     ],
+    "cWards": [
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "stormwater-completion-legae-la-batho",
+    "muni": "LIM354",
     "name": "Completion of storm water upgrade in Legae La batho Legae la",
     "short": "",
     "sector": "Stormwater",
@@ -46900,12 +48024,16 @@
         "change": 319343
       }
     ],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "stormwater-drainage-stores-ladanna",
+    "muni": "LIM354",
     "name": "Upgrading of Storm water drainage system at Stores Ladanna",
     "short": "",
     "sector": "Stormwater",
@@ -47010,12 +48138,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "stormwater-ext-76",
+    "muni": "LIM354",
     "name": "Upgrading of storm water in Polokwane ext. 76",
     "short": "",
     "sector": "Stormwater",
@@ -47118,10 +48250,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "stormwater-flood-repair-futura-sandriver-stream",
+    "muni": "LIM354",
     "name": "Flood Repair and Stormwater upgrade in Futura Street to Sandriver stream",
     "short": "",
     "sector": "Stormwater",
@@ -47388,6 +48522,11 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      20,
+      6,
+      23
+    ],
     "clusters": [
       "Mankweng",
       "City"
@@ -47395,6 +48534,7 @@
   },
   {
     "id": "stormwater-ga-semenya",
+    "muni": "LIM354",
     "name": "Construction of Storm Water in Ga Semenya",
     "short": "",
     "sector": "Stormwater",
@@ -47501,12 +48641,17 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      38,
+      36
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "stormwater-ivypark-emperor",
+    "muni": "LIM354",
     "name": "Upgrading of stormwater in Ivypark (Emperor)",
     "short": "",
     "sector": "Stormwater",
@@ -47777,12 +48922,16 @@
         "change": 800000
       }
     ],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "stormwater-makanye",
+    "muni": "LIM354",
     "name": "Construction of storm water on Makanye road",
     "short": "",
     "sector": "Stormwater",
@@ -47988,12 +49137,17 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      27,
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "stormwater-mankweng",
+    "muni": "LIM354",
     "name": "Stormwater in Mankweng",
     "short": "",
     "sector": "Stormwater",
@@ -48120,12 +49274,16 @@
         "change": -1500000
       }
     ],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "stormwater-mankweng-unit-g-next-lg",
+    "muni": "LIM354",
     "name": "Upgrading of storm water system in Mankweng Unit G next to LG",
     "short": "",
     "sector": "Stormwater",
@@ -48331,12 +49489,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      26
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "stormwater-mdrg-city",
+    "muni": "LIM354",
     "name": "MDRG Upgrading of storm water in the city",
     "short": "",
     "sector": "Stormwater",
@@ -48553,10 +49715,12 @@
         "change": 8695652
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "stormwater-seshego",
+    "muni": "LIM354",
     "name": "Upgrading of Storm Water in Seshego",
     "short": "",
     "sector": "Stormwater",
@@ -48889,12 +50053,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "stormwater-sterpark-flora-park-fauna",
+    "muni": "LIM354",
     "name": "Upgrading of Storm Water Storm Water in Sterpark; Flora Park; and Fauna Park",
     "short": "",
     "sector": "Stormwater",
@@ -49081,12 +50249,17 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      20
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "waste-aganang-landfill-fence",
+    "muni": "LIM354",
     "name": "Upgrading of Aganang landfill fence",
     "short": "",
     "sector": "Waste",
@@ -49226,10 +50399,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "waste-extension-landfill-site-weltevreden",
+    "muni": "LIM354",
     "name": "Extension of landfill site(Weltevreden)",
     "short": "",
     "sector": "Waste",
@@ -49515,10 +50690,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "waste-ga-chuene-transfer-station-planning",
+    "muni": "LIM354",
     "name": "Ga- Chuene transfer station(Planning)",
     "short": "",
     "sector": "Waste",
@@ -49770,12 +50947,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "waste-ga-maja-transfer-station-planning",
+    "muni": "LIM354",
     "name": "Ga- Maja transfer station(Planning)",
     "short": "",
     "sector": "Waste",
@@ -50027,12 +51208,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "waste-gates-parameter-fence-webster-depot",
+    "muni": "LIM354",
     "name": "Gates and parameter fence at Webster depot",
     "short": "",
     "sector": "Waste",
@@ -50148,12 +51333,17 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      20
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "waste-ladanna-management-office",
+    "muni": "LIM354",
     "name": "Ladanna waste Management office refurbishment",
     "short": "",
     "sector": "Waste",
@@ -50223,10 +51413,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "waste-management-offices-ladanna",
+    "muni": "LIM354",
     "name": "Refurbishment of Waste Management offices Ladanna",
     "short": "",
     "sector": "Waste",
@@ -50394,12 +51586,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "waste-mankweng-transfer-station",
+    "muni": "LIM354",
     "name": "Upgrading of Mankweng transfer station",
     "short": "",
     "sector": "Waste",
@@ -50463,12 +51659,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      45
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "waste-mashashane-transfer-station",
+    "muni": "LIM354",
     "name": "Construction of Mashashane transfer station",
     "short": "",
     "sector": "Waste",
@@ -50608,12 +51808,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "waste-molepo-transfer-station",
+    "muni": "LIM354",
     "name": "Molepo Transfer Station",
     "short": "",
     "sector": "Waste",
@@ -50816,12 +52020,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "waste-rural-transfer-stations",
+    "muni": "LIM354",
     "name": "Construction of rural waste transfer stations",
     "short": "",
     "sector": "Waste",
@@ -50891,10 +52099,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "waste-seshego-transfer-station",
+    "muni": "LIM354",
     "name": "Seshego transfer station",
     "short": "",
     "sector": "Waste",
@@ -51073,12 +52283,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      12
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "waste-vaalkop-transfer-stations-electrification",
+    "muni": "LIM354",
     "name": "Vaalkop transfer stations Electrification",
     "short": "",
     "sector": "Waste",
@@ -51148,12 +52362,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      9
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "waste-weltevreden-landfill-site",
+    "muni": "LIM354",
     "name": "Rehabilitation of Weltevreden landfill site",
     "short": "",
     "sector": "Waste",
@@ -51414,10 +52632,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "waste-westenburg-transfer-station",
+    "muni": "LIM354",
     "name": "Westenburg Transfer Station",
     "short": "",
     "sector": "Waste",
@@ -51596,12 +52816,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "water-aganang-bulk-transfer-scheme",
+    "muni": "LIM354",
     "name": "Aganang Bulk Water Transfer Scheme",
     "short": "",
     "sector": "Water",
@@ -51828,12 +53052,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-aganang-rws-2-madietane",
+    "muni": "LIM354",
     "name": "Aganang RWS (2)(Madietane)",
     "short": "",
     "sector": "Water",
@@ -52093,12 +53321,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      41
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-aganang-rws-2-phetole",
+    "muni": "LIM354",
     "name": "Aganang RWS (2)(Phetole)",
     "short": "",
     "sector": "Water",
@@ -52229,12 +53461,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-aganang-rws-2-rammobola",
+    "muni": "LIM354",
     "name": "Aganang RWS (2)(Rammobola)",
     "short": "",
     "sector": "Water",
@@ -52428,12 +53664,16 @@
         "change": 3108898
       }
     ],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-aganang-rws-2-rampuru",
+    "muni": "LIM354",
     "name": "Aganang RWS (2)(Rampuru)",
     "short": "",
     "sector": "Water",
@@ -52540,12 +53780,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      45
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-aganang-rws-3-ga-piet",
+    "muni": "LIM354",
     "name": "Aganang RWS (3) (Ga-Piet)",
     "short": "",
     "sector": "Water",
@@ -52659,10 +53903,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "water-aganang-rws-3-kgabo-park",
+    "muni": "LIM354",
     "name": "Aganang RWS (3) (Kgabo Park)",
     "short": "",
     "sector": "Water",
@@ -52849,12 +54095,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      45
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-aganang-rws-3-mabiloane",
+    "muni": "LIM354",
     "name": "Aganang RWS (3) (Mabiloane)",
     "short": "",
     "sector": "Water",
@@ -52968,12 +54218,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      35
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "water-aganang-rws-3-rapitsi",
+    "muni": "LIM354",
     "name": "Aganang RWS (3) (Rapitsi)",
     "short": "",
     "sector": "Water",
@@ -53150,12 +54404,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      45
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-aganang-rws-3-wash-bank",
+    "muni": "LIM354",
     "name": "Aganang RWS (3) (Wash Bank)",
     "short": "",
     "sector": "Water",
@@ -53415,12 +54673,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-badimong-rws",
+    "muni": "LIM354",
     "name": "Badimong RWS",
     "short": "",
     "sector": "Water",
@@ -53714,10 +54976,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "water-bakone-rws-2-boratapelo",
+    "muni": "LIM354",
     "name": "Bakone RWS 2 Boratapelo",
     "short": "",
     "sector": "Water",
@@ -53901,12 +55165,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-bakone-rws-2-ga-phoffu",
+    "muni": "LIM354",
     "name": "Bakone RWS (2) (Ga-Phoffu)",
     "short": "",
     "sector": "Water",
@@ -54044,12 +55312,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-bakone-rws-2-moetagare",
+    "muni": "LIM354",
     "name": "Bakone RWS 2 Moetagare",
     "short": "",
     "sector": "Water",
@@ -54233,12 +55505,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-bakone-rws-2-ntlolane",
+    "muni": "LIM354",
     "name": "Bakone RWS (2) (Ntlolane)",
     "short": "",
     "sector": "Water",
@@ -54395,12 +55671,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-bakone-rws-3-ramokadikadi",
+    "muni": "LIM354",
     "name": "Bakone RWS (3) (Ramokadikadi)",
     "short": "",
     "sector": "Water",
@@ -54651,12 +55931,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      9
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "water-boyne-rws",
+    "muni": "LIM354",
     "name": "Boyne RWS",
     "short": "",
     "sector": "Water",
@@ -54968,12 +56252,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "water-bulk-sandriver-north-wellfields",
+    "muni": "LIM354",
     "name": "Polokwane Bulk Water Supply (Sandriver North Wellfields)",
     "short": "",
     "sector": "Water",
@@ -55277,12 +56565,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "water-bulk-sandriver-south-wellfields",
+    "muni": "LIM354",
     "name": "Polokwane Bulk Water Supply (Sandriver South Wellfields)",
     "short": "",
     "sector": "Water",
@@ -55450,12 +56742,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "water-bulk-sandriver-treatment-works",
+    "muni": "LIM354",
     "name": "Polokwane Bulk Water Supply (Sandriver Water Treatment Works)",
     "short": "",
     "sector": "Water",
@@ -55751,12 +57047,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "water-chuene-maja-fynbos",
+    "muni": "LIM354",
     "name": "Chuene Maja (Fynbos)",
     "short": "",
     "sector": "Water",
@@ -56008,12 +57308,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      1
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "water-chuene-maja-rws",
+    "muni": "LIM354",
     "name": "Chuene Maja RWS",
     "short": "",
     "sector": "Water",
@@ -56378,12 +57682,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      1
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "water-conservation-demand-management-rezoning",
+    "muni": "LIM354",
     "name": "Water conservation demand management and Rezoning",
     "short": "",
     "sector": "Water",
@@ -56509,10 +57817,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "water-development-malmane-wellfields",
+    "muni": "LIM354",
     "name": "Development of Malmane Wellfields",
     "short": "",
     "sector": "Water",
@@ -56620,10 +57930,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "water-drilling-boreholes-clusters",
+    "muni": "LIM354",
     "name": "Drilling of boreholes in all municipal clusters",
     "short": "",
     "sector": "Water",
@@ -56935,10 +58247,12 @@
         "change": 11000000
       }
     ],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "water-drilling-boreholes-sebati-village",
+    "muni": "LIM354",
     "name": "Drilling of Boreholes at Sebati Village",
     "short": "",
     "sector": "Water",
@@ -57037,12 +58351,17 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      5,
+      3
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "water-ground-protocol",
+    "muni": "LIM354",
     "name": "Ground water protocol",
     "short": "",
     "sector": "Water",
@@ -57106,10 +58425,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "water-houtriver-rws",
+    "muni": "LIM354",
     "name": "Houtriver RWS",
     "short": "",
     "sector": "Water",
@@ -57411,12 +58732,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      18
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "water-kalkspruit-aganang-42",
+    "muni": "LIM354",
     "name": "Kalkspruit Water Supply (Aganang Ward 42)",
     "short": "",
     "sector": "Water",
@@ -57691,12 +59016,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-laastehoop-rws",
+    "muni": "LIM354",
     "name": "Laastehoop RWS",
     "short": "",
     "sector": "Water",
@@ -57993,12 +59322,16 @@
         "change": -2137325
       }
     ],
+    "cWards": [
+      5
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "water-mankweng-rws",
+    "muni": "LIM354",
     "name": "Mankweng RWS",
     "short": "",
     "sector": "Water",
@@ -58307,12 +59640,17 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      27,
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "water-mankweng-rws-top-up",
+    "muni": "LIM354",
     "name": "Mankweng RWS (IUDG top-up)",
     "short": "",
     "sector": "Water",
@@ -58402,12 +59740,17 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      27,
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "water-mashashane-works-scheme",
+    "muni": "LIM354",
     "name": "Mashashane Water Works and water supply scheme",
     "short": "",
     "sector": "Water",
@@ -58710,12 +60053,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-molepo-rws",
+    "muni": "LIM354",
     "name": "Molepo RWS",
     "short": "",
     "sector": "Water",
@@ -59091,12 +60438,16 @@
         "change": 2000000
       }
     ],
+    "cWards": [
+      3
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "water-molepo-treatment-plant",
+    "muni": "LIM354",
     "name": "Molepo Water Treatment Plant",
     "short": "",
     "sector": "Water",
@@ -59285,12 +60636,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "water-moletjie-east-rws-2",
+    "muni": "LIM354",
     "name": "Moletjie East RWS 2",
     "short": "",
     "sector": "Water",
@@ -59627,12 +60982,16 @@
         "change": 5000000
       }
     ],
+    "cWards": [
+      36
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "water-moletjie-north-rws",
+    "muni": "LIM354",
     "name": "Moletjie North RWS",
     "short": "",
     "sector": "Water",
@@ -59908,12 +61267,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      35
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "water-moletjie-south-rws-bellingsgate-sepanapudi",
+    "muni": "LIM354",
     "name": "Moletjie South RWS (Bellingsgate and Sepanapudi)",
     "short": "",
     "sector": "Water",
@@ -60173,12 +61536,16 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      41
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "water-moletjie-south-rws-vaalkop",
+    "muni": "LIM354",
     "name": "Moletjie South RWS(Vaalkop)",
     "short": "",
     "sector": "Water",
@@ -60447,12 +61814,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      9
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "water-mothapo-rws",
+    "muni": "LIM354",
     "name": "Mothapo RWS",
     "short": "",
     "sector": "Water",
@@ -60797,12 +62168,16 @@
         "change": 2000000
       }
     ],
+    "cWards": [
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "water-olifantspoort-rws-mmotong-perekisi",
+    "muni": "LIM354",
     "name": "Olifantspoort RWS (Mmotong wa Perekisi)",
     "short": "",
     "sector": "Water",
@@ -61104,12 +62479,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      10
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "water-prepaid-meters",
+    "muni": "LIM354",
     "name": "Water Prepaid meters",
     "short": "",
     "sector": "Water",
@@ -61240,10 +62619,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "water-prepaid-meters-city-seshego-mankweng",
+    "muni": "LIM354",
     "name": "Installation of Prepaid Water Meters (City Seshego and Mankweng Cluster)",
     "short": "",
     "sector": "Water",
@@ -61504,10 +62885,12 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "water-replacement-ac-pipes-2",
+    "muni": "LIM354",
     "name": "Replacement of AC Pipes – Phase 2",
     "short": "",
     "sector": "Water",
@@ -61806,10 +63189,12 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "water-rooderpoort-reservoir",
+    "muni": "LIM354",
     "name": "Construction of Rooderpoort Reservoir",
     "short": "",
     "sector": "Water",
@@ -61912,12 +63297,17 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22,
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "water-securing-sand-river-south-north",
+    "muni": "LIM354",
     "name": "Securing of Sand river south, North and Seshego Boreholes",
     "short": "",
     "sector": "Water",
@@ -62037,12 +63427,18 @@
     ],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      11,
+      12,
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "water-segwasi-rws",
+    "muni": "LIM354",
     "name": "Segwasi RWS",
     "short": "",
     "sector": "Water",
@@ -62255,12 +63651,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "water-x108-design-implementation-engineering-services",
+    "muni": "LIM354",
     "name": "Polokwane X108 Design, and implementation of internal engineering services Water",
     "short": "",
     "sector": "Water",
@@ -62471,12 +63871,16 @@
       }
     ],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "prov-edu-mariphu-primary",
+    "muni": "LIM354",
     "name": "Mariphu Primary School",
     "short": "Mariphu Primary",
     "sector": "Education",
@@ -62602,12 +64006,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      36
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "prov-edu-nnatile-primary",
+    "muni": "LIM354",
     "name": "Nnatile Primary School (replaces Matuma Primary, closed)",
     "short": "Nnatile Primary",
     "sector": "Education",
@@ -62733,12 +64141,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      41
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-edu-mmamarama-secondary",
+    "muni": "LIM354",
     "name": "Mmamarama Secondary School",
     "short": "Mmamarama Secondary",
     "sector": "Education",
@@ -62870,12 +64282,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      9
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "prov-edu-mmaphuti-manamela-secondary",
+    "muni": "LIM354",
     "name": "Mmaphuti Manamela Secondary School",
     "short": "Mmaphuti Manamela Secondary",
     "sector": "Education",
@@ -63003,12 +64419,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-edu-thabakgone-primary",
+    "muni": "LIM354",
     "name": "Thabakgone Primary School",
     "short": "Thabakgone Primary",
     "sector": "Education",
@@ -63140,12 +64560,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "prov-edu-piet-hugo-primary",
+    "muni": "LIM354",
     "name": "Piet Hugo Primary School",
     "short": "Piet Hugo Primary",
     "sector": "Education",
@@ -63277,12 +64701,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "prov-edu-ralema-primary",
+    "muni": "LIM354",
     "name": "Ralema Primary School",
     "short": "Ralema Primary",
     "sector": "Education",
@@ -63377,12 +64805,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      36
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "prov-edu-thaba-dora-primary",
+    "muni": "LIM354",
     "name": "Thaba Dora Primary School",
     "short": "Thaba Dora Primary",
     "sector": "Education",
@@ -63520,12 +64952,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      5
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "prov-edu-mmasesha-primary",
+    "muni": "LIM354",
     "name": "Mmasesha Primary School",
     "short": "Mmasesha Primary",
     "sector": "Education",
@@ -63657,12 +65093,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      11
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "prov-edu-joel-sibasa-secondary",
+    "muni": "LIM354",
     "name": "Joel Sibasa Secondary School",
     "short": "Joel Sibasa Secondary",
     "sector": "Education",
@@ -63790,12 +65230,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      41
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-edu-makgongoana-secondary",
+    "muni": "LIM354",
     "name": "Makgongoana Secondary School",
     "short": "Makgongoana Secondary",
     "sector": "Education",
@@ -63890,12 +65334,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "prov-edu-makgofe-secondary",
+    "muni": "LIM354",
     "name": "Makgofe Secondary School",
     "short": "Makgofe Secondary",
     "sector": "Education",
@@ -64021,12 +65469,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      10
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "prov-edu-nkgopoleng-bakone-secondary",
+    "muni": "LIM354",
     "name": "Nkgopoleng Bakone Secondary School",
     "short": "Nkgopoleng Bakone Secondary",
     "sector": "Education",
@@ -64121,12 +65573,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-edu-mmaphekgo-primary",
+    "muni": "LIM354",
     "name": "Mmaphekgo Primary School",
     "short": "Mmaphekgo Primary",
     "sector": "Education",
@@ -64252,12 +65708,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-edu-phoffu-primary",
+    "muni": "LIM354",
     "name": "Phoffu Primary School (replaces Mmatlou Primary)",
     "short": "Phoffu Primary",
     "sector": "Education",
@@ -64389,12 +65849,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-edu-tibanefontein-primary",
+    "muni": "LIM354",
     "name": "Tibanefontein Primary School",
     "short": "Tibanefontein Primary",
     "sector": "Education",
@@ -64520,12 +65984,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-edu-utjane-primary",
+    "muni": "LIM354",
     "name": "Utjane Primary School",
     "short": "Utjane Primary",
     "sector": "Education",
@@ -64651,12 +66119,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-edu-laaste-hoop-primary",
+    "muni": "LIM354",
     "name": "Laaste Hoop Primary School",
     "short": "Laaste Hoop Primary",
     "sector": "Education",
@@ -64782,12 +66254,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      5
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "prov-edu-dibeng-primary",
+    "muni": "LIM354",
     "name": "Dibeng Primary School",
     "short": "Dibeng Primary",
     "sector": "Education",
@@ -64925,12 +66401,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-edu-ivy-park-primary",
+    "muni": "LIM354",
     "name": "Ivy Park Primary School",
     "short": "Ivy Park Primary",
     "sector": "Education",
@@ -65062,12 +66542,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "prov-edu-emdo-secondary",
+    "muni": "LIM354",
     "name": "Emdo Secondary School (new school)",
     "short": "Emdo Secondary",
     "sector": "Education",
@@ -65201,12 +66685,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      14
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "prov-edu-alf-makaleng-primary",
+    "muni": "LIM354",
     "name": "Alf Makaleng Primary School",
     "short": "Alf Makaleng Primary",
     "sector": "Education",
@@ -65261,12 +66749,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      11
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "prov-edu-april-makgakga-primary",
+    "muni": "LIM354",
     "name": "April Makgakga Primary School",
     "short": "April Makgakga Primary",
     "sector": "Education",
@@ -65321,12 +66813,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      16
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "prov-edu-bk-matlala-secondary",
+    "muni": "LIM354",
     "name": "B.K. Matlala Secondary School",
     "short": "B.K. Matlala Secondary",
     "sector": "Education",
@@ -65381,12 +66877,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-edu-jh-moloto-secondary",
+    "muni": "LIM354",
     "name": "J.H. Moloto Secondary School",
     "short": "J.H. Moloto Secondary",
     "sector": "Education",
@@ -65441,12 +66941,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      36
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "prov-edu-kgakoa-primary",
+    "muni": "LIM354",
     "name": "Kgakoa Primary School",
     "short": "Kgakoa Primary",
     "sector": "Education",
@@ -65501,12 +67005,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      36
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "prov-edu-kgalaka-primary",
+    "muni": "LIM354",
     "name": "Kgalaka Primary School",
     "short": "Kgalaka Primary",
     "sector": "Education",
@@ -65561,12 +67069,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      33
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "prov-edu-mapangula-primary",
+    "muni": "LIM354",
     "name": "Mapangula Primary School",
     "short": "Mapangula Primary",
     "sector": "Education",
@@ -65621,12 +67133,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      41
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-edu-mmanthe-primary",
+    "muni": "LIM354",
     "name": "Mmanthe Primary School",
     "short": "Mmanthe Primary",
     "sector": "Education",
@@ -65681,12 +67197,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      7
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "prov-edu-monyong-secondary",
+    "muni": "LIM354",
     "name": "Monyong Secondary School",
     "short": "Monyong Secondary",
     "sector": "Education",
@@ -65741,12 +67261,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      16
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "prov-edu-mphareng-primary",
+    "muni": "LIM354",
     "name": "Mphareng Junior Primary School",
     "short": "Mphareng Primary",
     "sector": "Education",
@@ -65801,12 +67325,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      16
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "prov-edu-mphetsebe-secondary",
+    "muni": "LIM354",
     "name": "Mphetsebe Secondary School",
     "short": "Mphetsebe Secondary",
     "sector": "Education",
@@ -65861,12 +67389,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      31
+    ],
     "clusters": [
       "Sebayeng/Dikgale"
     ]
   },
   {
     "id": "prov-edu-phuti-makibelo-primary",
+    "muni": "LIM354",
     "name": "Phuti Makibelo Primary School",
     "short": "Phuti Makibelo Primary",
     "sector": "Education",
@@ -65921,12 +67453,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      38
+    ],
     "clusters": [
       "Moletjie"
     ]
   },
   {
     "id": "prov-edu-seshego-high",
+    "muni": "LIM354",
     "name": "Seshego High School",
     "short": "Seshego High",
     "sector": "Education",
@@ -65977,10 +67513,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-edu-tlakale-mashashane-secondary",
+    "muni": "LIM354",
     "name": "Tlakale Mashashane Secondary School",
     "short": "Tlakale Mashashane Secondary",
     "sector": "Education",
@@ -66035,12 +67573,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-health-sovenga-nursing-residence",
+    "muni": "LIM354",
     "name": "Sovenga Nursing College campus: student nurses residential accommodation",
     "short": "Sovenga nurses residence",
     "sector": "Health",
@@ -66174,12 +67716,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "prov-health-pietersburg-mcce-phase-b",
+    "muni": "LIM354",
     "name": "Pietersburg Hospital: upgrade MCCE (Phase B)",
     "short": "Pietersburg Hospital MCCE B",
     "sector": "Health",
@@ -66313,12 +67859,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "prov-health-pietersburg-water",
+    "muni": "LIM354",
     "name": "Pietersburg Hospital: water project",
     "short": "Pietersburg Hospital water",
     "sector": "Health",
@@ -66409,12 +67959,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "prov-health-pietersburg-icu-ward-f",
+    "muni": "LIM354",
     "name": "Pietersburg Hospital: repurposing of ward F into ICU",
     "short": "Pietersburg Hospital ICU",
     "sector": "Health",
@@ -66465,12 +68019,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "prov-health-pietersburg-helipad",
+    "muni": "LIM354",
     "name": "Pietersburg Hospital: upgrade helipad",
     "short": "Pietersburg Hospital helipad",
     "sector": "Health",
@@ -66558,12 +68116,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      39
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "prov-health-mankweng-bulk-water",
+    "muni": "LIM354",
     "name": "Mankweng Hospital: bulk domestic, fire, treatment and borehole water",
     "short": "Mankweng Hospital water",
     "sector": "Health",
@@ -66691,12 +68253,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "prov-health-mankweng-helipad",
+    "muni": "LIM354",
     "name": "Mankweng Hospital: upgrade helipad",
     "short": "Mankweng Hospital helipad",
     "sector": "Health",
@@ -66784,12 +68350,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "prov-health-mankweng-ems-washbays",
+    "muni": "LIM354",
     "name": "Mankweng EMS station: construction of wash bays and sluice facility",
     "short": "Mankweng EMS wash bays",
     "sector": "Health",
@@ -66877,10 +68447,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-health-wf-knobel-mhcu",
+    "muni": "LIM354",
     "name": "WF Knobel Hospital: new designated mental health care unit (MHCU) attached to the hospital",
     "short": "WF Knobel MHCU",
     "sector": "Health",
@@ -66955,10 +68527,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-health-limpopo-central-hospital",
+    "muni": "LIM354",
     "name": "New Limpopo Central (academic) Hospital",
     "short": "Limpopo Central Hospital",
     "sector": "Health",
@@ -67084,10 +68658,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-dsd-polokwane-welfare-complex",
+    "muni": "LIM354",
     "name": "Polokwane Welfare Complex",
     "short": "Polokwane Welfare Complex",
     "sector": "Social development",
@@ -67208,12 +68784,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      19
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "prov-dsd-seshego-treatment-centre",
+    "muni": "LIM354",
     "name": "Maintenance of Seshego Treatment Centre",
     "short": "Seshego Treatment Centre",
     "sector": "Social development",
@@ -67304,12 +68884,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "prov-dsd-andrew-mehlape-borehole",
+    "muni": "LIM354",
     "name": "Andrew Mehlape One Stop Centre: borehole",
     "short": "Andrew Mehlape centre borehole",
     "sector": "Social development",
@@ -67400,12 +68984,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      25
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "prov-transport-seshego-dltc",
+    "muni": "LIM354",
     "name": "Construction of Seshego driving licence testing centre (DLTC) and EOV pit",
     "short": "Seshego DLTC",
     "sector": "Transport",
@@ -67539,12 +69127,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "prov-transport-seshego-garage",
+    "muni": "LIM354",
     "name": "Seshego Government Garage: rehabilitation, renovations and refurbishment",
     "short": "Seshego Government Garage",
     "sector": "Transport",
@@ -67699,12 +69291,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      37
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "prov-transport-32-schoeman-street",
+    "muni": "LIM354",
     "name": "No. 32 Schoeman Street building: maintenance and refurbishment",
     "short": "32 Schoeman Street",
     "sector": "Public buildings",
@@ -67803,12 +69399,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "prov-dpwri-suid-street-ledet",
+    "muni": "LIM354",
     "name": "Suid Street building (LEDET offices): upgrading and refurbishment",
     "short": "Suid Street LEDET offices",
     "sector": "Public buildings",
@@ -67929,12 +69529,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      20
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "prov-dpwri-parliamentary-village",
+    "muni": "LIM354",
     "name": "Parliamentary Village (Limpopo Legislature residences): security upgrade, paving, civil works and house maintenance",
     "short": "Parliamentary Village works",
     "sector": "Public buildings",
@@ -68166,12 +69770,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      23
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "prov-dpwri-groblers-street",
+    "muni": "LIM354",
     "name": "Renovations to Groblers Street (government building)",
     "short": "Groblers Street renovations",
     "sector": "Public buildings",
@@ -68279,12 +69887,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "prov-sac-provincial-theatre",
+    "muni": "LIM354",
     "name": "Construction of the Limpopo Provincial Theatre (Bakone Malapa cultural precinct)",
     "short": "Provincial Theatre",
     "sector": "Arts and culture",
@@ -68461,12 +70073,16 @@
         "change": -135000000
       }
     ],
+    "cWards": [
+      21
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "prov-sac-provincial-archives",
+    "muni": "LIM354",
     "name": "Maintenance and repair: Limpopo Provincial Archives",
     "short": "Provincial Archives repairs",
     "sector": "Arts and culture",
@@ -68563,12 +70179,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      21
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "prov-sac-olympic-towers",
+    "muni": "LIM354",
     "name": "Maintenance and repair: Olympic Towers (library and archives centre)",
     "short": "Olympic Towers repairs",
     "sector": "Arts and culture",
@@ -68708,12 +70328,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      22
+    ],
     "clusters": [
       "City"
     ]
   },
   {
     "id": "prov-coghsta-bakone-tc-office",
+    "muni": "LIM354",
     "name": "Construction of new office at Bakone Traditional Council",
     "short": "Bakone TC office",
     "sector": "Community services",
@@ -68823,12 +70447,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      43
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-coghsta-mankweng-tc-office",
+    "muni": "LIM354",
     "name": "Mankweng Traditional Council office: construction and refurbishment",
     "short": "Mankweng TC office",
     "sector": "Community services",
@@ -68978,10 +70606,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-coghsta-seshego-asbestos-roofs",
+    "muni": "LIM354",
     "name": "Replacement of asbestos roofs in Seshego (HDA programme, 500 houses)",
     "short": "Seshego asbestos roofs",
     "sector": "Housing",
@@ -69078,12 +70708,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      17
+    ],
     "clusters": [
       "Seshego"
     ]
   },
   {
     "id": "prov-agric-seshego-office",
+    "muni": "LIM354",
     "name": "Seshego agricultural office maintenance",
     "short": "Seshego agric office",
     "sector": "Agriculture",
@@ -69211,10 +70845,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-agric-seshego-storeroom",
+    "muni": "LIM354",
     "name": "Seshego storeroom renovation and furniture installation",
     "short": "Seshego storeroom",
     "sector": "Agriculture",
@@ -69342,10 +70978,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-agric-mosengoana-irrigation",
+    "muni": "LIM354",
     "name": "Mosengoana Trading irrigation scheme",
     "short": "Mosengoana irrigation",
     "sector": "Agriculture",
@@ -69436,12 +71074,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      20
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "prov-agric-ntsete-cooperative",
+    "muni": "LIM354",
     "name": "Ntsete Primary Cooperative irrigation scheme",
     "short": "Ntsete cooperative",
     "sector": "Agriculture",
@@ -69575,12 +71217,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      41
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-agric-ramahwibidi",
+    "muni": "LIM354",
     "name": "Ramahwibidi Farming & Projects co-op (152 Kalfotein) irrigation",
     "short": "Ramahwibidi co-op",
     "sector": "Agriculture",
@@ -69708,12 +71354,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-agric-mohau-le-molebogeng",
+    "muni": "LIM354",
     "name": "Mohau le Molebogeng Farming (Pty) Ltd irrigation",
     "short": "Mohau le Molebogeng",
     "sector": "Agriculture",
@@ -69835,12 +71485,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-agric-we-can-women",
+    "muni": "LIM354",
     "name": "We Can Women co-op irrigation",
     "short": "We Can Women co-op",
     "sector": "Agriculture",
@@ -69974,12 +71628,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-agric-nthekge",
+    "muni": "LIM354",
     "name": "Nthekge Fruit and Veg (Pty) Ltd irrigation",
     "short": "Nthekge Fruit and Veg",
     "sector": "Agriculture",
@@ -70113,12 +71771,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-agric-malapa-farming",
+    "muni": "LIM354",
     "name": "Malapa Farming irrigation",
     "short": "Malapa Farming",
     "sector": "Agriculture",
@@ -70240,12 +71902,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-agric-ground-stone",
+    "muni": "LIM354",
     "name": "Ground Stone Group irrigation",
     "short": "Ground Stone Group",
     "sector": "Agriculture",
@@ -70373,12 +72039,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      42
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-ral-t1033a-d19",
+    "muni": "LIM354",
     "name": "RAL/T1033A Preventative maintenance of road D19 from D544 (Polokwane) to Tibane to Mathapo",
     "short": "D19 maintenance (T1033A)",
     "sector": "Roads",
@@ -70433,10 +72103,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-ral-t1033c-d19",
+    "muni": "LIM354",
     "name": "RAL/T1033C Preventative maintenance of road D19 from D544 (Polokwane) to Tibane to Mathapo",
     "short": "D19 maintenance (T1033C)",
     "sector": "Roads",
@@ -70558,10 +72230,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-ral-t1052-ramoshwane",
+    "muni": "LIM354",
     "name": "RAL/T1052 Upgrading of roads D3426, D3428 and D5007 from Ga-Ramoshwane, Ga-Rammetlwane to Ga-Ramotlokwana (gravel to tar)",
     "short": "Ga-Ramoshwane roads (T1052)",
     "sector": "Roads",
@@ -70700,12 +72374,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-ral-t1135-d2424",
+    "muni": "LIM354",
     "name": "RAL/T1135 Road D2424 Mynogenoegen",
     "short": "D2424 Mynogenoegen (T1135)",
     "sector": "Roads",
@@ -70827,12 +72505,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      20
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "prov-ral-t1263-d4032",
+    "muni": "LIM354",
     "name": "RAL/T1263 Upgrading of road D4032 from Ga-Mothapo, Phomolong to Rampheri",
     "short": "D4032 Mothapo–Rampheri (T1263)",
     "sector": "Roads",
@@ -70954,12 +72636,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "prov-ral-t1289-d1809-nobody",
+    "muni": "LIM354",
     "name": "RAL/T1289 Upgrading of 5 km of roads D1809 and D4030 from Nobody to Laastehoop to Mothapo",
     "short": "D1809/D4030 Nobody–Mothapo (T1289)",
     "sector": "Roads",
@@ -71153,12 +72839,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      6
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "prov-ral-t1298-d23-makubung",
+    "muni": "LIM354",
     "name": "RAL/T1298 Upgrading of roads D23 and D4000 from R71 to Makubung (Wolkberg Nature Reserve)",
     "short": "D23/D4000 to Makubung (T1298)",
     "sector": "Roads",
@@ -71280,12 +72970,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      4
+    ],
     "clusters": [
       "Molepo/Chuene/Maja"
     ]
   },
   {
     "id": "prov-ral-t1301-d19-mamehlabe",
+    "muni": "LIM354",
     "name": "RAL/T1301 Upgrading of road D19 from Mamehlabe to Ga-Mathapo",
     "short": "D19 Mamehlabe–Mathapo (T1301)",
     "sector": "Roads",
@@ -71407,12 +73101,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-ral-t1302-d3397",
+    "muni": "LIM354",
     "name": "RAL/T1302 Upgrading of road D3397 from R567 to Schoongelegen to Lekhureng",
     "short": "D3397 Schoongelegen (T1302)",
     "sector": "Roads",
@@ -71534,12 +73232,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      44
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-ral-t1322-st-engenas",
+    "muni": "LIM354",
     "name": "RAL/T1322 St Engenas (ZCC) interchange on the R71",
     "short": "St Engenas interchange (T1322)",
     "sector": "Roads",
@@ -71674,12 +73376,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "prov-ral-d3377-limburg-matlala",
+    "muni": "LIM354",
     "name": "RAL/T945 and RAL/T1357 Upgrading of road D3377 from Limburg to Matlala",
     "short": "D3377 Limburg–Matlala",
     "sector": "Roads",
@@ -71769,10 +73475,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-roads-d3363-mashashane-clinic",
+    "muni": "LIM354",
     "name": "Preventative maintenance of road D3363, Mashashane Clinic",
     "short": "D3363 Mashashane",
     "sector": "Roads",
@@ -71875,12 +73583,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-roads-d3371-sebora-matlapa",
+    "muni": "LIM354",
     "name": "Preventative maintenance of road D3371, Sebora to Matlapa",
     "short": "D3371 Sebora–Matlapa",
     "sector": "Roads",
@@ -71983,12 +73695,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-roads-d4016-mentz-mamabolo",
+    "muni": "LIM354",
     "name": "Preventative maintenance of road D4016, Mentz to Mamabolo",
     "short": "D4016 Mentz–Mamabolo",
     "sector": "Roads",
@@ -72091,12 +73807,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      34
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "prov-roads-d4037-thabakgone-viking",
+    "muni": "LIM354",
     "name": "Preventative maintenance of road D4037, Thabakgone/Viking",
     "short": "D4037 Thabakgone–Viking",
     "sector": "Roads",
@@ -72203,12 +73923,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "prov-roads-d544-percy-fyfe-mashashane",
+    "muni": "LIM354",
     "name": "Rehabilitation of road D544 from Percy Fyfe to Mashashane",
     "short": "D544 Percy Fyfe–Mashashane",
     "sector": "Roads",
@@ -72311,12 +74035,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      40
+    ],
     "clusters": [
       "Aganang"
     ]
   },
   {
     "id": "prov-roads-p18-2-r101-r518",
+    "muni": "LIM354",
     "name": "Rehabilitation of road P18/2 from R101 to R518",
     "short": "P18/2 R101–R518",
     "sector": "Roads",
@@ -72432,10 +74160,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-roads-d3422-mokgokong-makgakga",
+    "muni": "LIM354",
     "name": "Rehabilitation of road D3422 from Mokgokong to Makgakga",
     "short": "D3422 Mokgokong–Makgakga",
     "sector": "Roads",
@@ -72532,10 +74262,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-roads-d1481-silicon",
+    "muni": "LIM354",
     "name": "Rehabilitation of road D1481, Silicon",
     "short": "D1481 Silicon",
     "sector": "Roads",
@@ -72638,10 +74370,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-roads-d3333-d3370-mapangula",
+    "muni": "LIM354",
     "name": "Upgrading of roads D3333 and D3370 from D19 towards Mapangula via Newlands (5 km)",
     "short": "D3333/D3370 to Mapangula",
     "sector": "Roads",
@@ -72685,10 +74419,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-roads-d3371-d1231-matlapa-mokopane",
+    "muni": "LIM354",
     "name": "Upgrading of roads D3371 and D1231 from Matlapa towards Mokopane (5 km)",
     "short": "D3371/D1231 Matlapa–Mokopane",
     "sector": "Roads",
@@ -72736,10 +74472,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-roads-d3332-matlala-r567-design",
+    "muni": "LIM354",
     "name": "Design of road D3332 from the D19 Matlala road to the R567",
     "short": "D3332 design",
     "sector": "Roads",
@@ -72783,10 +74521,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-roads-d3413-manamela-design",
+    "muni": "LIM354",
     "name": "Design of road D3413 from Ramakgaphola to Madikgorong through Manamela",
     "short": "D3413 design",
     "sector": "Roads",
@@ -72830,10 +74570,12 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [],
     "clusters": []
   },
   {
     "id": "prov-eskom-kgole-ext",
+    "muni": "LIM354",
     "name": "Eskom electrification of Kgole Extension",
     "short": "Kgole Ext electrification",
     "sector": "Electricity",
@@ -72881,12 +74623,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      34
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "prov-eskom-dubula",
+    "muni": "LIM354",
     "name": "Eskom electrification of Dubula",
     "short": "Dubula electrification",
     "sector": "Electricity",
@@ -72934,12 +74680,16 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      28
+    ],
     "clusters": [
       "Mankweng"
     ]
   },
   {
     "id": "prov-eskom-mashamaite",
+    "muni": "LIM354",
     "name": "Eskom electrification of Mashamaite",
     "short": "Mashamaite electrification",
     "sector": "Electricity",
@@ -72987,6 +74737,9 @@
     "spending": [],
     "delays": [],
     "budgetReasons": [],
+    "cWards": [
+      15
+    ],
     "clusters": [
       "Moletjie"
     ]
